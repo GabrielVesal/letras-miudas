@@ -855,7 +855,7 @@
     "Publicidade personalizada",
     "Transferência internacional"
    ],
-   "situacao": "falha",
+   "situacao": "ok",
    "versoes": [
     {
      "data": "2020-10-10",
@@ -910,7 +910,7 @@
    "assuntos": [
     "Inteligência artificial"
    ],
-   "situacao": "falha",
+   "situacao": "ok",
    "versoes": [
     {
      "data": "2020-11-10",
