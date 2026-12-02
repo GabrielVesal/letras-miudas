@@ -69,7 +69,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 - [Apple · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/apple/termos-de-uso.md): 9.533 palavras, 40 min de leitura, 13 versões desde jul/2018
 - [GitHub · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/github/politica-de-privacidade.md): 6.463 palavras, 27 min de leitura, 10 versões desde fev/2024
 - [GitHub · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/github/termos-de-uso.md): 7.699 palavras, 32 min de leitura, 13 versões desde mar/2022
-- [Google · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/google/politica-de-privacidade.md): 9.490 palavras, 40 min de leitura, 21 versões desde jun/2019
+- [Google · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/google/politica-de-privacidade.md): 9.673 palavras, 41 min de leitura, 22 versões desde jun/2019
 - [Google · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/google/termos-de-uso.md): 4.973 palavras, 21 min de leitura, 8 versões desde jun/2019
 - [Microsoft · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/microsoft/politica-de-privacidade.md): 35.859 palavras, 2h31 de leitura, 15 versões desde out/2024
 - [Microsoft · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/microsoft/termos-de-uso.md): 20.070 palavras, 1h24 de leitura, 1 versão desde out/2026
@@ -100,7 +100,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 
 - [Claro · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/claro/politica-de-privacidade.md): 6.330 palavras, 27 min de leitura, 1 versão desde out/2026
 - [Oi · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/oi/politica-de-privacidade.md): 2.674 palavras, 11 min de leitura, 2 versões desde ago/2025
-- [TIM · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/tim/politica-de-privacidade.md): 3.789 palavras, 16 min de leitura, 13 versões desde out/2022
+- [TIM · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/tim/politica-de-privacidade.md): 3.789 palavras, 16 min de leitura, 14 versões desde out/2022
 - [Vivo · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/vivo/politica-de-privacidade.md): 3.903 palavras, 16 min de leitura, 1 versão desde out/2026
 
 ## Serviços
