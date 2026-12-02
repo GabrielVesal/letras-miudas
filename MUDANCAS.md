@@ -10,6 +10,14 @@ O acompanhamento diário começou em 22/10/2026. As versões anteriores a isso v
 Wayback Machine e estão no histórico de cada arquivo em [termos/](termos/).
 
 <!-- MUDANCAS -->
+### 30/11/2026 · Google · Política de Privacidade
+
++29 −28 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/666ff4b64e2fe84c386c8614c685e125bd03a7d1)
+
+### 30/11/2026 · TIM · Política de Privacidade
+
++7 −7 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/664dbf39f15e4efdb4ebb52ab7b7ae83e70d4ab6)
+
 ### 26/11/2026 · Discord · Termos de Uso
 
 +1 −1 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/afe3e9d594bab347210b5e1b84dae69e9273c05d)
