@@ -3,7 +3,7 @@ empresa: "Google"
 documento: "Política de Privacidade"
 categoria: "Tecnologia"
 fonte: "https://policies.google.com/privacy?hl=pt-BR&gl=BR"
-capturado_em: 2026-10-22
+capturado_em: 2026-11-30
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/politica-de-privacidade.md"
 ---
 
@@ -19,7 +19,7 @@ Quer mudar suas configurações de privacidade?
 
 Faça o Check-up de privacidade
 
-Em vigor a partir de 16 de outubro de 2026 | Versões arquivadas | Fazer o download do PDF
+Em vigor a partir de 30 de novembro de 2026 | Versões arquivadas | Fazer o download do PDF
 
 ## Índice
 
@@ -51,7 +51,7 @@ Criamos uma gama de serviços que ajudam diariamente milhões de pessoas a desco
 - plataformas, como o navegador Chrome e o sistema operacional Android;
 - produtos integrados a apps e sites de terceiros, como anúncios, análises e Google Maps incorporados.
 
-É possível usar nossos serviços de diversas maneiras para gerenciar a sua privacidade. Por exemplo, você pode se inscrever em uma Conta do Google se quiser criar e gerenciar conteúdo, como e-mails e fotos, ou receber resultados de pesquisa mais relevantes. É possível também usar muitos Serviços do Google sem fazer login ou sem criar uma conta, como pesquisar no Google ou assistir vídeos do YouTube. Além disso, existe a opção de navegar na Web de forma particular usando o Chrome no modo de navegação anônima, que ajuda a proteger sua navegação de outras pessoas que usam o dispositivo. Em todos os nossos serviços, é possível ajustar as configurações de privacidade para controlar os tipos específicos de dados que coletamos e como eles são usados.
+É possível usar nossos serviços de diversas maneiras para gerenciar a sua privacidade. Por exemplo, você pode se inscrever em uma Conta do Google se quiser criar e gerenciar conteúdo, como e-mails e fotos, ou receber resultados de pesquisa mais relevantes. É possível também usar muitos Serviços do Google sem fazer login ou sem criar uma conta, como pesquisar no Google ou assistir a vídeos do YouTube. Além disso, existe a opção de navegar na web de forma particular usando o Chrome no modo de navegação anônima, que ajuda a proteger sua navegação contra outras pessoas que usam o dispositivo. Em todos os nossos serviços, é possível ajustar as configurações de privacidade (como definições de histórico e personalização) para escolher se salvamos determinados dados na sua Conta do Google e como eles são usados.
 
 Para ajudar a explicar as coisas da forma mais clara possível, adicionamos exemplos, vídeos explicativos e definições para os termos-chave. Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco.
 
@@ -88,7 +88,7 @@ Coletamos informações sobre sua atividade em nossos serviços e usamos tal inf
 - termos que você pesquisa
 - vídeos que você assiste
 - visualizações e interações com conteúdo e anúncios
-- Informações de voz e áudio
+- Mídia (como imagens, arquivos, áudio e vídeo) das suas interações
 - atividade de compra
 - pessoas com quem você se comunica ou compartilha conteúdo
 - atividades em sites e apps de terceiros que usam nossos serviços
@@ -96,7 +96,7 @@ Coletamos informações sobre sua atividade em nossos serviços e usamos tal inf
 
 Se você usa nossos serviços para fazer e receber chamadas ou enviar e receber mensagens, podemos coletar informações de registro de chamadas e mensagens, como o número do seu telefone, número de quem chama, número de quem recebe, números de encaminhamento, endereço de e-mail do remetente e destinatário, horário e data de chamadas e mensagens, duração das chamadas, informações de roteamento e tipos e volumes de chamadas e mensagens.
 
-Acesse sua Conta do Google para encontrar e gerenciar as informações de atividade salvas pelos seus controles de atividade.
+Visite sua Conta do Google para encontrar e gerenciar informações de atividades salvas no histórico.
 
 Ir para a Conta do Google
 
@@ -108,10 +108,11 @@ Dependendo dos produtos que você usa e das configurações escolhidas, o Google
 
 - GPS e outros dados do sensor do seu dispositivo
 - Endereço IP
-- atividade nos Serviços do Google, como pesquisas ou lugares identificados como casa ou trabalho
+- Atividade nos Serviços do Google, como pesquisas
+- Lugares que você marcou como casa ou trabalho
 - informações de itens próximos do dispositivo, como pontos de acesso Wi-Fi, torres de celular e dispositivos com Bluetooth ativado
 
-Os tipos de dados de localização que coletamos e por quanto tempo os armazenamos dependem, em parte, do dispositivo e das configurações da conta. Por exemplo, é possível ativar ou desativar a localização do dispositivo Android usando o app de configurações do dispositivo. Também é possível ativar a Linha do tempo caso você queira criar um mapa particular dos lugares que visita com seus dispositivos conectados. E, se a configuração "Atividade na Web e de apps" estiver ativada, suas pesquisas e outras atividades dos Serviços do Google, que podem também incluir informações de localização, serão salvas na sua Conta do Google. Saiba mais sobre como usamos as informações de localização.
+Os tipos de dados de localização que coletamos e por quanto tempo os armazenamos dependem, em parte, do dispositivo e das configurações da conta. Por exemplo, é possível ativar ou desativar a localização do dispositivo Android usando o app de configurações do dispositivo. Também é possível ativar a Linha do tempo caso você queira criar um mapa particular dos lugares que visita com seus dispositivos conectados. Dependendo das configurações, vamos salvar como histórico na sua Conta do Google as suas pesquisas e outras atividades dos Serviços do Google, que também podem incluir informações de localização. Por exemplo, a atividade de serviços como a Pesquisa, o Maps e o Shopping é salva no Histórico dos Serviços da Pesquisa, e sua atividade em alguns outros sites e apps do Google é salva na Atividade na Web e de Apps. Saiba mais sobre como usamos as informações de localização.
 
 ---
 
@@ -139,7 +140,7 @@ Usamos as informações que coletamos nos serviços existentes no desenvolviment
 
 ### Fornecer serviços personalizados, incluindo conteúdo e anúncios
 
-Usamos as informações que coletamos para personalizar nossos serviços, inclusive para fornecer recomendações, conteúdo e resultados de pesquisa personalizados. Por exemplo, a Verificação de segurança fornece dicas de segurança adaptadas à forma como você usa os produtos do Google. Além disso, dependendo das configurações disponíveis, o Google Play pode usar informações como apps já instalados e vídeos assistidos no YouTube para sugerir novos apps que você pode gostar. Para ter uma experiência mais personalizada, permita que determinados Serviços do Google (como a Pesquisa ou os apps do Gemini) acessem dados de outros Serviços que você usa na plataforma, como o Google Fotos e os apps do Workspace (por exemplo, o Gmail e o Drive). As políticas e configurações do serviço que está acessando estes dados serão aplicadas. Por exemplo, com sua permissão, a Pesquisa pode tratar seus dados para personalizar conteúdo, incluindo anúncios.
+Usamos as informações coletadas para personalizar nossos serviços, inclusive para oferecer experiências e recomendações personalizadas, como resultados da pesquisa e outros conteúdos. Por exemplo, a verificação de segurança fornece dicas adaptadas à forma como você usa os produtos do Google. Além disso, dependendo das configurações disponíveis, o Google Play usa informações, como apps já instalados e vídeos assistidos no YouTube, para sugerir novos apps que você pode gostar. Para ter uma experiência mais personalizada, permita que determinados Serviços do Google (como a Pesquisa ou os apps do Gemini) acessem dados de outros Serviços que você usa na plataforma, como o Google Fotos e os apps do Workspace (por exemplo, o Gmail e o Drive). As políticas e configurações do serviço que está acessando estes dados serão aplicadas. Por exemplo, com sua permissão, a Pesquisa pode tratar seus dados para personalizar conteúdo, incluindo anúncios.
 
 Dependendo das suas configurações, também podemos mostrar anúncios personalizados com base nos seus interesses, atividades ou conteúdo personalizado dos Serviços do Google. Por exemplo, se você pesquisar "bicicletas", poderá encontrar anúncios sobre equipamentos esportivos no YouTube. Nas configurações da Minha central de anúncios, é possível controlar quais informações usamos para mostrar publicidade.
 
@@ -163,7 +164,7 @@ Usamos informações para ajudar a melhorar a segurança e a confiabilidade dos 
 
 ---
 
-Usamos diferentes tecnologias para processar suas informações para esses fins. Usamos sistemas automatizados que analisam o conteúdo para fornecer a você resultados de pesquisa personalizados, anúncios personalizados ou outros recursos adaptados à maneira como você usa nossos serviços. Também analisamos seu conteúdo para nos ajudar a detectar abuso como spam, malware e conteúdo ilegal. Além disso, usamos algoritmos para reconhecer padrões nos dados. Por exemplo, o Google Tradutor ajuda na comunicação das pessoas entre os idiomas, pela detecção de padrões de linguagem comuns em frases que você pede para traduzir.
+Usamos diferentes tecnologias para processar suas informações para esses fins. Usamos sistemas automatizados que analisam o conteúdo para fornecer a você resultados de pesquisa personalizados, anúncios personalizados ou outros recursos adaptados à maneira como você usa nossos serviços. Também analisamos seu conteúdo para nos ajudar a detectar abuso como spam, malware e conteúdo ilegal. Além disso, usamos algoritmos para reconhecer padrões nos dados. Por exemplo, o Google Tradutor ajuda pessoas de diferentes idiomas a se comunicarem, detectando padrões de linguagem comuns em frases que você pede para traduzir.
 
 Podemos usar as informações coletadas nos nossos serviços e nos seus dispositivos para as finalidades descritas acima. Por exemplo, dependendo das configurações disponíveis, se você assistir vídeos de guitarristas no YouTube, poderá receber um anúncio de aulas de violão em um site que usa nossos produtos de anúncios. Dependendo das configurações da conta, sua atividade em outros sites e apps pode ser associada às suas informações pessoais para melhorar os serviços e os anúncios fornecidos pelo Google.
 
@@ -187,11 +188,11 @@ Também criamos um local para você analisar e controlar as informações salvas
 
 ### Controles de privacidade
 
-### Controles de atividade
+### Personalização e controles de atividade
 
-Você pode decidir que tipos de atividade quer salvar na sua conta. Por exemplo, se o Histórico do YouTube estiver ativado, os vídeos que você assistir e as pesquisa que fizer serão salvos na sua conta para que você se lembre de onde parou e receba recomendações melhores. E se a opção Atividade na Web e de Apps estiver ativada, suas pesquisas e atividades em outros Serviços do Google serão salvas na sua conta para que você possa ter experiências personalizadas, por exemplo, pesquisas mais rápidas e apps mais úteis, além de recomendações de conteúdo. O recurso Atividade na Web e de Apps tem também uma configuração que permite controlar se algumas informações sobre sua atividade em outros sites, apps e dispositivos que usam os Serviços do Google, como apps instalados e usados no Android, são salvas na sua Conta do Google e usadas para melhorar os Serviços do Google.
+Em muitos dos nossos serviços, é possível ajustar os controles de histórico e personalização para escolher se salvamos alguns tipos de dados na sua Conta do Google e como os usamos para personalizar sua experiência. Por exemplo, se o Histórico do YouTube estiver ativado, os vídeos que você assistir e as pesquisas que fizer serão salvos na sua conta para você se lembrar de onde parou e receber recomendações melhores. Ao salvar atividades de serviços como a Pesquisa, o Maps e o Shopping no Histórico de Serviços da Pesquisa, você pode retomar uma interação do Modo IA ou ver pesquisas anteriores como sugestões do preenchimento automático. Quando a personalização dos serviços da Pesquisa está ativada, esses serviços podem fornecer resultados, feeds selecionados e respostas de IA personalizadas para você com base nas informações da sua Conta do Google, incluindo o Histórico de Serviços da Pesquisa. Se a Atividade na Web e de Apps estiver ativada, sua atividade em outros Serviços do Google será salva na sua conta para que você possa ter experiências mais personalizadas. O recurso Atividade na Web e de Apps também tem uma configuração que permite controlar se informações sobre sua atividade em outros sites, apps e dispositivos que usam os Serviços do Google, como visitas a sites parceiros que usam o Google para veicular anúncios, são salvas na sua Conta do Google e usadas para melhorar os Serviços do Google.
 
-Acessar os Controles de atividade
+Acesse Minha atividade e Configurações de personalização
 
 ### Configurações de anúncios
 
@@ -239,7 +240,7 @@ Ir para Informações pessoais
 
 Quando você está desconectado, pode gerenciar informações associadas ao seu navegador ou dispositivo, o que inclui os itens descritos abaixo.
 
-- Personalização de pesquisa de usuário desconectado: Escolha se a sua atividade de pesquisa será usada para oferecer resultados e recomendações mais relevantes.
+- Customização da pesquisa para usuários desconectados: defina se a atividade de pesquisa será usada para oferecer recomendações e resultados mais relevantes.
 - Configurações do YouTube: Pause e exclua seu Histórico de pesquisa e Histórico de visualização do YouTube.
 - Configurações de anúncios: Gerencie suas preferências sobre os anúncios exibidos no Google e nos sites e apps que são parceiros do Google para mostrar anúncios.
 
@@ -531,11 +532,11 @@ Saiba mais sobre como a Google usa dados quando o usuário utiliza sites ou apps
 
 ### Atividade nos Serviços do Google
 
-Se a sua Conta do Google estiver conectada e a Atividade na Web e de apps ativada, seus dados de atividade em sites, apps e Serviços do Google poderão ser salvos na Atividade na Web e de apps da sua conta. Algumas atividades podem incluir informações sobre a área geral em que você estava quando usou o serviço do Google. Quando você pesquisa algo usando uma área geral, essa área tem pelo menos 3 km² ou é ampliada até que inclua a localização de pelo menos 1.000 pessoas. Isso ajuda a proteger sua privacidade.
+Por exemplo, se você fez login na sua Conta do Google e ativou o Histórico de Serviços da Pesquisa ou a Atividade na Web e de Apps, seus dados de atividade em sites, apps e serviços do Google que usam essas configurações podem ser salvos no histórico da sua Conta do Google. Algumas atividades podem incluir informações sobre a área geral em que você estava quando usou o serviço do Google. Os dados de local salvos no seu histórico serão de uma área de pelo menos 3 km² ou serão expandidos até que a área represente a localização de pelo menos 1.000 pessoas. Isso ajuda a proteger sua privacidade.
 
-Em alguns casos, áreas que você pesquisou no passado podem ser usadas para estimar um local relevante para sua pesquisa. Por exemplo, se você pesquisar cafés enquanto estiver em Curitiba, o Google poderá mostrar resultados para essa cidade em pesquisas futuras.
+Em alguns casos, dependendo das suas configurações de personalização, como a Personalização dos Serviços da Pesquisa, as áreas em que você fez pesquisas no passado podem ser usadas para estimar um local relevante para sua pesquisa. Por exemplo, se você pesquisar cafés enquanto estiver em Curitiba, o Google poderá mostrar resultados para essa cidade em pesquisas futuras.
 
-Você pode conferir e controlar sua Atividade na Web e de apps na página Minha atividade.
+Você pode conferir e controlar seu Histórico dos Serviços da Pesquisa e sua Atividade na Web e de Apps na página Minha atividade.
 
 ### atividades em sites e apps de terceiros que usam nossos serviços
 
@@ -597,10 +598,6 @@ Por exemplo, se você adicionar um cartão de crédito ou outra forma de pagamen
 
 Também podemos usar as informações de pagamento para verificar se você atende aos requisitos de idade se, por exemplo, você inserir uma data de nascimento incorreta indicando que não tem idade suficiente para ter uma Conta do Google. Saiba mais
 
-### Informações de voz e áudio
-
-Você pode escolher, por exemplo, se quer que o Google salve uma gravação de áudio na sua Conta do Google durante suas interações com a Pesquisa, o Assistente e o Maps. Quando o dispositivo detecta um comando de ativação de áudio, por exemplo, "Ok Google", o Google grava sua voz e o áudio alguns segundos antes da ativação. Saiba mais
-
 ### informações semelhantes relacionadas à sua saúde física ou mental
 
 Se você usa os produtos e apps fitness que oferecemos, como o Fitbit, Pixel Watch, Nest ou Google Fit, coletamos os dados fornecidos por você, como sua altura e seu peso. Também coletamos informações desses apps e dispositivos, como seus padrões de sono, frequência cardíaca, temperatura da pele, calorias queimadas e passos dados.
@@ -614,6 +611,10 @@ Se você usa os serviços de localização do Google no Android, podemos melhora
 Você pode salvar lugares importantes na sua Conta do Google, como sua casa ou seu trabalho. Com o endereço de casa ou do trabalho definidos, fica mais fácil fazer as coisas, por exemplo, encontrar rotas ou resultados mais perto desses locais, além de receber anúncios.
 
 Você pode editar ou excluir seus endereços de casa e do trabalho a qualquer momento na sua Conta do Google.
+
+### Mídia (como imagens, arquivos, áudio e vídeo) das suas interações
+
+Por exemplo, você pode interagir com vários Serviços do Google usando o microfone ou a câmera do seu dispositivo ou fazendo upload de multimídia, como arquivos, imagens, capturas de tela, áudio e vídeo. Quando o dispositivo detecta um comando de ativação de áudio, por exemplo, "Ok Google", o Google grava sua voz e o áudio alguns segundos antes da ativação
 
 ### mostrar tendências
 
@@ -655,9 +656,9 @@ Por exemplo, um cliente pode querer usar os dados do Google Analytics para criar
 
 Por exemplo, informações sobre ameaças de segurança podem nos ajudar a notificar você se acreditarmos que sua conta foi comprometida, e, então, podemos ajudar com as medidas para proteger sua conta.
 
-### resultados de pesquisa personalizados
+### resultados da pesquisa
 
-Por exemplo, quando você está conectado à sua Conta do Google e está com a Atividade na Web e de apps ativada, pode receber resultados de pesquisa mais relevantes com base nas pesquisas e atividades anteriores em outros serviços do Google. Saiba mais aqui. Você também pode receber resultados de pesquisa personalizados quando estiver desconectado. Caso você não queira esse nível de personalização de pesquisa, pode pesquisar e navegar de modo particular ou desativar a personalização de pesquisa de usuário desconectado.
+Por exemplo, se a sua Conta do Google estiver conectada e o controle de Personalização dos Serviços da Pesquisa estiver ativado, poderemos mostrar resultados da pesquisa mais relevantes com base nas suas pesquisas e atividades anteriores em outros Serviços do Google. Saiba mais neste link. Você também pode receber resultados de pesquisa personalizados com a conta desconectada. Se não quiser esse nível de personalização, pesquise e navegue em modo anônimo ou desative a customização da pesquisa para usuários desconectados.
 
 ### segurança e confiabilidade
 
@@ -705,9 +706,9 @@ Por exemplo, processamos suas informações para informar estatísticas de uso a
 
 Dependendo das configurações disponíveis, alguns exemplos de como usamos as informações que coletamos nos nossos serviços são descritos a seguir:
 
-- Quando você está conectado à sua Conta do Google e faz uma pesquisa no Google, pode ver os resultados de pesquisa da Web pública, junto com informações relevantes e relacionadas ao seu conteúdo em outros produtos do Google, como Gmail ou Google Agenda. Isso pode incluir itens como o status dos próximos voos, reservas de restaurantes e hotéis ou fotos. Saiba mais
+- Quando você está conectado à sua Conta do Google e faz uma pesquisa no Google, pode ver os resultados de pesquisa da Web pública, junto com informações relevantes e relacionadas ao seu conteúdo em outros produtos do Google, como Gmail ou Google Agenda. Isso pode incluir itens como o status dos próximos voos, reservas de restaurantes e hotéis ou fotos.
 - Se você se comunicou com alguém pelo Gmail e quer adicionar essa pessoa a um Documento Google ou a um evento no Google Agenda, o Google facilita isso ao completar automaticamente o endereço de e-mail quando você começa a digitar o nome dela. Esse recurso facilita o compartilhamento de itens com pessoas que você conhece. Saiba mais
-- O Google app pode usar dados que você armazenou em outros produtos do Google para mostrar conteúdo personalizado, dependendo das suas configurações. Por exemplo, se você tiver pesquisas armazenadas na Atividade na Web e de apps, o Google app poderá mostrar notícias e outras informações sobre seus interesses, como resultados de jogos, com base nas atividades realizadas.
+- O app do Google pode usar dados que você salvou em outros produtos do Google para personalizar sua experiência, dependendo das suas configurações. Por exemplo, se você tiver pesquisas armazenadas no Histórico de Serviços da Pesquisa e tiver ativado a configuração de Personalização dos Serviços da Pesquisa, o app do Google poderá mostrar notícias e outras informações sobre seus interesses, como resultados de jogos, com base nas suas atividades realizadas.
 - Se você conectar sua Conta do Google ao Google Home, poderá gerenciar informações e realizar tarefas com o Google Assistente. Por exemplo, é possível adicionar eventos ao Google Agenda ou receber a programação do dia, pedir atualizações de status sobre o próximo voo ou enviar informações como rotas de carro para o smartphone. Saiba mais
 - Caso você esteja na UE, as decisões que tomar sobre a vinculação dos serviços vão afetar a forma como determinados Serviços do Google podem usar os dados neles.
 
