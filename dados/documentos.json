@@ -413,7 +413,7 @@
    "arquivo": "termos/neon/politica-de-privacidade.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/neon/politica-de-privacidade.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/neon/politica-de-privacidade.md",
-   "palavras": 648,
+   "palavras": 642,
    "minutos_de_leitura": 3,
    "assuntos": [
     "LGPD",
@@ -474,6 +474,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/fbf3ef1a75c5e2174b67682d2e1808be34da27bd/termos/neon/politica-de-privacidade.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/fbf3ef1a75c5e2174b67682d2e1808be34da27bd",
      "palavras": 648
+    },
+    {
+     "data": "2026-12-02",
+     "commit": "f0918c2e875bbfefbe89b2c1faddd2f6c8362b53",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/f0918c2e875bbfefbe89b2c1faddd2f6c8362b53/termos/neon/politica-de-privacidade.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/f0918c2e875bbfefbe89b2c1faddd2f6c8362b53",
+     "palavras": 642
     }
    ]
   },

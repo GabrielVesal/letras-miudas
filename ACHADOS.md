@@ -54,6 +54,7 @@ Só documentos com pelo menos dois anos de histórico.
 | --- | ---: | ---: | ---: |
 | [Shein · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/shein/termos-de-uso.md) | 1.493 palavras (set/2018) | 10.642 palavras | 7,1× |
 | [Caixa · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/caixa/politica-de-privacidade.md) | 1.676 palavras (jul/2021) | 6.648 palavras | 4,0× |
+| [PayPal · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/paypal/politica-de-privacidade.md) | 5.458 palavras (dez/2024) | 19.633 palavras | 3,6× |
 | [Pinterest · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/pinterest/politica-de-privacidade.md) | 2.373 palavras (set/2017) | 8.210 palavras | 3,5× |
 | [Steam · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/steam/politica-de-privacidade.md) | 1.718 palavras (jan/2014) | 4.980 palavras | 2,9× |
 | [Caixa · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/caixa/termos-de-uso.md) | 327 palavras (jan/2015) | 832 palavras | 2,5× |
@@ -66,7 +67,6 @@ Só documentos com pelo menos dois anos de histórico.
 | [Hotmart · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/hotmart/politica-de-privacidade.md) | 3.236 palavras (mai/2022) | 5.263 palavras | 1,6× |
 | [Serasa · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/serasa/politica-de-privacidade.md) | 3.933 palavras (jun/2021) | 5.906 palavras | 1,5× |
 | [ChatGPT (OpenAI) · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/openai/politica-de-privacidade.md) | 3.217 palavras (mai/2024) | 4.614 palavras | 1,4× |
-| [WhatsApp · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/whatsapp/politica-de-privacidade.md) | 3.107 palavras (dez/2020) | 4.340 palavras | 1,4× |
 
 ## Quando cada assunto apareceu
 
