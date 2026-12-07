@@ -3,11 +3,11 @@ empresa: "Uber"
 documento: "Política de Privacidade"
 categoria: "Apps"
 fonte: "https://www.uber.com/global/pt-br/privacy-notice-riders-order-recipients/"
-capturado_em: 2026-11-10
+capturado_em: 2026-12-06
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md"
 ---
 
-***Última atualização: 1º de setembro de 2026***
+***Última atualização: dezembro 04, 2026***
 
 # Aviso de Privacidade da Uber: Passageiros e destinatários de pedidos
 
@@ -77,7 +77,7 @@ Você pode entrar em contato com a Uber por aqui para informações sobre nossa 
 
 Brasil
 
-Acesse este link Para obter informações sobre as práticas de privacidade da Uber exigidas pela Lei Geral de Proteção de Dados (LGPD) do Brasil.
+Acesse aqui para obter informações sobre as práticas de privacidade da Uber relacionadas à Lei Geral de Proteção de Dados do Brasil (*Lei Geral de Proteção de Dados*).
 
 Colômbia, Honduras e Jamaica
 
@@ -91,28 +91,21 @@ Além disso, para os usuários na Suíça, a Uber Switzerland GmbH (Stockerstras
 
 Você também tem o direito de entrar em contato com a autoridade de proteção de dados ("DPA") do seu país por meio das informações de contato listadas aqui se tiver dúvidas sobre como tratamos seus dados.
 
+Gana
+
+Você pode entrar em contato com a Uber aqui se tiver dúvidas sobre o cumprimento da Lei de Proteção de Dados de Gana de 2012 pela Uber ou se quiser solicitar o exercício dos seus direitos previstos nessa lei. Você também pode entrar em contato com a Comissão de Proteção de Dados aqui se tiver alguma preocupação sobre esse cumprimento ou sobre o exercício dos seus direitos. A Uber Technologies Systems Ghana Ltd. atua como representante local da controladora de dados, *ou seja,* a Uber Technologies, Inc.
+
 Quênia
 
 Você pode entrar em contato com a Uber por aqui com dúvidas sobre a conformidade da plataforma com a Lei de Proteção de Dados de 2019 do Quênia (Data Protection Act of 2019) ou para solicitar o exercício dos seus direitos sob esta mesma lei. Você também pode entrar em contato com o Gabinete do Comissário de Proteção de Dados (Office of the Data Protection Commissioner) por aqui com dúvidas relacionadas a essa conformidade ou ao exercício dos seus direitos.
 
 Reino da Arábia Saudita
 
-A Lei de Proteção de Dados Pessoais da Arábia Saudita (PDPL) se aplica ao nosso processamento de dados pessoais dentro do Reino da Arábia Saudita. De acordo com a PDPL, a Uber Saudi Limited atua como representante local da controladora de dados, ou seja, a Uber Technologies Inc.
-
-Você tem o direito de se informar, acessar, corrigir ou solicitar a destruição de seus dados pessoais. Você também pode retirar o consentimento quando aplicável. Consulte o nosso Aviso de Privacidade para obter mais informações sobre os seus direitos.
-
-Para exercer esses direitos ou entrar em contato com o setor responsável pela proteção de dados (DPO) da Uber, clique aqui.
-
-Se você acredita que seus dados foram tratados em violação da PDPL, você tem o direito de apresentar uma reclamação à Autoridade Saudita de Dados e Inteligência Artificial (SDAIA) aqui.
-
-Em caso de dúvidas, comentários e solicitações relacionados ao Aviso de Privacidade, você também pode entrar em contato com a Uber por correio:
-
-- **Escritório local:** Uber Saudi Limited, Building No. 6247, Al Olaya St., Al Muruj Dist., Riyadh 12281 - 2783, Reino da Arábia Saudita (Short Address: RHGA6247).
-- **Sede global:** Uber Technologies, Inc., 1725 3rd Street, San Francisco, CA 94158.
+Acesse este link para obter informações sobre as práticas de privacidade da Uber no que se refere à lei mexicana de proteção de dados pessoais (Ley Federal de Protección de Datos Personales en Posesión de los Particulares) e este link para obter informações sobre o processamento de dados pessoais pelo Uber Money.
 
 México
 
-Acesse este link para obter informações sobre as práticas de privacidade da Uber no que se refere à lei mexicana de proteção de dados pessoais (Ley Federal de Protección de Datos Personales en Posesión de los Particulares) e este link para obter informações sobre o processamento de dados pessoais pelo Uber Money.
+Acesse aqui para saber mais sobre as práticas de privacidade da Uber relacionadas à Lei de Proteção de Dados Pessoais do México (*Ley Federal de Protección de Datos Personales en Posesión de los Particulares*) e aqui para saber mais sobre o tratamento de dados pessoais da Uber Money's.
 
 Nigéria
 
@@ -120,7 +113,7 @@ Você pode entrar em contato com a Uber por aqui sobre a conformidade da platafo
 
 Peru
 
-Você pode entrar em contato com a Uber aqui para exercer seus direitos de acordo com a Lei Peruana de Proteção de Dados ou entrar em contato com o Diretor de Proteção de Dados (DPO) da Uber. Você também pode entrar em contato com o controlador de dados pelo correio em: Uber Technologies, Inc., 1725 3rd Street, San Francisco, CA 94158, United States.
+Você pode entrar em contato com a Uber aqui para exercer seus direitos previstos na Lei Peruana de Proteção de Dados ou entrar em contato com o encarregado de proteção de dados da Uber (DPO).
 
 Quebec, Canadá
 
@@ -132,17 +125,15 @@ Na Coreia do Sul, a Uber não realiza algumas das coletas e usos de dados descri
 
 Taiwan
 
-Acesse aqui para obter informações sobre as medidas adotadas pela Uber ao realizar transferências internacionais de dados, de acordo com a Lei de Proteção de Dados Pessoais de Taiwan e seus respectivos regulamentos, bem como outras informações relacionadas.
-
-Acesse aqui para saber mais sobre o Aviso de Privacidade de Dados de Pagamento de Taiwan, que descreve como coletamos, usamos e compartilhamos seus dados pessoais relacionados a pagamentos.
+Acesse aqui para saber mais sobre as medidas adotadas pela Uber ao realizar transferências internacionais de dados em conformidade com a Lei de Proteção de Dados Pessoais de Taiwan e os regulamentos pertinentes, além de outras informações relacionadas. Acesse aqui para consultar o Aviso de Privacidade de Dados sobre Repasses de Ganhos de Taiwan, que descreve como coletamos, usamos e compartilhamos seus dados pessoais relacionados a repasses de ganhos.
 
 Turquia
 
-Acesse aqui para obter informações adicionais sobre as práticas de privacidade da Uber na Turquia e o processamento de dados pessoais de acordo com a Lei Turca de Proteção de Dados Pessoais nº 6698 ("KVKK").
+Acesse aqui para mais informações sobre as práticas de privacidade da Uber na Turquia e o tratamento de dados pessoais nos termos da Lei Turca de Proteção de Dados Pessoais nº 6698 ("KVKK").
 
 Estados Unidos
 
-Acesse este link para saber mais sobre as práticas de privacidade da Uber relacionadas às leis de privacidade estaduais dos EUA, incluindo a Lei de Privacidade do Consumidor da Califórnia (California Consumer Privacy Act). Caso você use o app da Uber nos estados de Nevada ou Washington nos EUA, acesse este link para saber mais sobre as práticas da Uber relacionadas à coleta e ao uso de dados de saúde do usuário de acordo com as leis de privacidade desses estados.
+Acesse aqui para saber mais sobre as práticas de privacidade da Uber relacionadas às leis estaduais de privacidade dos EUA, incluindo a Lei de Privacidade do Consumidor da Califórnia. Se você usa a Uber em Nevada ou Washington, acesse aqui para saber mais sobre as práticas da Uber relacionadas à coleta e ao uso de dados de saúde dos consumidores conforme as leis de privacidade desses estados.
 
 Entre em contato conosco por aqui se tiver dúvidas sobre nossas práticas em um determinado país ou região.
 
@@ -150,112 +141,112 @@ Entre em contato conosco por aqui se tiver dúvidas sobre nossas práticas em um
 
 ### A. Os dados que coletamos
 
-**A Uber coleta dados:**
+**Uber collects data:**
 
-**1. Que você fornece**
+1. **That you provide**
+2. **When you use our services**
+3. **From other sources**
 
-**2. Quando você usa nossos serviços**
-
-**3. De outras fontes**
-
-**Acesse este link para ver um resumo dos dados que coletamos e como os usamos.**
+**Please go here for a summary of the data we collect and how we use it.**
 
 A Uber coleta os seguintes dados:
 
-**1. Dados que você fornece**: Isso inclui:
+**1. Dados que você fornece.** Isso inclui:
 
 | Categoria dos dados | Tipos de dados |
 | --- | --- |
 | a. **Informações da conta.** Nós coletamos dados quando você cria ou atualiza sua conta da Uber. | - Endereço - Informações de contato (*ou seja*, e-mail ou número de telefone) - Nome e sobrenome - Nome de usuário e senha para login - Número de telefone - Forma de pagamento (incluindo informações de verificação de pagamento relacionadas) - Foto do perfil - Configurações (inclusive de acessibilidade) e preferências - Informações sobre o programa de fidelidade do Uber Partner |
 | b. **Dados demográficos.** Nós coletamos dados demográficos se isso for necessário para ativar determinados recursos. Por exemplo: - Nós coletamos sua data de nascimento e/ou idade para verificar sua elegibilidade para usar produtos ou serviços com restrição de idade, como Uber conta teens, ou se você comprar produtos como bebidas alcoólicas, tabaco ou cannabis. - Nós coletamos ou deduzimos seu gênero para habilitar o Recurso U-Elas e para fins de marketing e publicidade. | - Idade ou data de nascimento - Gênero ou gênero inferido (com base no primeiro nome) |
-| c. **Informações para a confirmação de identidade.** Referem-se aos dados que coletamos para confirmar sua conta ou identidade. Podem incluir dados biométricos que permitem identificar você com base em suas características físicas ou biológicas. Por exemplo, quando usamos a tecnologia de verificação facial, geramos dados biométricos para confirmar que sua conta não esteja sendo usada por outra pessoa, para verificar a sua idade ou para evitar a criação de contas fraudulentas. | - Documentos de identificação emitidos pelo governo, como carteiras de habilitação ou passaportes (que podem conter fotos e números de identificação, data de validade e dados demográficos) - Selfies enviadas pelos usuários - Informações de verificação facial |
-| d. **Conteúdo do usuário.** Refere-se aos dados que coletamos quando você: - usa recursos que permitem criar Listas ou avaliações de restaurantes ou estabelecimentos. - envia fotos e gravações (inclusive aquelas enviadas para fins de suporte ao usuário). - avalia ou deixa comentários sobre motoristas e entregadores parceiros, restaurantes ou estabelecimentos; ou quando eles deixam comentários sobre você. Acesse este link para saber como as avaliações enviadas por outros usuários são determinadas e usadas. - responde a uma pesquisa. | - Avaliações ou comentários - Listas ou avaliações de restaurantes ou estabelecimentos criadas pelo usuário - Fotos e gravações de áudio ou vídeo enviadas, incluindo gravações de áudio no app, e conteúdo gerado pelo usuário - Respostas da pesquisa |
+| c. **Informações de verificação de identidade.** São os dados que coletamos para verificar sua conta, idade, identidade ou elegibilidade para determinados produtos. Isso pode incluir dados biométricos que permitem verificar sua identidade com base em suas características físicas ou biológicas. Por exemplo, dados biométricos são gerados quando usamos tecnologia de verificação facial para confirmar que ninguém além de você está usando sua conta ou para impedir a criação de contas fraudulentas. | - Documentos de identificação emitidos pelo governo, como carteiras de habilitação ou passaportes (que podem conter fotos e números de identificação, data de validade e dados demográficos) - Selfies enviadas pelos usuários - Informações de verificação facial |
+| d. **Conteúdo do usuário.** Refere-se aos dados que coletamos quando você: - usa recursos que permitem criar Listas ou avaliações de restaurantes ou estabelecimentos. - envia fotos e gravações (inclusive aquelas enviadas para fins de suporte ao usuário). - avalia ou deixa comentários sobre motoristas e entregadores parceiros, restaurantes ou estabelecimentos; ou quando eles deixam comentários sobre você. Acesse este link para saber como as avaliações enviadas por outros usuários são determinadas e usadas. - responde a uma pesquisa. | - Avaliações e/ou comentários - Listas ou avaliações de restaurantes ou estabelecimentos comerciais criadas por usuários - Gravações de voz e transcrições - Conteúdo gerado por usuários - Respostas da pesquisa - Fotos e gravações de áudio e vídeo enviadas |
 
-**2. Dados coletados quando você usa nossos serviços**: Isso inclui:
+**2. Dados coletados quando você usa nossos serviços.** Isso inclui:
 
 | Categoria dos dados | Tipos de dados |
 | --- | --- |
 | a. **Dados de localização.** Quando você solicita uma viagem, acompanhamos a localização do motorista parceiro durante o trajeto e conectamos esses dados à sua conta. Isso nos permite exibir a sua localização durante a viagem. Nós também determinamos sua localização aproximada e podemos determinar sua localização exata se você permitir nas configurações do seu telefone. Se você permitir, coletaremos sua localização exata do momento em que solicitar uma viagem ou fazer um pedido até que ela seja concluída ou o pedido seja entregue. Também coletamos esses dados quando você está com o app da Uber aberto na tela do seu telefone. Você pode usar o app da Uber sem a permissão de coleta da sua localização exata por nossa parte. No entanto, isso pode ser menos conveniente para você, inclusive porque você precisará digitar sua localização no telefone em vez de permitir que a gente detecte o local para você. Consulte a seção "**Opções e transparência**" abaixo para saber como controlar se a Uber pode coletar seus dados de localização precisos. | - Localização aproximada - Localização exata |
-| b. **Informações da viagem/pedido.** Referem-se às informações que coletamos sobre sua viagem ou pedido, inclusive pedidos feitos pelos recursos de pagamento como convidado. | - Informações de pagamento (inclusive valor cobrado e forma de pagamento) - Comprovante de entrega (inclusive foto ou assinatura) - Instruções especiais, alergias ou preferências alimentares - Estatísticas derivadas de informações de viagens/pedidos anteriores, como - Médias, por exemplo o tamanho médio dos pedidos - Taxas de cancelamentos - Total de viagens/pedidos - Informações da viagem ou do pedido, inclusive - Data e horário - Endereços de embarque/retirada e desembarque/entrega solicitados - Distância percorrida - Nome e local do restaurante ou estabelecimento - Itens pedidos - Valor do pedido - Número de identificação fiscal (quando exigido pelos regulamentos locais) |
-| c. **Dados de uso.** Refere-se aos dados sobre como você interage com os apps e sites da Uber. | - Falhas no app e outras atividades do sistema - Datas e horários de acesso - Recursos do app ou páginas visualizadas - Histórico de pesquisas na plataforma da Uber - Dados sobre suas interações com campanhas de marketing e publicidade |
-| d. **Dados do dispositivo.** Referem-se aos dados dos dispositivos que você usa para acessar os apps da Uber. | - Identificadores de publicidade - Tipo de navegador - Dados de deslocamento do dispositivo - Endereço IP ou outros identificadores exclusivos do dispositivo - Modelos de hardware - Dados da rede móvel - Sistemas operacionais e versões - Idiomas de preferência |
-| e. **Dados de comunicação.** Isso se refere aos dados que coletamos quando você (i) entra em contato com o atendimento ao usuário da Uber para reportar uma questão de segurança ou outras consultas e (ii) se comunica com motoristas parceiros e entregadores parceiros por meio dos apps da Uber. | - Tipo de comunicação (telefone ou mensagem de texto) - Conteúdo (incluindo gravações de áudio e de chamadas telefônicas, transcrições de chamadas e registros de chat) - Data e horário |
-| f. **Gravações no veículo.** Se você fizer uma viagem em um veículo autônomo, coletaremos vídeos de você feitos pelas câmeras da cabine. Também poderemos coletar gravações de áudio, como quando você entra em contato com a Uber durante uma viagem para fins de atendimento ao usuário. | - Gravações visuais e/ou de áudio |
+| b. **Informações sobre viagens/pedidos.** Refere-se aos detalhes que coletamos sobre as viagens que você solicitou, os pedidos que fez (incluindo pedidos feitos por meio da opção de finalizar a compra como visitante) ou as reservas que realizou (incluindo reservas de aluguel de carros e hotéis). | - Informações de pagamento (inclusive valor cobrado e forma de pagamento) - Comprovante de entrega (inclusive foto ou assinatura) - Instruções especiais, alergias ou preferências alimentares - Estatísticas derivadas de informações de viagens/pedidos anteriores, como - Médias, por exemplo o tamanho médio dos pedidos - Taxas de cancelamentos - Total de viagens/pedidos - Informações da viagem ou do pedido, inclusive - Data e horário - Endereços de embarque/retirada e desembarque/entrega solicitados - Distância percorrida - Nome e local do restaurante ou estabelecimento - Itens pedidos - Valor do pedido - Número de identificação fiscal (quando exigido pelos regulamentos locais) |
+| c. **Dados de uso.** Refere-se aos dados sobre como você interage com os apps e sites da Uber. | - Falhas no app e outras atividades do sistema - Navegação e histórico de navegação no app/site da Uber, incluindo o histórico de buscas - Uso dos recursos do app - Dados de engajamento e interação, incluindo: - Atividade de rolagem - Datas, horários, frequência, duração, variabilidade e padrões das sessões - Tempo de uso do app - Dados sobre suas interações com campanhas de marketing e publicidade |
+| d. **Dados do dispositivo.** Referem-se aos dados dos dispositivos que você usa para acessar os apps da Uber. | - Identificadores de publicidade, como o ID de publicidade do dispositivo móvel - Tipo de navegador - Dados de movimento do dispositivo - Endereço IP do dispositivo ou outros identificadores exclusivos do dispositivo - Modelos de hardware - Dados da rede móvel - Sistemas operacionais e versões - Idiomas de preferência |
+| e. **Dados de comunicação.** São os dados que coletamos quando você (i) entra em contato com a Uber para obter suporte, relatar uma preocupação com a segurança ou fazer outras perguntas e (ii) se comunica com motoristas parceiros, entregadores e estabelecimentos pelos apps da Uber. Saiba mais sobre a inteligência aplicada às comunicações na Uber aqui. | - Tipo de comunicação (ligação ou mensagem de texto) - Conteúdo das comunicações (incluindo gravações de chamadas telefônicas, transcrições de chamadas e registros de conversas) - Fotos e gravações de áudio ou vídeo enviadas, incluindo gravações de áudio feitas no app - Data e hora |
+| f. **Gravações de veículos autônomos.** Se você fizer uma viagem em um veículo autônomo pelos apps da Uber, poderemos coletar vídeos seus captados por câmeras internas, além de gravações de áudio, como quando você entra em contato com o suporte da Uber durante a viagem. Também poderemos processar dados de vídeo e áudio de câmeras e sensores externos quando necessário para prestar assistência. Saiba mais sobre mobilidade autônoma e entregas autônomas aqui. | - Gravações visuais e/ou de áudio |
 
-**3. Dados de outras fontes**: Entre eles:
+**3. Dados de outras fontes.** Isso inclui:
 
 | Categoria dos dados | Tipos de dados |
 | --- | --- |
-| a. **Autoridades policiais/jurídicas, autoridades de saúde e outras autoridades governamentais.** | - Nome - Informações de contato - Informações relacionadas a autoridades policiais/jurídicas, saúde ou outras investigações |
-| b. **Parceiros de marketing, anunciantes e prestadores de serviços.** Estão incluídos bancos em conexão com programas de Cash Back\* e revendedores de dados.\* | - Dados de uso, incluindo seu envolvimento com campanhas de marketing e publicidade - Contato - Dispositivo - Dados adicionais, como dados demográficos (faixa etária, faixa de renda familiar, gênero), interesses gerais e estilo de vida, comportamento geral de compra, preferências de visualização e hábitos de streaming.\* |
+| a. **Autoridades policiais/jurídicas, autoridades de saúde e outras autoridades governamentais.** | - Nome - Informações de contato - Documentos de identificação emitidos pelo governo - Informações relacionadas a investigações policiais, de saúde ou de outra natureza |
+| b. **Parceiros de marketing, anunciantes e prestadores de serviços.** Estão incluídos bancos em conexão com programas de Cash Back\* e revendedores de dados.\* | - Dados de uso, incluindo seu histórico de navegação e suas interações com campanhas de marketing e publicidade - Informações de contato - Dispositivo - Dados de enriquecimento, como informações demográficas (faixa etária, faixa de ganhos familiares, gênero), interesses gerais e estilo de vida, hábitos gerais de compra, preferências de visualização e hábitos de streaming.\* |
 | c. **Prestadores de serviços que nos ajudam a verificar sua identidade ou detectar fraudes.** | - Confirmação sobre se as informações da sua conta estão relacionadas a pessoas conhecidas - Nome - Informações de contato - Data de nascimento - Informações relacionadas à operadora de telefonia móvel associada ao seu telefone, como nome da operadora e tipo de rede - Documentos de identificação oficiais, como carteira de habilitação ou passaporte, e informações relacionadas (como números de identificação, data de validade e dados demográficos) |
-| d. **Proprietários de contas da Uber.** Isso se refere a proprietários de contas da Uber que solicitam serviços para você (como amigos ou membros da família) ou que permitem que você solicite serviços por meio das contas deles (como clientes de empresas). | - Nome - Informações de contato - Localização - Informações da viagem/pedido |
+| d. **Proprietários de contas da Uber.** Isso se refere a proprietários de contas da Uber que solicitam serviços para você (como amigos ou membros da família) ou que permitem que você solicite serviços por meio das contas deles (como clientes de empresas). | - Nome - Informações de contato - Localização - Informações da viagem/do pedido - Dados demográficos - Documentos de identificação dos usuários do Uber School |
 | e. **Parceiros comerciais da Uber (criação e acesso à conta e APIs).** A Uber pode receber seus dados de parceiros comerciais por meio dos quais você cria ou acessa sua conta da Uber, como provedores de serviços de pagamento, serviços de redes sociais, parceiros de programas de fidelidade ou apps e sites que usam as APIs da Uber ou cujas APIs a Uber usa. | Varia de acordo com o parceiro de negócios que você usa para criar ou acessar sua conta da Uber ou da API usada. |
 | f. **Parceiros comerciais da Uber (cartões de débito ou crédito).** A Uber pode receber seus dados de parceiros comerciais relacionados a cartões de débito ou crédito emitidos por uma instituição financeira em parceria com a Uber, na medida em que forem divulgados nos termos e condições do cartão. | - Informações de atividade do cartão de débito ou crédito |
 | g. **Usuários ou outras pessoas que fornecem informações relacionadas a problemas, reclamações ou contestações de suporte ao usuário.** | - Nome - Evidências relacionadas a acidentes, conflitos, pedidos de indenização ou contestações (que podem incluir fotos ou gravações de você, incluindo imagens da câmera veicular e vídeos que os motoristas parceiros enviam pelo recurso U-Gravação ou gravações de vídeo compartilhadas por parceiros gestores de veículos) |
-| h. **Usuários participantes dos programas de indicação da Uber.** Por exemplo, se outro usuário indicar você para a Uber, receberemos seus dados desse usuário. | - Informações de contato - Nome e sobrenome |
-|
+| h. **Usuários participantes dos programas de indicação da Uber.** Por exemplo, se outro usuário indicar você para a Uber, receberemos seus dados desse usuário. | - Nome e sobrenome - Informações de contato |
+| i. **Third-party fleet/taxi operators.** When you request a trip operated by a third-party fleet/taxi operator, we may receive booking and trip data to allow Uber to collect relevant fees. | - Date and time - Pickup and dropoff addresses - Distance traveled |
 
 ### B. Como usamos os dados
 
-**A Uber usa dados para possibilitar viagens, entregas e outros produtos e serviços de forma confiável e prática. Nós também usamos dados:**
+**Uber uses data to enable reliable and convenient transportation, delivery, and other products and services. We also use data:**
 
-- **Para melhorar a proteção e segurança de nossos usuários e serviços e para prevenir e detectar fraudes**
-- **Para marketing e publicidade**
-- **Para permitir a comunicação entre os usuários**
-- **Para o atendimento ao usuário**
-- **Para pesquisa e desenvolvimento**
-- **Para enviar comunicações não relacionadas a marketing aos usuários**
-- **Em conexão com procedimentos legais**
+- **To enhance the safety and security of our users and services, and to prevent and detect fraud**
+- **For marketing and advertising, and tailored and relevant promotions**
+- **To enable communications between users**
+- **For customer support**
+- **For research and development**
+- **To send non-marketing communications to users**
+- **In connection with legal proceedings**
 
-**1. Para prestar os nossos serviços.** A Uber usa dados para oferecer, personalizar, manter e melhorar produtos e serviços.
+**1. Para oferecer nossos produtos e serviços.** A Uber usa dados para oferecer, personalizar, manter e aprimorar nossos produtos e serviços. Para saber como a Uber define os valores, confira o processo de definição de valores da Uber aqui.
 
 | Usos de dados | Os dados usados incluem |
 | --- | --- |
 | a. **Criar e atualizar sua conta** | - Conta - Dados demográficos - Local |
-| b. **Fornecer serviços e recursos.** Isso inclui: - Permitir a navegação para partidas e chegadas, calcular a previsão de chegada e acompanhar o andamento de viagens ou entregas - Encontrar motoristas ou entregadores parceiros disponíveis quando você solicitar transporte ou entregas - Ativar recursos que envolvam o compartilhamento de dados, como compartilhamento da previsão de chegada e divisão do valor da viagem - Ativar recursos de acessibilidade - Ativar recursos que envolvam a vinculação de contas, como a vinculação com programas de fidelidade do Uber Partner - Facilitar e otimizar a reserva, retirada e devolução de carros alugados por meio do Uber Rent | - Conta - Dados de outras fontes - Dados demográficos - Dispositivo - Avaliações |
+| b. **Fornecer serviços e recursos.** Isso inclui: - Permitir a navegação para partidas e chegadas, calcular a previsão de chegada e acompanhar o andamento de viagens ou entregas - Encontrar motoristas ou entregadores parceiros disponíveis quando você solicitar transporte ou entregas - Ativar recursos que envolvam o compartilhamento de dados, como compartilhamento da previsão de chegada e divisão do valor da viagem - Ativar recursos de acessibilidade - Ativar recursos que envolvam a vinculação de contas, como a vinculação com programas de fidelidade do Uber Partner - Facilitar e otimizar a reserva, retirada e devolução de carros alugados por meio do Uber Rent | - Conta - Dados de outras fontes - Dados demográficos - Dispositivo - Informações sobre a verificação de identidade - Localização - Conteúdo do usuário - Avaliações e/ou comentários |
 | c. **Calcular os preços do usuário/destinatário e os valores do motorista/entregador parceiro**. | - Localização - Viagem/pedido |
-| d. **Processar repasses de ganhos e ativar produtos de repasse de ganhos e dinheiro eletrônico, como o Uber Money.** | - Conta - Dados de outras fontes - Dados demográficos - Viagem/pedido |
-| e. **Personalizar sua conta.** Por exemplo, nós podemos apresentar recomendações personalizadas de restaurantes ou pratos, ou mesmo sugestões de viagens, com base em seus pedidos anteriores, viagens e locais de entrega. | - Conta - Dispositivo - Localização - Viagem/pedido - Uso |
-| f. **Fornecer atualizações de viagens ou entregas e gerar recibos.** | - Conta - Viagem/pedido |
-| g. **Informar sobre alterações nos nossos termos, serviços ou políticas.** | - Conta - Viagem/pedido |
-| h. **Realizar as operações necessárias para a manutenção dos nossos serviços, inclusive soluções de bugs de software e problemas operacionais.** | - Conta - Dispositivo - Uso |
+| d. **Processar repasses de ganhos e ativar produtos de repasse de ganhos e dinheiro eletrônico, como o Uber Money.** | - Conta - Número de identificação fiscal (apenas em determinadas jurisdições, quando exigido pela legislação local) - Dados de outras fontes - Dados demográficos - Informações da viagem/do pedido - Dispositivo (incluindo o endereço IP, quando exigido pelas normas locais) |
+| e. **Personalizar sua conta.** Por exemplo, nós podemos apresentar recomendações personalizadas de restaurantes ou pratos, ou mesmo sugestões de viagens, com base em seus pedidos anteriores, viagens e locais de entrega. | - Conta - Dispositivo - Localização - Informações da viagem/do pedido - Dados de uso - Dados demográficos (incluindo idade e gênero) |
+| f. **Fornecer atualizações de viagens ou entregas e gerar recibos.** | - Conta - Número de identificação fiscal (apenas em determinadas jurisdições, quando exigido pela legislação local) - Informações da viagem/do pedido |
+| g. **Informando você sobre alterações em nossos termos, serviços ou políticas.** | - Conta - Informações da viagem/pedido |
+| h. **Realizar as operações necessárias para a manutenção dos nossos serviços, inclusive soluções de bugs de software e problemas operacionais.** | - Conta - Dispositivo - Dados de uso |
 
-**2. Para a segurança, prevenção e detecção de fraudes.** Usamos dados para ajudar a manter a segurança dos nossos serviços e usuários.
+**2. Para fins de segurança, proteção, prevenção e detecção de fraudes.** Usamos seus dados para ajudar a manter a segurança e a proteção dos nossos serviços e usuários.
 
 | Usos de dados | Os dados usados incluem |
 | --- | --- |
-| a. **Confirmar sua conta, identidade ou conformidade com os requisitos de segurança.** Isso inclui: - Verificar se você é quem diz ser usando as informações da conta fornecidas por você durante o cadastro (como nome, informações de contato, data de nascimento ou informações de pagamento), além de informações de bancos de dados de terceiros para prevenção de fraudes e identidade. - Verificar a sua idade e verificar se a sua conta está sendo usada por você e não por outra pessoa: - coletando seu número de identificação e/ou uma foto do seu documento de identificação e efetuando uma verificação para confirmar que ele seja válido, esteja inalterado e que nenhuma outra conta esteja associada a ele.\* - Coletar uma selfie em tempo real que nós comparamos com a foto do seu documento de identificação ou do seu perfil para confirmar que as fotos sejam da mesma pessoa.\* - Verificar sua identidade e/ou idade coletando uma foto do seu documento de identidade quando você aluga uma bicicleta ou um patinete, obtém a entrega de itens restritos por idade, como bebidas alcoólicas, tabaco ou cannabis, ou ao usar produtos como o Uber Rent e o Uber Envios. - Confirmar, ao alugar uma bicicleta ou patinete pelos apps da Uber, que você está usando capacete ou outros equipamentos de segurança obrigatório, coletando uma selfie em tempo real e usando a tecnologia de confirmação de objetos. - Confirmar sua qualificação para fazer a assinatura do Uber One para Estudantes. | - Conta - Dados de outras fontes (bancos de dados de terceiros) - Dados demográficos - Confirmação de identidade - Gravações no veículo - Conteúdo do usuário |
-| b. **Evitar, detectar e combater fraudes, inclusive por usuários convidados.** | - Conta - Comunicações entre usuários - Dados de outras fontes (dados do motorista parceiro) - Dados demográficos - Dispositivo - Verificação de identidade - Localização - Viagem/pedido - Uso |
-| c. **Prever e ajudar a evitar pareamentos de usuários que possam resultar em um risco maior de conflito,**\* **ou em que um usuário tenha deixado uma avaliação baixa para o outro (por exemplo, uma estrela).** | - Conta - Viagem/pedido (inclusive taxas de cancelamentos) - Uso - Conteúdo do usuário (avaliações e incidentes reportados) |
-| d. **Oferecer suporte em tempo real de especialistas em segurança durante viagens ou entregas.** | - Conta (telefone, nome do usuário, informações do veículo) - Localização - Viagem/pedido - Conteúdo do usuário |
+| a. **Confirmar sua conta, identidade ou conformidade com os requisitos de segurança.** Isso inclui: - Verificar se você é quem diz ser usando as informações da conta fornecidas por você durante o cadastro (como nome, informações de contato, data de nascimento ou informações de pagamento), além de informações de bancos de dados de terceiros para prevenção de fraudes e identidade. - Verificar a sua idade e verificar se a sua conta está sendo usada por você e não por outra pessoa: - coletando seu número de identificação e/ou uma foto do seu documento de identificação e efetuando uma verificação para confirmar que ele seja válido, esteja inalterado e que nenhuma outra conta esteja associada a ele.\* - Coletar uma selfie em tempo real que nós comparamos com a foto do seu documento de identificação ou do seu perfil para confirmar que as fotos sejam da mesma pessoa.\* - Verificar sua identidade e/ou idade coletando uma foto do seu documento de identidade quando você aluga uma bicicleta ou um patinete, obtém a entrega de itens restritos por idade, como bebidas alcoólicas, tabaco ou cannabis, ou ao usar produtos como o Uber Rent e o Uber Envios. - Confirmar, ao alugar uma bicicleta ou patinete pelos apps da Uber, que você está usando capacete ou outros equipamentos de segurança obrigatório, coletando uma selfie em tempo real e usando a tecnologia de confirmação de objetos. - Confirmar sua qualificação para fazer a assinatura do Uber One para Estudantes. | - Conta - Dados de outras fontes - Dados demográficos - Verificação de identidade - Gravações de veículos autônomos |
+| b. **Evitar, detectar e combater fraudes, inclusive por usuários convidados.** | - Conta - Comunicações - Dados de outras fontes - Dados demográficos - Dispositivo - Verificação de identidade - Localização - Informações da viagem/do pedido - Dados de uso |
+| c. **Prever e ajudar a evitar pareamentos de usuários que possam resultar em um risco maior de conflito,**\* **ou em que um usuário tenha deixado uma avaliação baixa para o outro (por exemplo, uma estrela).** | - Conta - Localização - Informações da viagem/do pedido - Dados de uso - Conteúdo do usuário - Avaliações e/ou comentários - Comunicações |
+| d. **Oferecer suporte em tempo real, inclusive de especialistas em segurança durante viagens ou entregas.** | - Conta - Localização - Informações da viagem/do pedido - Comunicações - Gravações de veículos autônomos |
 | e. **Aplicação dos Termos e Condições, do Código da Comunidade Uber e de outras políticas e padrões da Uber comunicados a você.** | - Conta - Comunicações - Dados de outras fontes (dados do motorista parceiro) - Dispositivo - Verificação de identidade - Gravações no veículo - Localização - Viagem/pedido - Uso |
 
 **3. Para marketing e publicidade.** A Uber usa dados (exceto de Usuários Convidados) para promover seus serviços e os serviços dos respectivos parceiros.
 
 | Usos de dados | Os dados usados incluem |
 | --- | --- |
-| a. **Personalizar marketing e anúncios relacionados aos produtos e serviços da Uber e àqueles oferecidos por outras empresas.** Por exemplo, a Uber pode: - Usar seus dados pessoais para apurar seus interesses, preferências ou características e personalizar os anúncios que mostramos a você. - Enviar notificações push sugerindo seus destinos ou estabelecimentos favoritos ou enviar mensagens no app com reduções ou promoções de produtos ou estabelecimentos similares aos que você já pediu. - Exibir anúncios personalizados nos apps da Uber ou em apps ou sites de outras empresas. Para isso, a Uber cria grupos ou públicos com base nos seus interesses, preferências ou características e prioriza os anúncios a serem mostrados a você com base no público que nossos anunciantes desejam alcançar. - Personalizar listas patrocinadas, benefícios ou promoções para restaurantes e estabelecimentos disponíveis na Uber. | - Conta - Dados de outras fontes - Dados demográficos (inclusive gênero deduzido) - Dispositivo - Localização - Viagem/pedido - Uso |
-| b. **Exibição de anúncios que são segmentados com base em dados sobre sua solicitação de viagem ou pedido de entrega atuais, incluindo o horário da solicitação ou do pedido e os serviços solicitados.** Por exemplo, se você solicitar uma viagem até um supermercado, poderemos exibir anúncios no app de produtos de terceiros que possam estar disponíveis nesse supermercado. | - Conta - Dados de outras fontes - Dados demográficos (inclusive gênero deduzido) - Dispositivo - Local - Informações da viagem/pedido - Uso |
-| c. **Medir a eficácia do marketing e dos anúncios e otimizar nossas campanhas de marketing e publicidade.** Por exemplo, a Uber pode: - usar seus dados para determinar se o seu uso dos nossos apps e sites pode ser atribuído a campanhas de marketing específicas sobre produtos e serviços da Uber. - usar os dados da sua interação com os anúncios para ajudar nossos anunciantes a apurar o desempenho das respectivas campanhas publicitárias veiculadas pela Uber. | - Conta - Dispositivo - Uso |
+| a. **Personalizar marketing e anúncios relacionados aos produtos e serviços da Uber e àqueles oferecidos por outras empresas.** Por exemplo, a Uber pode: - Usar seus dados pessoais para apurar seus interesses, preferências ou características e personalizar os anúncios que mostramos a você. - Enviar notificações push sugerindo seus destinos ou estabelecimentos favoritos ou enviar mensagens no app com reduções ou promoções de produtos ou estabelecimentos similares aos que você já pediu. - Exibir anúncios personalizados nos apps da Uber ou em apps ou sites de outras empresas. Para isso, a Uber cria grupos ou públicos com base nos seus interesses, preferências ou características e prioriza os anúncios a serem mostrados a você com base no público que nossos anunciantes desejam alcançar. - Personalizar listas patrocinadas, benefícios ou promoções para restaurantes e estabelecimentos disponíveis na Uber. | - Conta - Dados demográficos (incluindo idade e gênero inferido) - Dispositivo - Localização - Informações da viagem/do pedido - Dados de outras fontes - Dados de uso |
+| b. **Exibição de anúncios que são segmentados com base em dados sobre sua solicitação de viagem ou pedido de entrega atuais, incluindo o horário da solicitação ou do pedido e os serviços solicitados.** Por exemplo, se você solicitar uma viagem até um supermercado, poderemos exibir anúncios no app de produtos de terceiros que possam estar disponíveis nesse supermercado. | - Conta - Dispositivo - Localização - Informações da viagem/do pedido |
+| c. **Medir a eficácia do marketing e dos anúncios e otimizar nossas campanhas de marketing e publicidade.** Por exemplo, a Uber pode: - usar seus dados para determinar se o seu uso dos nossos apps e sites pode ser atribuído a campanhas de marketing específicas sobre produtos e serviços da Uber. - usar os dados da sua interação com os anúncios para ajudar nossos anunciantes a apurar o desempenho das respectivas campanhas publicitárias veiculadas pela Uber. | - Conta - Localização - Dispositivo - Dados de outras fontes - Dados demográficos (incluindo idade e gênero inferido) - Informações da viagem/do pedido - Dados de uso |
+| d. **Measuring the effectiveness of marketing and ads, and optimizing our advertising and marketing campaigns.** For example, Uber may: - Use your data to determine whether your usage of our apps and websites can be attributed to specific marketing campaigns about Uber products and services - Use data about your interaction with ads to help our advertisers understand the performance of their ad campaigns served by Uber | - Conta - Dispositivo - Dados de uso |
+| e. **Personalizing promotions and discounts relating to Uber products and services, and those offered in connection with merchants and other partners. Uber does not use protected or sensitive characteristics—such as race, ethnicity, gender, disability status, or political affiliation—as inputs to set promotions.** For example, Uber may: - Use your trip or order history and your usage data to offer you personalized promotions and discounts on rides and orders, including to determine which promotional offers may be most relevant to you - Share your preferences and relevant order history with merchants on our platform to enable them to offer you relevant promotions and discounts for their offerings - Offer promotions in connection with merchants or other partners based on eligibility criteria applicable to the offer, which may include the products or services you use | - Conta - Localização - Informações da viagem/do pedido - Dados de uso - Dados de outras fontes - Dispositivo - Sistemas operacionais e versões - Conteúdo do usuário - Comunicações |
 
 **4. Para permitir a comunicação entre os usuários.**
 
 | Usos de dados | Os dados usados incluem |
 | --- | --- |
-| Por exemplo, um motorista parceiro pode enviar uma mensagem ou ligar para confirmar um local de partida, você pode ligar para um motorista parceiro para recuperar um objeto perdido, ou um restaurante ou um entregador parceiro pode entrar em contato com você com informações sobre o seu pedido. | - Conta - Dispositivo - Uso |
+| Por exemplo, um motorista parceiro pode enviar uma mensagem ou ligar para confirmar um local de partida, você pode ligar para um motorista parceiro para recuperar um objeto perdido, ou um restaurante ou um entregador parceiro pode entrar em contato com você com informações sobre o seu pedido. | - Conta - Dispositivo - Comunicações - Informações da viagem/do pedido - Dados de uso |
 
 **5. Para o atendimento ao usuário.**
 
 | Usos de dados | Os dados usados incluem |
 | --- | --- |
-| Isso inclui investigar e responder a preocupações dos usuários, inclusive investigar conduta imprópria reportada por usuários (como mensagens inadequadas ou fraude), monitorar e melhorar nossas respostas e processos de atendimento ao usuário e identificar possíveis participantes em estudos de pesquisa relacionados com problemas de atendimento ao usuário. A Uber pode usar ferramentas de IA generativa para esses fins. | - Conta - Comunicações - Dispositivo - Informações de confirmação de identidade - Dados de outras fontes - Localização - Uso - Conteúdo do usuário - Viagem/pedido - Gravações no veículo |
+| Isso inclui investigar e responder a preocupações dos usuários, inclusive investigar conduta imprópria reportada por usuários (como mensagens inadequadas ou fraude), monitorar e melhorar nossas respostas e processos de atendimento ao usuário e identificar possíveis participantes em estudos de pesquisa relacionados com problemas de atendimento ao usuário. A Uber pode usar ferramentas de IA generativa para esses fins. | - Conta - Comunicações - Dados de outras fontes - Dispositivo - Verificação de identidade - Localização - Dados de uso - Conteúdo do usuário - Informações da viagem/do pedido - Gravações de veículos autônomos |
 
 **6. Para pesquisa e desenvolvimento.**
 
 | Usos de dados | Os dados usados incluem |
 | --- | --- |
-| Nós usamos os dados para fins de análise, pesquisa e desenvolvimento de produtos, incluindo o treinamento de modelos de aprendizado de máquina. Isso nos ajuda a tornar nossos serviços mais práticos e fáceis de usar, a contribuir para que se tornem mais seguros, bem como desenvolver novos serviços e recursos. | - Conta - Comunicações - Dados de outras fontes - Dados demográficos - Dispositivo - Verificação de identidade - Localização - Uso - Conteúdo do usuário - Viagem/pedido - Gravações no veículo |
+| Nós usamos os dados para fins de análise, pesquisa e desenvolvimento de produtos, incluindo o treinamento de modelos de aprendizado de máquina. Isso nos ajuda a tornar nossos serviços mais práticos e fáceis de usar, a contribuir para que se tornem mais seguros, bem como desenvolver novos serviços e recursos. | - Conta - Comunicações - Dados de outras fontes - Dados demográficos - Dispositivo - Verificação de identidade - Localização - Dados de uso - Conteúdo do usuário - Informações da viagem/do pedido - Gravações de veículos autônomos |
 
 **7. Para comunicações sem fins de marketing.**
 
@@ -267,7 +258,7 @@ A Uber coleta os seguintes dados:
 
 | Usos de dados | Os dados usados incluem |
 | --- | --- |
-| Nós usamos dados para investigar ou tratar de reclamações ou contestações relacionadas ao uso dos serviços da Uber; para cumprir as exigências de e/ou para fins de conformidade com leis aplicáveis, regulamentos, licenças ou contratos de operação ou apólices de seguro; ou de acordo com um processo legal ou solicitação governamental, inclusive de autoridades policiais/jurídicas. | - Conta - Comunicações - Dados de outras fontes - Dados demográficos - Dispositivo - Verificação de identidade - Localização - Uso - Conteúdo do usuário - Viagem/pedido - Gravações no veículo |
+| Nós usamos dados para investigar ou tratar de reclamações ou contestações relacionadas ao uso dos serviços da Uber; para cumprir as exigências de e/ou para fins de conformidade com leis aplicáveis, regulamentos, licenças ou contratos de operação ou apólices de seguro; ou de acordo com um processo legal ou solicitação governamental, inclusive de autoridades policiais/jurídicas. | - Conta - Comunicações - Dados de outras fontes - Dados demográficos - Dispositivo - Verificação de identidade - Localização - Dados de uso - Conteúdo do usuário - Informações da viagem/do pedido - Gravações de veículos autônomos |
 
 ### C. Processos principais automatizados
 
@@ -341,19 +332,17 @@ Consulte nosso Aviso sobre cookies para obter mais informações relacionadas ao
 
 A Uber pode compartilhar dados:
 
-**1. Com outros usuários**
-
-Isso pode incluir o compartilhamento de dados com:
+**1. Com outros usuários.** Isso pode incluir o compartilhamento de dados com:
 
 | Destinatário | Dados compartilhados |
 | --- | --- |
 | **Seu motorista parceiro** | - Conta - Nome - Avaliação - Locais de partida e/ou destino - Configurações (inclusive de acessibilidade) e preferências |
-| **Outros usuários durante viagens compartilhadas ou destinatários de presentes** | - Conta - Nome |
+| **Outros usuários em viagens compartilhadas ou destinatários de presentes** | - Conta - Nome |
 | **Restaurantes/estabelecimentos onde você faz o pedido e o entregador parceiro** | - Conta - Nome - Informações do pedido - Endereço de entrega (inclusive com restaurantes/estabelecimentos que fazem entregas com os próprios entregadores para atender ao seu pedido) - Itens solicitados (que podem incluir receita médicas) - Instruções especiais, alergias ou preferências alimentares - Conteúdo do usuário - Comentários - Fotos enviadas para fins de atendimento ao usuário - Avaliações |
-| **O titular de qualquer conta da Uber que você use.** Isso inclui o uso de uma Conta sênior, de uma Uber conta teens ou de qualquer conta vinculada a um Perfil Familiar. Isso também inclui o caso de você solicitar ou receber um serviço de viagem ou entrega como Usuário Convidado. Além disso, se você criar uma conta usando um endereço de e-mail afiliado a um titular de conta da Uber para Empresas (ou seja, seu empregador), nós poderemos compartilhar os dados da sua conta (como nome e endereço de e-mail) com esse titular para ajudar você com as despesas de viagens ou pedidos dessa conta da Uber para Empresas.\* Também poderemos compartilhar informações com o titular da conta sobre questões relacionadas à sua viagem, como incidentes de segurança ou reclamações. | - Conta - Viagem/pedido |
+| **O titular de qualquer conta da Uber que você use.** Isso inclui o uso de uma Conta sênior, de uma Uber conta teens ou de qualquer conta vinculada a um Perfil Familiar. Isso também inclui o caso de você solicitar ou receber um serviço de viagem ou entrega como Usuário Convidado. Além disso, se você criar uma conta usando um endereço de e-mail afiliado a um titular de conta da Uber para Empresas (ou seja, seu empregador), nós poderemos compartilhar os dados da sua conta (como nome e endereço de e-mail) com esse titular para ajudar você com as despesas de viagens ou pedidos dessa conta da Uber para Empresas.\* Também poderemos compartilhar informações com o titular da conta sobre questões relacionadas à sua viagem, como incidentes de segurança ou reclamações. | - Conta - Informações da viagem/do pedido - Localização - Comunicações - Dados demográficos - Idade ou data de nascimento |
 | **Outros destinatários no seu pedido em grupo** | - Conta - Nome - Informações do pedido - Itens solicitados - Instruções especiais ou informações sobre alergias |
-| **Pessoas que indicam você para a Uber.** Podemos compartilhar seus dados conforme necessário para determinar o valor promocional deles devido à indicação | - Viagem/pedido - Número de viagens |
-| **Outros usuários do Uber Eats.** Nós compartilharemos seus dados se você publicar uma avaliação sobre um restaurante ou criar uma Lista dos seus restaurantes favoritos no Uber Eats e definir o compartilhamento da lista como "Público". | - Conta - Nome - Conteúdo do usuário - Listas ou avaliações criadas pelo usuário |
+| **Pessoas que indicam você para a Uber.** Podemos compartilhar seus dados conforme necessário para calcular o valor extra que elas recebem pela indicação. | - Informações da viagem/do pedido - Total de viagens/pedidos |
+| **Outros usuários do Uber Eats.** Compartilhamos seus dados se você publicar uma avaliação de um restaurante ou criar uma Lista dos seus restaurantes favoritos no Uber Eats e definir o compartilhamento da Lista como “Público”. | - Conta - Nome próprio - Conteúdo do usuário - Criadas por usuários: listas ou avaliações |
 
 **2. Mediante solicitação ou com o seu consentimento**
 
@@ -361,11 +350,12 @@ Isso pode incluir o compartilhamento de dados com:
 
 | Destinatário | Dados compartilhados |
 | --- | --- |
-| **Usuários com quem você usa os recursos de compartilhamento de dados.** Isso inclui recursos que permitem que você compartilhe a previsão de chegada e a localização ou divisão do valor. | Dependendo do recurso usado, podem incluir: - Conta - Localização - Viagem/pedido |
-| **Parceiros comerciais da Uber.** Nós compartilhamos dados com empresas cujos apps ou sites você acessa por meio da Uber, inclusive para fins de promoções, concursos ou serviços especializados. | Dependendo do app ou site que você acessar pela Uber e da respectiva finalidade, essas informações poderão incluir: - Conta - Dispositivo - Viagem/pedido |
+| **Usuários com quem você usa os recursos de compartilhamento de dados.** Isso inclui recursos que permitem que você compartilhe a previsão de chegada e a localização ou divisão do valor. | Dependendo do recurso usado, podem incluir: - Conta - Local - Informações da viagem/pedido |
+| **Parceiros comerciais da Uber.** Nós compartilhamos dados com empresas cujos apps ou sites você acessa por meio da Uber, inclusive para fins de promoções, concursos ou serviços especializados. | As informações compartilhadas com parceiros comerciais variam conforme o app, site ou integração que você acessa ou usa por meio da Uber. A Uber informará as categorias de dados compartilhados e as respectivas finalidades de tratamento antes do compartilhamento ou no momento em que ele ocorrer. |
 | **Serviços de emergência.** Nós permitimos que você compartilhe seus dados com a polícia, corpo de bombeiros e os serviços de ambulância em caso de emergência ou após determinados incidentes. Para obter mais informações, acesse as seções **"Opções e transparência"** e **"Compartilhamento de dados para emergência"** abaixo. | - Conta - Nome - Número de telefone - Localização - Viagem/pedido - Embarque/retirada ou desembarque/entrega solicitados |
-| **Seguradoras.** Se você se envolver em um incidente, reportar ou enviar um pedido de indenização relacionado aos serviços do app da Uber a uma seguradora, a Uber compartilhará seus dados com essa seguradora para ajustar ou lidar com o pedido de indenização. | Dados necessários para ajustar ou lidar com a solicitação, que podem incluir: - Conta - Comunicações - Dispositivo - Localização - Viagem/pedido - Uso - Conteúdo do usuário |
-| **Estabelecimentos ou restaurantes.** Se você criar ou adicionar à sua conta de usuário um número de assinatura de fidelidade de restaurante ou estabelecimento, nós compartilharemos esses dados com o restaurante/estabelecimento quando você fizer um pedido nesses locais. Nós também permitimos que você compartilhe seu nome, suas informações de contato e informações de pedidos com restaurantes ou estabelecimentos para receber comunicações de marketing deles. | - Conta - Contato - Endereço de entrega - Nome e sobrenome - Informações da assinatura de fidelidade do restaurante/estabelecimento - Pedido |
+| **Serviços de emergência.** Você pode compartilhar seus dados com a polícia, os bombeiros e os serviços de ambulância em caso de emergência ou após determinados incidentes. Para saber mais, consulte as seções “**Escolha e transparência**” e “**Compartilhamento de dados em situações de emergência**” abaixo. | - Conta - Nome - Número de telefone - Local - Informações de viagens/pedidos - Partida/destino solicitados |
+| **Seguradoras.** Se você estiver envolvido em um incidente ou comunicar ou apresentar um pedido de indenização a uma seguradora relacionado aos serviços da Uber, a Uber compartilhará dados com essa seguradora e/ou com as seguradoras da Uber para analisar ou processar esse pedido. | - Conta - Contato - Endereço de entrega - Nome e sobrenome - Informações da assinatura de fidelidade do restaurante/estabelecimento - Pedido |
+| **Estabelecimentos ou restaurantes.** Se você criar ou adicionar à sua conta de usuário um número de assinatura de fidelidade de restaurante ou estabelecimento, nós compartilharemos esses dados com o restaurante/estabelecimento quando você fizer um pedido nesses locais. Nós também permitimos que você compartilhe seu nome, suas informações de contato e informações de pedidos com restaurantes ou estabelecimentos para receber comunicações de marketing deles. | - Account - Contact - First and last name - Restaurant/merchant loyalty membership info - Order info - Delivery address |
 
 **3. Com prestadores de serviços e parceiros comerciais da Uber**
 
@@ -393,9 +383,9 @@ Aqui estão incluídos os terceiros, ou categorias de terceiros, descritos abaix
 - Parceiros de veículos autônomos que oferecem viagens ou serviços de entrega pelos apps da Uber.
 - Operadores de pátio de veículos autônomos dos locadores que auxiliam na manutenção e nas operações dos veículos acessando os dados de localização e status dos veículos.
 
-**4. Com subsidiárias e afiliadas da Uber**
+**4. Com as subsidiárias e afiliadas da Uber.**
 
-Nós compartilhamos dados com nossas subsidiárias e afiliadas para nos ajudar a prestar nossos serviços ou conduzir o processamento de dados em nosso nome.
+Compartilhamos dados com nossas subsidiárias e afiliadas para nos ajudar a oferecer nossos serviços ou processar dados em nosso nome.
 
 **5. Por motivos legais ou em caso de pedido de indenização ou contestação**
 
@@ -429,7 +419,7 @@ A tabela a seguir lista as práticas de retenção da Uber em relação às cate
 | Dispositivo | Vida útil da conta |
 | Verificação de identidade | 1 ano para documentos de identificação oficiais 3 anos para selfies enviadas pelo usuário |
 | Dados de localização | O que ocorrer primeiro: a vida útil da conta ou 7 anos |
-| Viagem/pedido | O que ocorrer primeiro: a vida útil da conta ou 7 anos |
+| Informações da viagem/do pedido | O que ocorrer primeiro: a vida útil da conta ou 7 anos |
 | Dados de uso | O que ocorrer primeiro: a vida útil da conta ou 7 anos |
 
 Caso a plataforma da Uber não precise reter seus dados para prestar serviços ou para fins de nossas exigências fiscais, de seguro e regulamentares, excluiremos seus dados uma vez que não forem mais necessários para os fins para os quais os coletamos. Esses períodos variam dependendo do tipo de dados e da finalidade da coleta. Por exemplo, geralmente excluímos determinadas informações que usamos para exibir anúncios e promoções personalizadas após aproximadamente um ano, ou antes disso.
@@ -444,14 +434,14 @@ Geralmente, nós excluímos dados até 90 dias depois da solicitação de exclus
 
 ## III. Opções e transparência
 
-**A Uber permite que você acesse e/ou controle os dados que a Uber coleta, inclusive por meio de:**
+**Uber enables you to access and/or control data that Uber collects, including through:**
 
-1. **Configurações de privacidade**
-2. **Permissões do dispositivo**
-3. **Páginas de avaliação no app**
-4. **Opções de marketing e publicidade**
+1. **Privacy settings**
+2. **Device permissions**
+3. **In-app ratings pages**
+4. **Marketing and advertising choices**
 
-**Você também poderá solicitar acesso ou cópias dos seus dados, fazer alterações ou atualizações na sua conta, solicitar a exclusão da sua conta ou solicitar que a Uber restrinja o processamento dos seus dados.**
+**You may also request access to or copies of your data, make changes or updates to your account, request account deletion or request that Uber restrict its processing of your data.**
 
 **1. Configurações de privacidade**
 
@@ -481,11 +471,11 @@ Você pode permitir que a Uber envie notificações push sobre promoções e nov
 
 Acesso a apps de terceiros
 
-Você pode autorizar que aplicativos de terceiros acessem os dados da sua conta da Uber para habilitar recursos adicionais. Você pode revisar/revogar o acesso de apps de terceiros aqui.
+Você pode autorizar aplicativos de terceiros a acessar os dados da sua conta da Uber para habilitar recursos adicionais. Você pode consultar/revogar o acesso desses aplicativos aqui.
 
 **2. Permissões do dispositivo**
 
-A maioria das plataformas de dispositivos móveis (como iOS e Android) definiu que os apps não podem acessar determinados tipos de dados sem a permissão do proprietário do dispositivo. Os métodos para obter essa permissão variam entre as plataformas.
+A maioria das plataformas de dispositivos móveis (como iOS e Android) definiu certos tipos de dados que os apps não podem acessar sem a permissão do proprietário do dispositivo. Cada plataforma tem seus próprios métodos para obter essa permissão. Confira as configurações disponíveis no seu dispositivo ou consulte seu provedor de serviços.
 
 **3. Páginas de avaliação no app**
 
@@ -493,9 +483,9 @@ Depois de cada viagem, você e seu motorista podem avaliar um ao outro em uma es
 
 Você pode encontrar sua avaliação média na seção "Conta" do app da Uber, além de acessar um detalhamento dessa média na Central de privacidade da Uber.
 
-**4. Opções de marketing e publicidade**
+**4. Marketing, promoções e opções de publicidade**
 
-Comunicações de marketing personalizadas da Uber
+Ofertas personalizadas, promoções e comunicações de marketing da Uber.
 
 Você pode escolher se a Uber pode personalizar as comunicações de marketing (como e-mails, notificações push e mensagens no app) sobre produtos e serviços da Uber aqui ou no menu "Anúncios e dados" da Central de Privacidade da Uber.
 
@@ -541,7 +531,7 @@ Além disso, dependendo da sua localização, você pode ter o direito de regist
 
 ### A. Responsável pelo tratamento dos dados e Encarregado da Proteção de Dados
 
-**A Uber Technologies, Inc. é a única responsável pelo tratamento dos dados processados pela Uber quando você usa os serviços da Uber globalmente, exceto quando houver o controle conjunto com outras afiliadas da Uber.**
+**A Uber Technologies, Inc. é a única controladora dos dados tratados pela Uber quando você usa os serviços da Uber em qualquer lugar do mundo, exceto quando atua como controladora conjunta com outras empresas afiliadas da Uber ou conforme descrito nos links específicos de cada país na Seção I acima.**
 
 A Uber Technologies, Inc. ("UTI") é responsável pelo tratamento dos dados processados pela Uber ao usar os serviços dos apps da Uber mundialmente, com a exceção do seguinte:
 
@@ -567,9 +557,9 @@ As leis de proteção de dados de alguns países e regiões, incluindo EEE, Rein
 | Base legal | Descrição | Usos de dados |
 | --- | --- | --- |
 | Contrato | Ao configurar sua conta da Uber e/ou solicitar uma viagem ou entrega, nós celebramos um contrato definido pelos nossos termos e condições para prestar esses serviços. Essa base legal se aplica quando precisamos usar seus dados para prestar os serviços solicitados e cumprir nossas responsabilidades sob esse contrato. | - Calcular os preços do usuário/destinatário e os valores do motorista/entregador parceiro - Criar ou atualizar sua conta - Atendimento ao usuário - Permitir a comunicação entre você e o motorista/entregador parceiro - Habilitar serviços e recursos - Realizar as operações necessárias para manter nossos serviços - Personalizar sua conta - Processar repasses de ganhos - Fornecer atualizações de viagens ou entregas, gerar recibos e informar sobre alterações em nossos termos, serviços ou políticas |
-| Consentimento | Essa base legal se aplica quando notificamos você sobre como coletaremos e usaremos seus dados, e você concorda voluntariamente com o uso dos seus dados (em alguns casos, você pode autorizar a coleta e o uso em um dispositivo ou na configuração da Uber). Nos casos em que dependermos do seu consentimento, você terá o direito de revogá-lo a qualquer momento; nesse caso, interromperemos a coleta e o uso dos seus dados. | - Personalizar anúncios relacionados a produtos e serviços oferecidos por outras empresas - Processar dados sanitários ou outros dados confidenciais, dependendo da região em que você reside |
-| Interesses legítimos | Essa base legal se aplica quando a Uber tem um interesse legítimo em usar seus dados (por exemplo, para fins de segurança, proteção e prevenção e detecção de fraudes), quando o processamento dos dados é necessário para essa finalidade e quando as vantagens de tal finalidade não forem compensadas por riscos à sua privacidade (por exemplo, porque não era esperado por você que a Uber usasse seus dados ou porque isso impediria você de exercer seus direitos). | - Exibir anúncios segmentados com base em dados sobre sua solicitação de viagem ou entrega atual - Medir a eficácia de comunicações de marketing e anúncios - Comunicados sem fins de marketing - Personalizar comunicações de marketing e anúncios relacionados aos produtos e serviços da Uber e àqueles oferecidos por outras empresas - Prever e ajudar a evitar pareamentos de usuários que possam resultar em um risco maior de conflito - Prever, detectar e combater fraudes - Oferecer suporte em tempo real de especialistas em segurança durante viagens ou entregas - Pesquisa e desenvolvimento - Confirmar sua conta, identidade ou conformidade com os requisitos de segurança |
-| Obrigação legal | Essa base legal se aplica quando somos obrigados a usar os seus dados para o cumprimento de leis. | - Para exigências e procedimentos legais |
+| Consentimento | Essa base legal se aplica quando notificamos você sobre como coletaremos e usaremos seus dados, e você concorda voluntariamente com o uso dos seus dados (em alguns casos, você pode autorizar a coleta e o uso em um dispositivo ou na configuração da Uber). Nos casos em que dependermos do seu consentimento, você terá o direito de revogá-lo a qualquer momento; nesse caso, interromperemos a coleta e o uso dos seus dados. | - Personalização de anúncios relacionados a produtos e serviços oferecidos por outras empresas - Usando cookies e tecnologias semelhantes, conforme descrito em nosso Aviso sobre Cookies - Tratamento de dados de saúde ou de outros dados sensíveis, dependendo da região em que você mora |
+| Interesses legítimos | Essa base legal se aplica quando a Uber tem uma finalidade legítima de usar seus dados (por exemplo, para fins de segurança, proteção e prevenção e detecção de fraudes), quando o processamento dos dados é necessário para essa finalidade e quando as vantagens de tal finalidade não forem compensadas por riscos à sua privacidade (por exemplo, porque não era esperado por você que a Uber usasse seus dados ou porque isso impediria você de exercer seus direitos). | - Exibir anúncios segmentados com base em dados sobre sua solicitação de viagem ou entrega atual - Medir a eficácia de comunicações de marketing e anúncios - Comunicados sem fins de marketing - Personalizar comunicações de marketing e anúncios relacionados aos produtos e serviços da Uber e àqueles oferecidos por outras empresas - Prever e ajudar a evitar pareamentos de usuários que possam resultar em um risco maior de conflito - Prever, detectar e combater fraudes - Oferecer suporte em tempo real de especialistas em segurança durante viagens ou entregas - Pesquisa e desenvolvimento - Confirmar sua conta, identidade ou conformidade com os requisitos de segurança |
+| Obrigação legal | Essa base legal se aplica quando precisamos usar seus dados para cumprir a lei. | - Para exigências e procedimentos legais |
 
 ### C. Estrutura legal para transferências de dados
 
@@ -611,3 +601,5 @@ Saiba mais sobre o DPF UE-EUA e o DPF Suíça-EUA aqui e veja a certificação d
 Podemos atualizar esse aviso ocasionalmente. Se fizermos alterações significativas, notificaremos você com antecedência por meio dos apps da Uber ou outros meios, como e-mail. Recomendamos que você reveja periodicamente esse aviso para obter as informações mais recentes sobre nossas práticas de privacidade.
 
 O uso dos nossos serviços depois de uma alteração constitui o consentimento com o aviso de alteração dentro do limite permitido por lei.
+
+Versão anterior do Aviso de Privacidade
