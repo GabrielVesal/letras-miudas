@@ -19,8 +19,8 @@ na [página de estatísticas](https://gabrielvesal.github.io/letras-miudas/).
 | [Caixa · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/caixa/termos-de-uso.md) | 16 | jan/2015 |
 | [Apple · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/apple/politica-de-privacidade.md) | 15 | jun/2019 |
 | [Microsoft · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/microsoft/politica-de-privacidade.md) | 15 | out/2024 |
+| [Uber · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md) | 15 | abr/2025 |
 | [TIM · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/tim/politica-de-privacidade.md) | 14 | out/2022 |
-| [Uber · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md) | 14 | abr/2025 |
 | [Apple · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/apple/termos-de-uso.md) | 13 | jul/2018 |
 | [GitHub · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/github/termos-de-uso.md) | 13 | mar/2022 |
 
@@ -42,7 +42,7 @@ Tempo de leitura a 238 palavras por minuto, a média de leitura silenciosa de ad
 | [Hotmart · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/hotmart/termos-de-uso.md) | 13.140 | 55 min |
 | [Booking.com · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/booking/politica-de-privacidade.md) | 12.783 | 54 min |
 | [Temu · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/temu/termos-de-uso.md) | 12.152 | 51 min |
-| [Uber · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md) | 10.871 | 46 min |
+| [Uber · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md) | 11.464 | 48 min |
 | [Shein · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/shein/termos-de-uso.md) | 10.642 | 45 min |
 | [Discord · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/discord/termos-de-uso.md) | 10.092 | 42 min |
 

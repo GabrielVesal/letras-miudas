@@ -1677,8 +1677,8 @@
    "arquivo": "termos/uber/politica-de-privacidade.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/uber/politica-de-privacidade.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md",
-   "palavras": 10871,
-   "minutos_de_leitura": 46,
+   "palavras": 11464,
+   "minutos_de_leitura": 48,
    "assuntos": [
     "LGPD",
     "Encarregado/DPO",
@@ -1812,6 +1812,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/ad7eab3741a73ef2c8bfcd2214beeab5f4bea8b0/termos/uber/politica-de-privacidade.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/ad7eab3741a73ef2c8bfcd2214beeab5f4bea8b0",
      "palavras": 10871
+    },
+    {
+     "data": "2026-12-06",
+     "commit": "27f2961cd9c27da42a4344cf9884ceb384bbf66b",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/27f2961cd9c27da42a4344cf9884ceb384bbf66b/termos/uber/politica-de-privacidade.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/27f2961cd9c27da42a4344cf9884ceb384bbf66b",
+     "palavras": 11464
     }
    ]
   },
