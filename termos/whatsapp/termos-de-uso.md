@@ -3,7 +3,7 @@ empresa: "WhatsApp"
 documento: "Termos de Uso"
 categoria: "Redes sociais"
 fonte: "https://www.whatsapp.com/legal/terms-of-service?lang=pt_BR"
-capturado_em: 2026-10-22
+capturado_em: 2026-12-07
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/whatsapp/termos-de-uso.md"
 ---
 
@@ -11,7 +11,7 @@ Data da vigência: 4 de janeiro de 2021 (versões arquivadas)
 
 # Termos de Serviço do WhatsApp
 
-Índice
+Sumário
 
 - Sobre os nossos Serviços
 - Política de Privacidade e dados do usuário
@@ -35,7 +35,7 @@ Para fornecermos nossos Serviços (conforme definido abaixo) por meio dos nossos
 
 O WhatsApp LLC (“WhatsApp,” “nosso”, “nossa”, “nós” ou “conosco”) fornece os serviços descritos abaixo a você (“Serviços”), exceto se você reside em um país ou território do Espaço Econômico Europeu (que inclui a União Europeia) ou em qualquer outro país ou território incluído (coletivamente denominados "Região Europeia").
 
-### Sobre os nossos Serviços
+## Sobre os nossos Serviços
 
 - **Princípios de segurança e privacidade**. Desde que fundamos o WhatsApp, nós desenvolvemos nossos Serviços com base em sólidos princípios de segurança e privacidade.
 - **Conectar você a outras pessoas**. Possibilitamos e sempre tentamos aprimorar maneiras para que você se comunique com outros usuários do WhatsApp por meio de mensagens, ligações de voz e vídeo, envio de imagens e vídeos, exibição do Status e compartilhamento de sua localização com outras pessoas, quando você desejar. Podemos fornecer uma plataforma prática que permite enviar e receber dinheiro de outros usuários em nossa plataforma. O WhatsApp trabalha com parceiros, provedores de serviço e empresas afiliadas para encontrar meios de conectar você aos serviços deles.
@@ -59,11 +59,11 @@ SEM ACESSO A SERVIÇOS DE EMERGÊNCIA: há diferenças importantes entre os noss
 
 **Tarifas e impostos**. Você é responsável por todos os planos de dados da operadora, tarifas da internet, bem como por outras taxas e impostos associados ao uso de nossos Serviços.
 
-### Política de Privacidade e dados do usuário
+## Política de Privacidade e dados do usuário
 
 O WhatsApp se importa com a sua privacidade. A Política de Privacidade do WhatsApp descreve nossas práticas relativas a dados (e também mensagens), inclusive os tipos de informações que recebemos e coletamos, como elas são usadas e divulgadas e seus direitos associados ao tratamento de suas informações.
 
-### Uso aceitável dos nossos Serviços
+## Uso aceitável dos nossos Serviços
 
 **Nossos Termos e Políticas**. Nossos Serviços devem ser usados de acordo com nossos Termos e políticas. Se você viola nossos Termos ou políticas, podemos tomar medidas contra a sua conta, inclusive desativar ou suspendê-la. Caso isso aconteça, você concorda em não criar outra conta sem a nossa permissão. A desativação ou suspensão da sua conta será feita de acordo com a seção “Rescisão” abaixo.
 
@@ -73,11 +73,11 @@ O WhatsApp se importa com a sua privacidade. A Política de Privacidade do Whats
 
 **Manutenção da segurança de sua conta**. Você é responsável por manter seu dispositivo e sua conta do WhatsApp protegidos e seguros e deve nos informar imediatamente quando houver uso não autorizado ou violação de segurança em sua conta ou em nossos Serviços.
 
-### Serviços de terceiros
+## Serviços de terceiros
 
 Nossos Serviços podem permitir que você acesse ou use sites, apps, conteúdos, outros produtos e serviços de terceiros, além dos Produtos das Empresas da Meta, assim como interagir com eles. Por exemplo, você pode usar um serviço de backup de dados de terceiros integrado aos nossos Serviços (como o iCloud ou o Google Drive) ou interagir com o botão compartilhar em sites de terceiros que permite o envio de informações aos seus contatos do WhatsApp. Estes Termos e nossa Política de Privacidade se aplicam somente ao uso dos nossos Serviços. Quando você usa produtos ou serviços de terceiros ou os Produtos das Empresas da Meta, os termos e as políticas de privacidade aplicáveis regem o uso desses produtos e serviços.
 
-### Licenças
+## Licenças
 
 **Seus direitos**. O WhatsApp não reivindica direito de propriedade das informações fornecidas por você para sua conta do WhatsApp ou por meio dos nossos Serviços. Você deve ter os direitos necessários sobre as informações fornecidas para a conta do WhatsApp ou por meio dos nossos Serviços, e o direito de ceder os direitos e as licenças de acordo com nossos Termos.
 
@@ -87,23 +87,23 @@ Nossos Serviços podem permitir que você acesse ou use sites, apps, conteúdos,
 
 **A licença do WhatsApp para você**. Concedemos a você uma licença limitada, revogável, não exclusiva, que não pode ser sublicenciada ou transferida, para usar nossos Serviços, sujeita aos nossos Termos. Essa licença tem como intuito permitir que você use nossos Serviços da forma permitida em nossos Termos. As licenças e direitos expressamente concedidos a você são as únicas licenças e direitos concedidos. Não há concessão de licença ou direito implícita ou por inferência.
 
-### Denúncias sobre violação de direitos autorais, marca registrada e outros direitos de propriedade intelectual de terceiros
+## Denúncias sobre violação de direitos autorais, marca registrada e outros direitos de propriedade intelectual de terceiros
 
 Para denunciar terceiros por violações de direitos autorais, marca ou outros direitos de propriedade intelectual, acesse nossa Política de Propriedade Intelectual. Podemos tomar medidas em relação à sua conta, inclusive desativá-la ou suspendê-la, se você violar os direitos de propriedade intelectual de terceiros de forma clara, grave ou recorrente, ou quando formos obrigados a fazê-lo por motivos legais. A desativação ou suspensão da sua conta será feita de acordo com a seção “Rescisão” abaixo.
 
-### Avisos legais e isenções
+## Avisos legais e isenções
 
-O USO DOS NOSSOS SERVIÇOS É POR SUA CONTA E RISCO E ESTÁ SUJEITO ÀS RESSALVAS A SEGUIR. PRESTAMOS NOSSOS SERVIÇOS COMO ELES SE APRESENTAM (“AS IS”), SEM GARANTIAS EXPRESSAS OU TÁCITAS, INCLUINDO, ENTRE OUTRAS, GARANTIAS DE COMERCIABILIDADE, ADEQUAÇÃO A UM FIM ESPECÍFICO, PROPRIEDADE, NÃO VIOLAÇÃO E PROTEÇÃO CONTRA VÍRUS DE COMPUTADOR OU OUTROS CÓDIGOS NOCIVOS. NÃO GARANTIMOS QUE AS INFORMAÇÕES FORNECIDAS POR NÓS SEJAM EXATAS, ESTEJAM COMPLETAS OU SEJAM ÚTEIS; NÃO GARANTIMOS QUE NOSSOS SERVIÇOS ESTARÃO EM FUNCIONAMENTO, LIVRES DE ERROS, PROTEGIDOS OU SEGUROS E QUE NOSSOS SERVIÇOS FUNCIONARÃO SEM INTERRUPÇÕES, ATRASOS OU IMPERFEIÇÕES. NÃO CONTROLAMOS E NÃO NOS RESPONSABILIZAMOS PELO CONTROLE DE COMO OU QUANDO NOSSOS USUÁRIOS UTILIZAM OS NOSSOS SERVIÇOS OU OS RECURSOS, OS SERVIÇOS E AS INTERFACES FORNECIDAS POR ESSES SERVIÇOS. NÃO NOS RESPONSABILIZAMOS E NÃO NOS OBRIGAMOS A CONTROLAR AS AÇÕES OU AS INFORMAÇÕES (INCLUINDO O CONTEÚDO) DE NOSSOS USUÁRIOS OU DE TERCEIROS. VOCÊ ISENTA A NÓS, NOSSAS SUBSIDIÁRIAS, AFILIADAS E NOSSOS CONSELHEIROS, DIRETORES, FUNCIONÁRIOS, PARCEIROS E REPRESENTANTES, BEM COMO OS CONSELHEIROS, DIRETORES, FUNCIONÁRIOS, PARCEIROS E REPRESENTANTES DAS NOSSAS SUBSIDIÁRIAS E AFILIADAS (EM CONJUNTO, AS “PARTES DO WHATSAPP”) DE TODAS AS REIVINDICAÇÕES, DEMANDAS, CONDIÇÕES DE AÇÃO, CONTROVÉRSIAS, CONTESTAÇÕES OU INDENIZAÇÕES (EM CONJUNTO, “REIVINDICAÇÕES”), CONHECIDAS OU NÃO, RELATIVAS, ORIUNDAS OU DE ALGUMA FORMA ASSOCIADAS A REIVINDICAÇÕES QUE VOCÊ TENHA EM FACE DE TERCEIROS. SEUS DIREITOS EM RELAÇÃO ÀS PARTES DO WHATSAPP NÃO SERÃO MODIFICADOS PELO AVISO LEGAL ANTERIOR SE AS LEIS DE SEU PAÍS OU TERRITÓRIO DE RESIDÊNCIA, APLICADAS EM VIRTUDE DO USO DE NOSSOS SERVIÇOS, NÃO PERMITIREM ISSO. CASO VOCÊ RESIDA NOS ESTADOS UNIDOS, VOCÊ RENUNCIA A TODOS OS DIREITOS QUE PORVENTURA TENHA NOS TERMOS DO CÓDIGO CIVIL DA CALIFÓRNIA, §1542, OU NOS TERMOS DE OUTRA LEGISLAÇÃO APLICÁVEL QUE DISPONHA QUE: A RENÚNCIA GERAL NÃO SE ESTENDE A DEMANDAS QUE O CREDOR OU A PARTE RENUNCIANTE NÃO CONHECE OU ESPERA EXISTIR EM SEU FAVOR NO MOMENTO DA EXECUÇÃO DA RENÚNCIA QUE, SE CONHECIDAS POR ELE, AFETARIAM SUBSTANCIALMENTE SEU ACORDO COM O DEVEDOR OU A PARTE RENUNCIANTE.
+O USO DOS NOSSOS SERVIÇOS É POR SUA CONTA E RISCO E ESTÁ SUJEITO ÀS RESSALVAS A SEGUIR. PRESTAMOS NOSSOS SERVIÇOS COMO ELES SE APRESENTAM (“AS IS”), SEM GARANTIAS EXPRESSAS OU IMPLÍCITAS, INCLUINDO, ENTRE OUTRAS, GARANTIAS DE COMERCIABILIDADE, ADEQUAÇÃO A UM FIM ESPECÍFICO, TITULARIDADE, NÃO VIOLAÇÃO E PROTEÇÃO CONTRA VÍRUS DE COMPUTADOR OU OUTROS CÓDIGOS NOCIVOS. NÃO GARANTIMOS QUE AS INFORMAÇÕES FORNECIDAS POR NÓS SEJAM EXATAS, ESTEJAM COMPLETAS OU SEJAM ÚTEIS; NÃO GARANTIMOS QUE NOSSOS SERVIÇOS ESTARÃO EM FUNCIONAMENTO, LIVRES DE ERROS, PROTEGIDOS OU SEGUROS E QUE NOSSOS SERVIÇOS FUNCIONARÃO SEM INTERRUPÇÕES, ATRASOS OU IMPERFEIÇÕES. NÃO CONTROLAMOS E NÃO NOS RESPONSABILIZAMOS PELO CONTROLE DE COMO OU QUANDO NOSSOS USUÁRIOS UTILIZAM OS NOSSOS SERVIÇOS OU OS RECURSOS, OS SERVIÇOS E AS INTERFACES FORNECIDAS POR ESSES SERVIÇOS. NÃO NOS RESPONSABILIZAMOS E NÃO NOS OBRIGAMOS A CONTROLAR AS AÇÕES OU AS INFORMAÇÕES (INCLUINDO O CONTEÚDO) DE NOSSOS USUÁRIOS OU DE TERCEIROS. VOCÊ ISENTA A NÓS, NOSSAS SUBSIDIÁRIAS, AFILIADAS E NOSSOS CONSELHEIROS, DIRETORES, FUNCIONÁRIOS, PARCEIROS E REPRESENTANTES, BEM COMO OS CONSELHEIROS, DIRETORES, FUNCIONÁRIOS, PARCEIROS E REPRESENTANTES DAS NOSSAS SUBSIDIÁRIAS E AFILIADAS (EM CONJUNTO, AS “PARTES DO WHATSAPP”) DE TODAS AS REIVINDICAÇÕES, DEMANDAS, CONDIÇÕES DE AÇÃO, CONTROVÉRSIAS, CONTESTAÇÕES OU INDENIZAÇÕES (EM CONJUNTO, “REIVINDICAÇÕES”), CONHECIDAS OU NÃO, RELATIVAS, ORIUNDAS OU DE ALGUMA FORMA ASSOCIADAS A REIVINDICAÇÕES QUE VOCÊ TENHA EM FACE DE TERCEIROS. SEUS DIREITOS EM RELAÇÃO ÀS PARTES DO WHATSAPP NÃO SERÃO MODIFICADOS PELO AVISO LEGAL ANTERIOR SE AS LEIS DE SEU PAÍS OU TERRITÓRIO DE RESIDÊNCIA, APLICADAS EM VIRTUDE DO USO DE NOSSOS SERVIÇOS, NÃO PERMITIREM ISSO. CASO VOCÊ RESIDA NOS ESTADOS UNIDOS, VOCÊ RENUNCIA A TODOS OS DIREITOS QUE PORVENTURA TENHA NOS TERMOS DO CÓDIGO CIVIL DA CALIFÓRNIA, §1542, OU NOS TERMOS DE OUTRA LEGISLAÇÃO APLICÁVEL QUE DISPONHA QUE: A RENÚNCIA GERAL NÃO SE ESTENDE A DEMANDAS QUE O CREDOR OU A PARTE RENUNCIANTE NÃO CONHECE OU ESPERA EXISTIR EM SEU FAVOR NO MOMENTO DA EXECUÇÃO DA RENÚNCIA QUE, SE CONHECIDAS POR ELE, AFETARIAM SUBSTANCIALMENTE SEU ACORDO COM O DEVEDOR OU A PARTE RENUNCIANTE.
 
-### Limitação de Responsabilidade
+## Limitação de Responsabilidade
 
 AS PARTES DO WHATSAPP NÃO SE RESPONSABILIZAM POR LUCROS CESSANTES, INDENIZAÇÃO POR DANO INDIRETO, INDENIZAÇÃO PUNITIVA OU INDENIZAÇÃO ACIDENTAL DECORRENTES DOS NOSSOS TERMOS, DE NÓS OU DOS NOSSOS SERVIÇOS OU A ELES RELACIONADOS (SEJA QUAL FOR A CAUSA E SOB QUALQUER TEORIA DE RESPONSABILIDADE, INCLUSIVE NEGLIGÊNCIA), MESMO QUE TENHAMOS SIDO AVISADOS DA POSSIBILIDADE DESSES DANOS. NOSSA RESPONSABILIDADE AGREGADA TOTAL RELATIVA A, DECORRENTE DE OU ASSOCIADA AOS NOSSOS TERMOS NÃO ULTRAPASSARÁ O MONTANTE DE CEM DÓLARES (US$ 100) OU O VALOR PAGO POR VOCÊ NOS ÚLTIMOS DOZE MESES. O AVISO LEGAL ACIMA SOBRE CERTAS INDENIZAÇÕES E LIMITAÇÃO DE RESPONSABILIDADE APLICAR-SE-Á ATÉ O MÁXIMO PERMITIDO PELA LEGISLAÇÃO APLICÁVEL. AS LEIS DE ALGUNS ESTADOS OU JURISDIÇÕES NÃO PERMITEM A EXCLUSÃO OU LIMITAÇÃO DE CERTAS INDENIZAÇÕES; PORTANTO, ALGUMAS OU TODAS AS EXCLUSÕES E LIMITAÇÕES ESTABELECIDAS ACIMA PODEM NÃO SE APLICAR A VOCÊ. NÃO OBSTANTE QUALQUER DISPOSIÇÃO EM CONTRÁRIO EM NOSSOS TERMOS, NESSES CASOS, A RESPONSABILIDADE DAS PARTES DO WHATSAPP SE LIMITARÁ AO TETO MÁXIMO PERMITIDO PELA LEGISLAÇÃO APLICÁVEL.
 
-### Indenização
+## Indenização
 
 Se alguém apresentar uma reivindicação (“Reivindicação de terceiros”) contra nós relacionada às suas ações, informações ou conteúdo no WhatsApp ou qualquer outro uso que você fizer dos nossos Serviços, você, no limite máximo permitido pela lei aplicável, indenizará as Partes do WhatsApp de toda as responsabilidades, danos, prejuízos e despesas de qualquer natureza (inclusive custos judiciais e honorários advocatícios razoáveis) decorrentes de qualquer uma das seguintes hipóteses ou a ela relacionada: (a) seu acesso aos nossos Serviços ou seu uso deles, inclusive informações e conteúdos fornecidos em função disso; (b) sua violação dos nossos Termos; ou (c) qualquer declaração falsa que você faça. Você cooperará, no limite e conforme solicitado por nós, na defesa ou transação de qualquer Reivindicação de terceiros. Seus direitos em relação ao WhatsApp não serão modificados pela limitação anterior se as leis de seu país ou território de residência, aplicadas em virtude do uso de nossos Serviços, não permitirem isso.
 
-### Resolução de contestações
+## Resolução de contestações
 
 **Foro aplicável**. Se você for um usuário do WhatsApp localizado nos Estados Unidos ou no Canadá, a seção “Cláusula especial de arbitragem para usuários nos Estados Unidos ou no Canadá” abaixo se aplica a você. Leia tal seção por completo e com atenção. Caso você não esteja sujeito à seção “Cláusula especial de arbitragem para usuários nos Estados Unidos e no Canadá” abaixo, você concorda que todas as reivindicações ou ação judicial que tiver contra o WhatsApp relacionadas ou decorrentes de, ou de alguma forma em conexão com nossos Termos ou nossos Serviços, e que para qualquer reivindicação ou ação judicial que o WhatsApp apresentar contra você, você e o WhatsApp concordam que essa reivindicação ou ação judicial (cada uma delas sendo uma “Contestação”, e juntas, “Contestações”) será dirimida exclusivamente no Tribunal Distrital dos Estados Unidos para o Distrito Setentrional da Califórnia ou em um tribunal estadual, ou em um tribunal de justiça estadual localizado no Condado de San Mateo, na Califórnia, e você concorda em se submeter à jurisdição pessoal desses tribunais com o propósito de pleitear quaisquer reivindicações ou ações judiciais, que deverão ser regidas pelas leis do Estado da Califórnia sem levar em conta conflitos de disposições legais. Sem prejuízo do supracitado, você concorda que, a nosso exclusivo critério, podemos optar por resolver qualquer Contestação em relação a você que não esteja sujeita à arbitragem em qualquer tribunal competente de seu país de residência que tenha jurisdição sobre a referida Contestação.
 
@@ -113,13 +113,13 @@ Se alguém apresentar uma reivindicação (“Reivindicação de terceiros”) c
 
 **Leia abaixo:** **Cláusula especial de arbitragem para usuários nos Estados Unidos e no Canadá**
 
-### Disponibilidade e rescisão dos nossos serviços
+## Disponibilidade e rescisão dos nossos serviços
 
 **Disponibilidade dos nossos Serviços**. Estamos sempre buscando aprimorar nossos Serviços. Isso significa que podemos ampliar, adicionar ou remover nossos Serviços, recursos, funcionalidades e a compatibilidade com certos aparelhos e plataformas. Nossos Serviços podem ser interrompidos, inclusive para manutenção, reparos, atualizações ou falhas de rede ou de equipamento. Podemos descontinuar alguns ou todos os nossos Serviços, inclusive determinados recursos e o suporte a determinados dispositivos e plataformas, a qualquer momento. Eventos fora de nosso controle podem afetar nossos Serviços, como casos fortuitos ou de força maior.
 
 Podemos modificar, suspender ou encerrar seu acesso ou uso dos nossos Serviços a qualquer momento e por qualquer motivo, por exemplo, se você violar as disposições ou intenções destes Termos ou prejudicar, colocar em risco ou expor juridicamente a nós, nossos usuários ou terceiros. Também podemos desativar ou apagar sua conta caso ela não fique ativa após o registro ou se sua conta permanecer inativa por um período de tempo prolongado. As cláusulas a seguir permanecerão válidas após a rescisão do seu relacionamento com o WhatsApp: “Licenças”, “Avisos legais”, “Limitação de responsabilidade”, “Indenização”, “Resolução de conflitos”, “Disponibilidade de nossos Serviços”, “Outros”, e “Cláusula especial de arbitragem para usuários nos Estados Unidos e no Canadá”.
 
-### Disposições gerais
+## Disposições gerais
 
 - A menos que haja disposição em contrário em contrato assinado por nós e por você, nossos Termos formam todo o contrato firmado entre nós e você em relação ao WhatsApp e aos nossos Serviços e revogam todos os acordos anteriores.
 - Reservamo-nos o direito de declarar no futuro que alguns de nossos Serviços são governados por termos separados (e você deverá concordar separadamente com eles, se aplicável).
@@ -137,7 +137,7 @@ Podemos modificar, suspender ou encerrar seu acesso ou uso dos nossos Serviços 
 - Reservamo-nos todos os direitos não expressamente concedidos a você. Em certas jurisdições, você pode ter direitos legais como consumidor, e nossos Termos não se destinam a limitar tais direitos, que não podem ser renunciados por contrato.
 - Seus comentários ou outras sugestões sobre o WhatsApp e nossos Serviços são sempre bem-vindos, mas entenda que você não é obrigado a enviar comentários e sugestões e, ainda, que podemos usá-los sem qualquer restrição ou obrigação de remunerar você por eles.
 
-### Cláusula especial de arbitragem para usuários nos Estados Unidos e no Canadá
+## Cláusula especial de arbitragem para usuários nos Estados Unidos e no Canadá
 
 POR FAVOR, LEIA ESTA SEÇÃO CUIDADOSAMENTE PORQUE ELA CONTÉM CLÁUSULAS ADICIONAIS QUE SE APLICAM SOMENTE A NOSSOS USUÁRIOS NOS ESTADOS UNIDOS E NO CANADÁ. SE VOCÊ FOR UM USUÁRIO DO WHATSAPP LOCALIZADO NOS ESTADOS UNIDOS OU NO CANADÁ, VOCÊ E NÓS CONCORDAMOS EM BUSCAR A RESOLUÇÃO DE TODAS AS CONTESTACÕES POR ARBITRAGEM INDIVIDUAL VINCULANTE, EXCETO AS QUE ENVOLVEM CONTESTAÇÕES DE PROPRIEDADE INTELECTUAL E EXCETO MATÉRIAS DE JUIZADO ESPECIAL. ISSO SIGNIFICA QUE VOCÊ ESTÁ RENUNCIANDO A SEU DIREITO DE TER TAIS CONTESTAÇÕES RESOLVIDAS JUDICIALMENTE. VOCÊ DEVE APRESENTAR REIVINDICAÇÕES SOMENTE EM NOME PRÓPRIO, NÃO EM NOME DE QUALQUER AUTORIDADE, PESSOA OU GRUPO DE PESSOAS. VOCÊ RENUNCIA AO DIREITO DE PARTICIPAR OU DE TER SUA CONTESTAÇÃO COMO PARTE DE UMA AÇÃO COLETIVA, ARBITRAGEM COLETIVA OU AÇÃO POR SUBSTITUIÇÃO DERIVADA.
 
