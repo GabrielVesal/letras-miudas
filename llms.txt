@@ -61,7 +61,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 - [Pinterest · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/pinterest/termos-de-uso.md): 5.408 palavras, 23 min de leitura, 10 versões desde mar/2019
 - [TikTok · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/tiktok/termos-de-uso.md): 6.723 palavras, 28 min de leitura, 1 versão desde jun/2023
 - [WhatsApp · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/whatsapp/politica-de-privacidade.md): 4.340 palavras, 18 min de leitura, 20 versões desde dez/2020
-- [WhatsApp · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/whatsapp/termos-de-uso.md): 5.408 palavras, 23 min de leitura, 8 versões desde dez/2020
+- [WhatsApp · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/whatsapp/termos-de-uso.md): 5.408 palavras, 23 min de leitura, 9 versões desde dez/2020
 
 ## Tecnologia
 
