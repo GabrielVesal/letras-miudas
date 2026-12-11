@@ -3,7 +3,7 @@ empresa: "Serasa"
 documento: "Termos de Uso"
 categoria: "Serviços"
 fonte: "https://www.serasa.com.br/app/termos-de-uso/"
-capturado_em: 2026-10-28
+capturado_em: 2026-12-10
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/serasa/termos-de-uso.md"
 ---
 
@@ -120,6 +120,16 @@ Você está ciente que o cadastro e o aceite aos Termos de Uso da plataforma Ser
 Quando se tratar de uma Dívida Negativada, Você reconhece expressamente que a baixa da negativação da dívida quando devidamente quitada é solicitada diretamente pelo respectivo credor que originalmente incluiu a dívida no Cadastro de Inadimplentes. Não obstante, com o intuito de trazer uma melhor experiência a Você e como parte das atividades desempenhadas pela Serasa em seu benefício, Você reconhece que a Serasa terá acesso as informações de pagamento dos acordo(s) executado(s) no âmbito dos serviços ora contratados, para que a Serasa possa prestar os serviços relacionados a Plataforma Limpa Nome, inclusive, quando for o caso, informar os credores sobre a baixa de acordo(s) quitado(s) e, quando aplicável, executar a baixa da respectiva dívida no Cadastro de Inadimplentes.
 
 Adicionalmente, Você tem ciência e concorda que é responsável por conferir todos os dados constantes do boleto, ou qualquer outra modalidade de pagamento para o acordo firmado antes de realizar o pagamento. É imprescindível que Você leia atentamente todas as informações disponibilizadas.
+
+Em algumas ofertas, o Serasa Limpa Nome permite pagar o acordo com cartão de crédito, à vista ou parcelado, conforme o credor, a dívida, a bandeira e a forma de pagamento. Ao escolher o cartão, você contrata o serviço de pagamento de contas da PagueVeloz, que paga o boleto ao credor; a cobrança no cartão refere-se a esse serviço, e não a uma compra com o credor. Também participam deste fluxo a Serasa (disponibilização da oferta, registro do aceite, processamento da transação e comunicação do resultado) e o emissor do seu cartão (fatura, limite e condições).
+
+Não se trata de empréstimo ou financiamento da Serasa, ou da PagueVeloz: o valor do acordo será cobrado na sua fatura, com os eventuais encargos definidos pelo emissor e acrescido da taxa pelo uso do cartão, cujo valor será informado antes do seu aceite. Antes do seu aceite expresso, você poderá identificar o credor, o valor do acordo, o valor total no cartão, parcelas, tarifas, participantes, recebedor e prazo estimado para baixa da dívida.
+
+O pagamento passa por três etapas: aprovado (transação autorizada pelo emissor), liquidado (boleto pago ao credor) e quitado (acordo baixado). A aprovação no cartão, sozinha, não significa quitação do acordo. Se o boleto não puder ser pago, a transação será estornada na fatura do seu cartão e você será avisado; em caso de recusa ou falha, você poderá tentar novamente ou usar outra forma de pagamento, sem cobrança em duplicidade.
+
+Você receberá comprovante com os dados do pagamento e será informado de estornos, falhas ou contestações pela Serasa. Dúvidas, cancelamentos e contestações podem ser tratados preferencialmente nos canais do Serasa Limpa Nome ou junto ao emissor do cartão; se ocorrerem após o pagamento ao credor, os efeitos sobre o acordo serão comunicados previamente.
+
+Os dados do cartão são tokenizados, passam por análise antifraude e são compartilhados com os participantes, a credenciadora, a bandeira e o credor para processar o pagamento, prevenir fraudes e dar baixa no acordo, conforme a Política de Privacidade da Serasa. Os dados do cartão tokenizados poderão ser salvos e usados em outros serviços e pagamentos da Serasa (como no Minhas Contas), com possibilidade de remoção a qualquer momento. Use cartão de sua própria titularidade e confira a oferta antes de confirmar; o pagamento da fatura é de sua responsabilidade perante o emissor.
 
 As empresas credoras poderão incluir ofertas para negociar as suas dívidas, classificadas da seguinte forma:
 
