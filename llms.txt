@@ -100,7 +100,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 
 - [Claro · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/claro/politica-de-privacidade.md): 6.330 palavras, 27 min de leitura, 1 versão desde out/2026
 - [Oi · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/oi/politica-de-privacidade.md): 2.674 palavras, 11 min de leitura, 2 versões desde ago/2025
-- [TIM · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/tim/politica-de-privacidade.md): 3.789 palavras, 16 min de leitura, 14 versões desde out/2022
+- [TIM · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/tim/politica-de-privacidade.md): 3.789 palavras, 16 min de leitura, 15 versões desde out/2022
 - [Vivo · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/vivo/politica-de-privacidade.md): 3.903 palavras, 16 min de leitura, 1 versão desde out/2026
 
 ## Serviços
@@ -109,7 +109,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 - [Hotmart · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/hotmart/politica-de-privacidade.md): 5.263 palavras, 22 min de leitura, 7 versões desde mai/2022
 - [Hotmart · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/hotmart/termos-de-uso.md): 13.140 palavras, 55 min de leitura, 11 versões desde abr/2022
 - [Serasa · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/serasa/politica-de-privacidade.md): 5.906 palavras, 25 min de leitura, 18 versões desde jun/2021
-- [Serasa · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/serasa/termos-de-uso.md): 5.064 palavras, 21 min de leitura, 10 versões desde fev/2025
+- [Serasa · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/serasa/termos-de-uso.md): 5.450 palavras, 23 min de leitura, 11 versões desde fev/2025
 
 ## Governo
 

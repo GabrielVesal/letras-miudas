@@ -5216,6 +5216,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/664dbf39f15e4efdb4ebb52ab7b7ae83e70d4ab6/termos/tim/politica-de-privacidade.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/664dbf39f15e4efdb4ebb52ab7b7ae83e70d4ab6",
      "palavras": 3789
+    },
+    {
+     "data": "2026-12-10",
+     "commit": "6ddff5f05afe41d3729402db5dd44c741280f984",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/6ddff5f05afe41d3729402db5dd44c741280f984/termos/tim/politica-de-privacidade.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/6ddff5f05afe41d3729402db5dd44c741280f984",
+     "palavras": 3789
     }
    ]
   },
@@ -5681,8 +5689,8 @@
    "arquivo": "termos/serasa/termos-de-uso.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/serasa/termos-de-uso.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/serasa/termos-de-uso.md",
-   "palavras": 5064,
-   "minutos_de_leitura": 21,
+   "palavras": 5450,
+   "minutos_de_leitura": 23,
    "assuntos": [
     "LGPD",
     "Encarregado/DPO",
@@ -5779,6 +5787,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/f4912c1ae6bf8b057f9bf899bc688211e0ba089e/termos/serasa/termos-de-uso.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/f4912c1ae6bf8b057f9bf899bc688211e0ba089e",
      "palavras": 5064
+    },
+    {
+     "data": "2026-12-10",
+     "commit": "4e863c8bd9310d615acd19b4cff71ac34f80fae0",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/4e863c8bd9310d615acd19b4cff71ac34f80fae0/termos/serasa/termos-de-uso.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/4e863c8bd9310d615acd19b4cff71ac34f80fae0",
+     "palavras": 5450
     }
    ]
   },
