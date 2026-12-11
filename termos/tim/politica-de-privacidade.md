@@ -3,7 +3,7 @@ empresa: "TIM"
 documento: "Política de Privacidade"
 categoria: "Telefonia"
 fonte: "https://www.tim.com.br/sobre-a-tim/institucional/seguranca/central-de-privacidade"
-capturado_em: 2026-11-30
+capturado_em: 2026-12-10
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/tim/politica-de-privacidade.md"
 ---
 
@@ -274,7 +274,7 @@ Você pode saber tudo sobre a nossas diretrizes na **página de Política de Coo
 
 Esta informação foi útil para você?
 
-11 pessoas acharam esta informação útil.
+12 pessoas acharam esta informação útil.
 
 Agradecemos sua participação!
 
@@ -326,7 +326,7 @@ Já os nossos SMS estão dentro da lei e são seguros. Você mais sobre o tema n
 
 Esta informação foi útil para você?
 
-19 pessoas acharam esta informação útil.
+21 pessoas acharam esta informação útil.
 
 Agradecemos sua participação!
 
@@ -340,7 +340,7 @@ Você também pode evitar ligações publicitárias de outras empresas. Descubra
 
 Esta informação foi útil para você?
 
-18 pessoas acharam esta informação útil.
+19 pessoas acharam esta informação útil.
 
 Agradecemos sua participação!
 
