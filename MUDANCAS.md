@@ -10,6 +10,14 @@ O acompanhamento diário começou em 22/10/2026. As versões anteriores a isso v
 Wayback Machine e estão no histórico de cada arquivo em [termos/](termos/).
 
 <!-- MUDANCAS -->
+### 10/12/2026 · Serasa · Termos de Uso
+
++10 −0 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/4e863c8bd9310d615acd19b4cff71ac34f80fae0)
+
+### 10/12/2026 · TIM · Política de Privacidade
+
++15 −15 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/6ddff5f05afe41d3729402db5dd44c741280f984)
+
 ### 07/12/2026 · WhatsApp · Termos de Uso
 
 +15 −15 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/05ebea98571870f301610c60e3d81e03264e0279)
