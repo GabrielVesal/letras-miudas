@@ -1282,7 +1282,7 @@
     "Treinar modelos",
     "Publicidade personalizada"
    ],
-   "situacao": "ok",
+   "situacao": "falha",
    "versoes": [
     {
      "data": "2026-10-22",
@@ -1323,7 +1323,7 @@
    "palavras": 15506,
    "minutos_de_leitura": 65,
    "assuntos": [],
-   "situacao": "ok",
+   "situacao": "falha",
    "versoes": [
     {
      "data": "2026-10-22",
@@ -3252,7 +3252,7 @@
    "arquivo": "termos/google/politica-de-privacidade.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/google/politica-de-privacidade.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/politica-de-privacidade.md",
-   "palavras": 9673,
+   "palavras": 9750,
    "minutos_de_leitura": 41,
    "assuntos": [
     "Localização",
@@ -3455,6 +3455,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/666ff4b64e2fe84c386c8614c685e125bd03a7d1/termos/google/politica-de-privacidade.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/666ff4b64e2fe84c386c8614c685e125bd03a7d1",
      "palavras": 9673
+    },
+    {
+     "data": "2026-12-11",
+     "commit": "c39f16614a7fc44e599ba5d18f9323a6a1a5535a",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/c39f16614a7fc44e599ba5d18f9323a6a1a5535a/termos/google/politica-de-privacidade.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/c39f16614a7fc44e599ba5d18f9323a6a1a5535a",
+     "palavras": 9750
     }
    ]
   },

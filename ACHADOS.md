@@ -9,7 +9,7 @@ na [página de estatísticas](https://gabrielvesal.github.io/letras-miudas/).
 | Documento | Versões | Desde |
 | --- | ---: | --- |
 | [Pinterest · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/pinterest/politica-de-privacidade.md) | 29 | set/2017 |
-| [Google · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/politica-de-privacidade.md) | 22 | jun/2019 |
+| [Google · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/politica-de-privacidade.md) | 23 | jun/2019 |
 | [Roblox · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/roblox/politica-de-privacidade.md) | 21 | mar/2019 |
 | [WhatsApp · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/whatsapp/politica-de-privacidade.md) | 20 | dez/2020 |
 | [Roblox · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/roblox/termos-de-uso.md) | 19 | nov/2018 |
