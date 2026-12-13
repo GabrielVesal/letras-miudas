@@ -10,6 +10,10 @@ O acompanhamento diário começou em 22/10/2026. As versões anteriores a isso v
 Wayback Machine e estão no histórico de cada arquivo em [termos/](termos/).
 
 <!-- MUDANCAS -->
+### 11/12/2026 · Google · Política de Privacidade
+
++12 −8 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/c39f16614a7fc44e599ba5d18f9323a6a1a5535a)
+
 ### 10/12/2026 · Serasa · Termos de Uso
 
 +10 −0 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/4e863c8bd9310d615acd19b4cff71ac34f80fae0)
