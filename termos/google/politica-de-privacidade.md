@@ -3,7 +3,7 @@ empresa: "Google"
 documento: "Política de Privacidade"
 categoria: "Tecnologia"
 fonte: "https://policies.google.com/privacy?hl=pt-BR&gl=BR"
-capturado_em: 2026-11-30
+capturado_em: 2026-12-11
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/politica-de-privacidade.md"
 ---
 
@@ -19,7 +19,7 @@ Quer mudar suas configurações de privacidade?
 
 Faça o Check-up de privacidade
 
-Em vigor a partir de 30 de novembro de 2026 | Versões arquivadas | Fazer o download do PDF
+Em vigor a partir de 10 de dezembro de 2026 | Versões arquivadas | Fazer o download do PDF
 
 ## Índice
 
@@ -116,7 +116,7 @@ Os tipos de dados de localização que coletamos e por quanto tempo os armazenam
 
 ---
 
-Em algumas circunstâncias, o Google também coleta informações sobre você de fontes de acesso público. Por exemplo, se o seu nome aparecer em um jornal local, o mecanismo de pesquisa do Google poderá indexar esse artigo e mostrá-lo para outras pessoas se elas pesquisarem pelo seu nome. Também podemos coletar informações sobre você de parceiros confiáveis, como serviços de diretório que nos fornecem informações comerciais que serão mostradas nos serviços do Google, parceiros de marketing que nos fornecem informações sobre clientes em potencial para nossos serviços comerciais e parceiros de segurança que nos fornecem informações para proteção contra abuso. Também recebemos informações de parceiros para oferecer serviços de publicidade e pesquisa em nome deles.
+Em algumas circunstâncias, o Google também coleta informações sobre você de fontes de acesso público. Por exemplo, se o seu nome aparecer em um jornal local, o mecanismo de pesquisa do Google poderá indexar esse artigo e mostrá-lo para outras pessoas se elas pesquisarem pelo seu nome. Também podemos coletar informações sobre você de parceiros confiáveis, como serviços de diretório que nos fornecem informações comerciais que serão mostradas nos serviços do Google, parceiros de marketing que nos fornecem informações sobre clientes em potencial para nossos serviços comerciais e parceiros de segurança que nos fornecem informações para proteção contra abuso. Também recebemos informações de parceiros para oferecer serviços de publicidade e pesquisa em nome deles. Também podemos receber de terceiros algumas informações sobre você, como sua faixa etária, para ajudar a oferecer experiências adequadas à idade.
 
 Usamos várias tecnologias para coletar e armazenar informações, incluindo cookies, tags de pixel, armazenamento local como armazenamento do navegador da Web ou caches de dados de aplicativos, bancos de dados e registros do servidor.
 
@@ -132,7 +132,7 @@ Usamos as informações para fornecer nossos serviços, como processar os termos
 
 ### Manter e melhorar nossos serviços
 
-Também usamos as informações para garantir que nossos serviços funcionem como o esperado, por exemplo, para rastrear interrupções ou solucionar problemas informados. E usamos as informações para aprimorar nossos serviços; por exemplo, entender quais termos de pesquisa são escritos com erros de ortografia com mais frequência nos ajuda a melhorar os recursos de verificação ortográfica usados em nossos serviços.
+Também usamos as informações para garantir que nossos serviços funcionem como o esperado, por exemplo, para rastrear interrupções ou solucionar problemas informados. E usamos as informações para aprimorar nossos serviços; por exemplo, entender quais termos de pesquisa são escritos com erros de ortografia com mais frequência nos ajuda a melhorar os recursos de verificação ortográfica usados em nossos serviços. Sempre que possível, anonimizamos suas informações antes de usá-las para esses fins.
 
 ### Desenvolver novos serviços
 
@@ -160,7 +160,7 @@ Usamos as informações que coletamos, como endereço de e-mail, para interagir 
 
 ### Proteger o Google, nossos usuários e o público
 
-Usamos informações para ajudar a melhorar a segurança e a confiabilidade dos nossos serviços. Isso inclui detectar, prevenir e responder a fraudes, abuso, riscos de segurança e problemas técnicos que possam prejudicar o Google, nossos usuários ou o público.
+Usamos informações para ajudar a melhorar a segurança e a confiabilidade dos nossos serviços. Isso inclui detectar, prevenir e responder a fraudes, abusos, riscos de segurança e problemas técnicos que possam prejudicar o Google, nossos usuários ou o público.
 
 ---
 
@@ -284,7 +284,7 @@ Não compartilhamos informações pessoais com empresas, organizações ou indiv
 
 ### Com seu consentimento
 
-Compartilhamos informações pessoais fora do Google quando temos seu consentimento. Por exemplo, se você usar o Google Home para fazer uma reserva em um serviço de reservas, pediremos sua autorização antes de compartilhar seu nome ou número de telefone com o restaurante. Também oferecemos controles para revisar e gerenciar apps e sites de terceiros aos quais você concedeu acesso a dados na sua Conta do Google. Pediremos seu consentimento explícito antes de compartilhar quaisquer informações pessoais sensíveis.
+Compartilhamos informações pessoais fora do Google quando temos seu consentimento. Por exemplo, se você usar o Google Home para fazer uma reserva em um serviço de reservas, pediremos sua autorização antes de compartilhar seu nome ou número de telefone com o restaurante. Ou, se você nos pedir, compartilharemos informações com parceiros sobre determinado conteúdo do YouTube para apoiar os provedores de conteúdo e melhorar a relevância da publicidade. Oferecemos controles para revisar e gerenciar apps e sites de terceiros aos quais você concedeu acesso a dados na sua Conta do Google. Pediremos seu consentimento explícito antes de compartilhar quaisquer informações pessoais sensíveis.
 
 ### Com administradores de domínios
 
@@ -306,9 +306,9 @@ Fornecemos informações pessoais às nossas afiliadas ou outras empresas ou pes
 Vamos compartilhar informações pessoais fora do Google se acreditarmos, de boa-fé, que a divulgação das informações seja razoavelmente necessária para:
 
 - cumprir qualquer legislação, regulamentação, processo judicial ou solicitação governamental aplicável. Compartilhamos informações sobre o número e o tipo de solicitações que recebemos dos governos em nosso Relatório de Transparência;
-- cumprir Termos de Serviço aplicáveis, inclusive investigação de possíveis violações;
+- Fazer cumprir Termos de Serviço aplicáveis, inclusive investigação de possíveis violações.
 - detectar, impedir ou lidar de alguma forma com fraudes, problemas técnicos ou de segurança;
-- proteger contra danos aos direitos, à propriedade ou à segurança do Google, aos nossos usuários ou ao público.
+- Proteger contra prejuízo aos direitos, à propriedade ou à segurança do Google, dos nossos usuários (incluindo medidas para garantir experiências adequadas à idade) ou do público.
 
 Podemos compartilhar informações de identificação não pessoal publicamente e com nossos parceiros – como editores, anunciantes, desenvolvedores ou detentores de direitos. Por exemplo, compartilhamos informações publicamente para mostrar tendências sobre o uso geral dos nossos serviços. Também permitimos que parceiros específicos coletem informações do seu navegador ou dispositivo para fins de publicidade e medição usando os próprios cookies ou tecnologias semelhantes.
 
@@ -634,7 +634,7 @@ Por exemplo, tratamos informações sobre solicitações de remoção de conteú
 
 ### ordem judicial ou solicitação governamental aplicável
 
-Como outras empresas de tecnologia e comunicação, o Google recebe regularmente solicitações de governos e tribunais do mundo todo para divulgar dados de usuários. O respeito pela privacidade e segurança dos dados armazenados no Google está por trás da nossa abordagem ao obedecer a essas solicitações oficiais. Nossa equipe jurídica analisa cada solicitação, independentemente do tipo, e frequentemente declinamos quando o pedido parece ser excessivamente abrangente ou não segue o processo correto. Saiba mais no nosso Transparency Report.
+Como outras empresas de tecnologia e comunicação, o Google recebe solicitações de governos e tribunais de todo o mundo com frequência para divulgar dados do usuário. O respeito à privacidade e à segurança dos dados que você armazena no Google é a base da nossa abordagem para obedecer a essas solicitações oficiais. Para mais informações sobre como o Google responde a essas solicitações, consulte nossas políticas de divulgação de dados.
 
 ### parceiros específicos
 
@@ -711,6 +711,10 @@ Dependendo das configurações disponíveis, alguns exemplos de como usamos as i
 - O app do Google pode usar dados que você salvou em outros produtos do Google para personalizar sua experiência, dependendo das suas configurações. Por exemplo, se você tiver pesquisas armazenadas no Histórico de Serviços da Pesquisa e tiver ativado a configuração de Personalização dos Serviços da Pesquisa, o app do Google poderá mostrar notícias e outras informações sobre seus interesses, como resultados de jogos, com base nas suas atividades realizadas.
 - Se você conectar sua Conta do Google ao Google Home, poderá gerenciar informações e realizar tarefas com o Google Assistente. Por exemplo, é possível adicionar eventos ao Google Agenda ou receber a programação do dia, pedir atualizações de status sobre o próximo voo ou enviar informações como rotas de carro para o smartphone. Saiba mais
 - Caso você esteja na UE, as decisões que tomar sobre a vinculação dos serviços vão afetar a forma como determinados Serviços do Google podem usar os dados neles.
+
+### violações
+
+Isso inclui identificar e lidar com atividades ilegais, como as que envolvem material de abuso sexual infantil.
 
 ### visualizações e interações com conteúdo e anúncios
 
