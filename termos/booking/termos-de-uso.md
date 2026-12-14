@@ -3,13 +3,13 @@ empresa: "Booking.com"
 documento: "Termos de Uso"
 categoria: "Apps"
 fonte: "https://www.booking.com/content/terms.pt-br.html"
-capturado_em: 2026-10-22
+capturado_em: 2026-12-11
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/booking/termos-de-uso.md"
 ---
 
 # Termos de serviço ao cliente
 
-Atualizado em 15 de setembro de 2025
+Atualizado em 10 de dezembro de 2026
 
 ## Resumo destes Termos
 
@@ -94,13 +94,13 @@ Este resumo não faz parte dos nossos Termos nem é um documento legal. Ele é a
 
 ### A4. Nossa Plataforma
 
-1. Nós obtemos informações dos Prestadores de Serviços e não podemos garantir que tudo esteja correto – mas ao fornecer nossa Plataforma, tomamos os devidos cuidados e agimos com diligência profissional. A menos que não o tenhamos feito ou que tenhamos sido negligentes, não poderemos ser responsabilizados por eventuais erros, interrupções ou informações incompletas. Naturalmente, faremos tudo o que for possível para corrigir ou reparar essas falhas tão logo as identifiquemos.
+1. Atuamos como intermediários. Isso significa que fornecemos a Plataforma para conectar você a Prestadores de Serviço independentes. Não possuímos nem fornecemos as Experiências de Viagem. Quando você faz uma reserva, o(s) seu(s) contrato(s) relativo(s) à(s) Experiência(s) de Viagem é(são) celebrado(s) diretamente com o Prestador de Serviço, e não conosco. Não somos parte desse(s) contrato(s) entre você e o Prestador de Serviço. O Prestador de Serviço é exclusivamente responsável pela Experiência de Viagem.
 
-2. A nossa Plataforma não constitui recomendação nem endosso de qualquer Prestador de Serviço ou dos produtos, serviços, instalações, veículos etc. dele
+2. Nós obtemos informações dos Prestadores de Serviço e não podemos garantir que tudo esteja correto – mas, ao fornecer nossa Plataforma, tomamos cuidados razoáveis e agimos com diligência profissional. A menos que não o tenhamos feito ou que tenhamos sido negligentes, não poderemos ser responsabilizados por eventuais erros, interrupções ou informações incompletas. Naturalmente, faremos tudo o que for possível para corrigir ou reparar essas falhas tão logo as identifiquemos.
 
-3. Nós não somos parte dos termos entre você e o Prestador de Serviço. O Prestador de Serviço é exclusivamente responsável pela Experiência de Viagem.
+3. A nossa Plataforma não constitui recomendação nem endosso de qualquer Prestador de Serviço ou dos produtos, serviços, instalações, veículos etc. dele.
 
-4. Para fazer uma reserva, você pode precisar criar uma Conta. Por favor, certifique-se de que as suas informações (incluindo dados de pagamento e para contato) estão corretas e atualizadas, ou você poderá não ter acesso à(s) sua(s) Experiência(s) de Viagem. Você é responsável por qualquer coisa que aconteça com a sua Conta, então não deixe que ninguém a utilize e mantenha em sigilo o seu nome de usuário e a sua senha.
+4. Para fazer uma reserva, pode ser necessário criar uma Conta e/ou passar pela verificação obrigatória de identidade (se aplicável). Por favor, certifique-se de que as suas informações (incluindo dados de pagamento e para contato) estão corretas e atualizadas, ou você poderá não ter acesso à(s) sua(s) Experiência(s) de Viagem. Você é responsável por qualquer coisa que aconteça com a sua Conta, então, por favor, não deixe que ninguém a utilize e mantenha o seu nome de usuário e a sua senha em sigilo.
 
 5. Nós mostraremos as ofertas disponíveis para você no idioma (que julgarmos) correto para você. Você pode mudar para outro idioma quando quiser.
 
@@ -110,11 +110,13 @@ Este resumo não faz parte dos nossos Termos nem é um documento legal. Ele é a
 
 1. Você:
 
-- obedecerá aos Nossos valores
-- cumprirá todas as legislações aplicáveis
-- cooperará com quaisquer verificações contra fraude/contra lavagem de dinheiro que precisemos realizar
+- respeitar Nossos valores, Nossas diretrizes comunitárias e Diretrizes de conteúdo
+- cumprir todas as leis aplicáveis e não praticar nenhum ato que leve a Booking.com a violar as leis aplicáveis
+- cooperar com quaisquer verificações ou solicitações de confiança e segurança, integridade de conteúdo, prevenção a fraudes/combate à lavagem de dinheiro, combate ao financiamento do terrorismo ou sanções que precisemos realizar
 - não usará a Plataforma para causar incômodos nem realizar reservas falsas
 - usará a Experiência de Viagem e/ou a Plataforma para as finalidades pretendidas delas
+- não se envolver em atividades criminosas ou violações de direitos humanos em nossa plataforma e durante a experiência de viagem, incluindo, sem limitação, discriminação, assédio, assédio sexual, comportamento abusivo, violência ou tráfico humano e escravidão moderna
+- ser responsável por qualquer conteúdo que você enviar em nossa plataforma e garantir que o conteúdo seja verdadeiro e lícito, e não seja discriminatório, assediador, odioso, enganoso, ardiloso, fraudulento perigoso, desrespeitoso ou inadequado ou de qualquer outra forma
 - não causará incômodos ou danos, e não se comportará inapropriadamente em relação aos funcionários do Prestador de Serviço (ou a qualquer outra pessoa).
 
 ### A6. Sua experiência com a nossa Plataforma
@@ -137,8 +139,8 @@ Este resumo não faz parte dos nossos Termos nem é um documento legal. Ele é a
 
 1. Para alguns produtos/serviços, o Prestador de Serviço exigirá um pagamento adiantado e/ou um pagamento durante a sua Experiência de Viagem.
 
-- Se organizarmos o seu pagamento, nós (ou, em alguns casos, nossa afiliada) seremos responsáveis por gerenciá-lo e assegurar a conclusão da sua transação com o nosso Prestador de Serviço. Nesse caso, o seu pagamento constitui a liquidação final do preço “devido e a pagar”.
-- Se o Prestador de Serviço cobrar você, isso geralmente ocorrerá pessoalmente no início da sua Experiência de Viagem, mas também é possível, por exemplo, que o seu cartão de crédito seja cobrado quando de sua reserva, ou do seu pagamento ao fazer check-out da sua Acomodação. Isso depende da política de Pagamento Adiantado do Prestador de Serviço, conforme comunicado a você no processo de reserva.
+- Se organizarmos o seu pagamento, nós (ou, em alguns casos, nossa afiliada) seremos responsáveis por gerenciá-lo e assegurar a conclusão da sua transação com o nosso Prestador de Serviço. Nesse caso, o seu pagamento constitui a liquidação final do preço “devido e a pagar”. Qualquer reembolso a que você tenha direito depende dos valores efetivamente recebidos por nós e que possam ser ressarcidos junto ao Prestador de Serviço, de acordo com a política dele.
+- Se o Prestador de Serviço cobrar você, isso geralmente ocorrerá pessoalmente no início da sua Experiência de Viagem, mas também é possível, por exemplo, que o seu cartão de crédito seja cobrado no momento da reserva ou que você pague ao fazer check-out da sua Acomodação. Isso depende da política de pagamento antecipado do Prestador de Serviço, conforme comunicado a você no processo de reserva. Qualquer reembolso a que você possa ter direito é de responsabilidade do Prestador de Serviço e será processado por ele.
 
 2. Se o Prestador de Serviço exigir um pagamento adiantado, ele poderá ser tomado ou pré-autorizado quando você fizer a sua reserva, e ele poderá ser não reembolsável. Então, antes de reservar, por favor consulte a política de pagamentos adiantados do Prestador de Serviço (disponível durante o processo de reserva), a qual não influenciamos e pela qual não somos responsáveis. Seus direitos não serão afetados se você tiver algum problema com sua experiência de viagem – consulte “E se algo der errado?” (A16).
 
@@ -160,11 +162,15 @@ Este resumo não faz parte dos nossos Termos nem é um documento legal. Ele é a
 - A taxa de câmbio é determinada quando o pagamento total (ou pagamento total estimado) é exibido durante o processo de finalização da compra. Quando aplicável, o preço total exibido será o valor cobrado por nós a você. Certas taxas e cobranças que fazem parte do preço total exibido serão, no entanto, cobradas diretamente pelo Prestador de Serviço. Informaremos você, quando for o caso, durante o processo de finalização da reserva.
 - Se você cancelar uma reserva dentro de qualquer período de cancelamento permitido que possa ser aplicável, reembolsaremos exatamente o mesmo valor que cobramos inicialmente (incluindo eventuais taxas correspondentes ao serviço Pague na Sua Moeda).
 
+Você deve agir na qualidade de consumidor privado para optar por este serviço em nossa Plataforma. Um consumidor privado é, em contraposição a uma empresa, uma pessoa física que realiza uma transação legal para fins que estão predominantemente fora de suas atividades comerciais e/ou autônomas.
+
 7. Após obtermos o seu consentimento, armazenaremos os seus dados de forma de pagamento para futuras transações.
+
+8. **Parcelas.** Quando disponível, você pode optar por pagar sua Reserva em parcelas. As opções de pagamento parcelado estão disponíveis apenas em países selecionados e para formas de pagamento elegíveis. A disponibilidade, a elegibilidade e os termos aplicáveis, incluindo o número de parcelas, juros, taxas e outras condições, são determinados pelo provedor de pagamento, pelo provedor de financiamento ou pelo emissor do cartão em questão, e podem variar conforme os requisitos aplicáveis e/ou suas circunstâncias individuais. Você é responsável por revisar e aceitar os termos de parcelamento apresentados a você durante o pagamento antes de concluir sua reserva.
 
 ### A9. Políticas
 
-1. Quando você faz uma reserva, você aceita as políticas aplicáveis, conforme exibidas no processo de reserva. Você encontrará a política de cancelamento de cada Prestador de Serviço, bem como outras políticas (sobre restrições de idade, depósito de segurança/contra danos, suplementos adicionais para reservas de grupo, camas extras, café da manhã, animais de estimação, cartões aceitos etc.) na nossa Plataforma: nas páginas de informação do Prestador de Serviço, durante o processo de reserva, nos pormenores, e no e-mail de confirmação ou na passagem, bilhete ou ingresso (se aplicável).
+1. Quando você faz uma reserva, você aceita as políticas aplicáveis, conforme exibidas no processo de reserva. Você encontrará a política de cancelamento de cada Prestador de Serviço, bem como outras políticas (sobre requisitos de idade, depósitos contra danos/de segurança, verificação de identidade (se aplicável), suplementos adicionais para reservas de grupo, camas extras, café da manhã, animais de estimação, cartões aceitos etc.) na nossa Plataforma: nas páginas de informações do Prestador de Serviço, durante ou após o processo de reserva, nos detalhes e no e-mail de confirmação ou bilhete (se aplicável).
 
 2. Se você cancelar uma reserva ou não comparecer, as taxas de cancelamento/não comparecimento e os reembolsos dependerão da política de cancelamento/não comparecimento do Prestador de Serviço.
 
@@ -174,11 +180,13 @@ Este resumo não faz parte dos nossos Termos nem é um documento legal. Ele é a
 
 5. Se você achar que não vai chegar no local a tempo, entre em contato com o seu Prestador de Serviço e informe sua previsão de chegada. É sua responsabilidade garantir sua pontualidade, caso contrário, não poderemos nos responsabilizar por eventuais custos relacionados (por exemplo, o cancelamento da reserva ou eventuais taxas que o Prestador de Serviço possa cobrar).
 
-6. Como o indivíduo a realizar a reserva, você é responsável pelas ações e pelo comportamento (em relação à Experiência de Viagem) de todos no grupo. Você também é responsável por obter a permissão deles antes de nos fornecer os dados pessoais deles.
+6. Se você reservar uma Acomodação que exija verificação obrigatória de identidade, nos reservamos o direito de cancelar sua Reserva caso sua identidade não possa ser verificada por um dos métodos prescritos. Nesse caso, cancelaremos sua reserva e reembolsaremos qualquer valor que você tenha pago.
+
+7. Como a pessoa que realiza a reserva, você é responsável pelas ações e pelo comportamento (em relação à Experiência de Viagem) de todos no grupo. Você também é responsável por obter a permissão deles antes de nos fornecer os dados pessoais deles.
 
 ### A10. Privacidade e cookies
 
-1. Se você reservar uma Experiência de Viagem, consulte nossa Política de privacidade para mais informações sobre privacidade, cookies, como podemos entrar em contato com você e como processamos os dados pessoais.
+1. Se você reservar uma Experiência de Viagem, consulte nosso Política de Privacidade para mais informações sobre privacidade, cookies, como podemos entrar em contato com você, como processamos dados pessoais e como você pode exercer seus direitos de proteção de dados.
 
 2. Se você mora na França e forneceu seu número de telefone em nossa plataforma, você tem a opção de cadastrar seus dados na lista para não receber ligações disponível em www.bloctel.gouv.fr.
 
@@ -191,15 +199,15 @@ Este resumo não faz parte dos nossos Termos nem é um documento legal. Ele é a
 
 ### A12. Seguro
 
-1. Caso você tenha adquirido seguro por meio da nossa Plataforma, consulte o(s) documento(s) de política para os termos e outras informações. Estes Termos não se aplicam a seguros.
+1. Se você comprou seguro por meio da nossa Plataforma, consulte o(s) documento(s) específico(s) da apólice de seguro fornecido(s) pelo provedor do seguro para obter todos os termos, condições e detalhes da cobertura. Estes Termos de Serviço gerais para o Cliente regem o seu uso da Plataforma para facilitar a reserva de Serviços de Viagem, mas não regem a cobertura do seguro, as exclusões ou o processo de sinistros.
 
 ### A13. Genius
 
 1. A tarifa Genius é uma tarifa com desconto oferecida por Prestadores de Serviço participantes ou financiada pela Booking.com para certos produtos/serviços.
 
-2. As tarifas Genius são para participantes do programa Genius da Booking.com. Não há taxas de filiação e é fácil participar – basta criar uma conta. Filiações e tarifas não podem ser transferidas. A filiação é associada a uma conta específica. A filiação também pode ser vinculada a campanhas ou incentivos específicos.
+2. As tarifas Genius são para membros do programa Genius da Booking.com. É fácil se tornar membro – basta criar uma conta. Filiações e tarifas não podem ser transferidas. A filiação é associada a uma conta específica. A filiação também pode ser vinculada a campanhas ou incentivos específicos.
 
-3. Existem diferentes “Níveis Genius” com base no número de reservas concluídas dentro de um determinado período para qualquer segmento oferecido pelo programa. Cada nível fornece diferentes recompensas de viagem. Para atingir o Nível 2, o usuário deve concluir 5 reservas em 2 anos. Para atingir o Nível 3, o usuário deve concluir 15 reservas em 2 anos.
+3. Existem diferentes “Níveis Genius” com base no número de reservas concluídas dentro de um determinado período para qualquer segmento oferecido pelo programa. Cada nível fornece diferentes recompensas de viagem. O seu nível Genius se baseia na sua atividade de reservas em nossa Plataforma, conforme explicado com mais detalhes em nossa página dedicada ao Genius.
 
 4. Os seguintes tipos de reservas feitas por meio da Booking.com não fazem parte do programa Genius: Cruzeiros, seguros, transporte público e opções gratuitas. Compras adicionais, como upgrades de quarto para estadias, cadeirinhas infantis para carros alugados e bagagem adicional para voos, não incorrerão em descontos Genius.
 
@@ -261,7 +269,7 @@ Reservamo-nos o direito de auditar toda e qualquer conta do programa Recompensas
 
 16. Você pode transferir Créditos em Dinheiro (mas não Créditos de Viagem) para um cartão de crédito ou débito de determinadas marcas.
 
-17. A moeda padrão da sua Wallet é determinada pela sua localização, residência ou outra moeda que possamos escolher. Se você receber Recompensas em uma moeda diferente, nós as converteremos para a moeda padrão da sua Wallet ou para outra moeda que venhamos a escolher, usando a nossa Taxa de Conversão de Câmbio.
+17. A moeda padrão da sua Wallet é determinada pela sua localização, residência ou outra moeda que possamos escolher. Se você receber Recompensas em uma moeda diferente, poderemos convertê-las para a moeda padrão da sua Wallet ou para outra moeda que venhamos a escolher, usando a nossa Taxa de Conversão de Moeda. Você também pode pedir à nossa equipe do Serviço de Apoio ao Cliente que faça essa conversão para você. Podemos fazer isso uma vez por ano, conforme as políticas aplicáveis no momento em que você fizer a solicitação.
 
 18. Se uma Recompensa tiver sido emitida porque você reservou uma Experiência de Viagem, quaisquer Recompensas associadas que não tenham sido gastas serão excluídas da sua Wallet se aquela Experiência de Viagem for cancelada.
 
@@ -275,7 +283,7 @@ Para alguns produtos/serviços, o Prestador de Serviço exigirá um Pagamento Ad
 
 #### Wallet
 
-22. Todos os dados, inclusive dados pessoais, serão processados de acordo com a nossa política de privacidade e com os regulamentos e as leis de proteção de dados aplicáveis. Eles serão compartilhados com Empresas do Grupo ou com Prestadores de Serviço, conforme exigido pelo programa Wallet. Recompensas perdidas, furtadas ou vencidas não serão substituídas.
+22. Todos os dados, inclusive dados pessoais, serão processados de acordo com a nossa Política de Privacidade e com as leis e os regulamentos de proteção de dados aplicáveis. Eles serão compartilhados com Empresas do Grupo ou com Prestadores de Serviço, conforme exigido pelo programa Wallet. Recompensas perdidas, furtadas ou vencidas não serão substituídas.
 
 23. Suas obrigações:
 
@@ -303,7 +311,7 @@ Para alguns produtos/serviços, o Prestador de Serviço exigirá um Pagamento Ad
 
 1. A menos que expresso de outra forma, todos os direitos sobre a nossa Plataforma (tecnologia, conteúdo, marcas, look & feel etc.) são de propriedade da Booking.com (ou dos licenciantes dela) e, ao usar a nossa Plataforma, você concorda em usá-la apenas para sua finalidade pretendida e respeitando os requisitos dispostos nos parágrafos A15.2 e A15.3.
 
-2. Independentemente de ter ou não uma finalidade comercial, você não tem permissão para acessar, monitorar, copiar, raspar/rastrear, baixar, reproduzir ou usar de qualquer forma qualquer coisa em nossa Plataforma usando qualquer robô, spider, scraper, outros meios automatizados ou assistentes automatizados (incluindo, sem limitação, aqueles que operam interagindo com seu navegador ou fazendo uso dele de outra forma, como assistentes com tecnologia de IA) para qualquer finalidade sem a permissão prévia e expressa por escrito da Booking.com. Para evitar dúvidas, a Booking.com não autoriza o uso de meios automatizados ou assistentes automatizados (incluindo, sem limitação, aqueles que operam interagindo com seu navegador ou fazendo uso dele de outra forma, como assistentes com tecnologia de IA) para fazer reservas usando qualquer coisa em nossa Plataforma sem a permissão prévia e expressa por escrito da Booking.com.
+2. Independentemente de ter ou não uma finalidade comercial, você não tem permissão para acessar, monitorar, copiar, raspar/rastrear, baixar, reproduzir ou usar de qualquer forma qualquer coisa em nossa Plataforma usando qualquer robô, spider, scraper, outros meios automatizados ou assistentes automatizados (incluindo, sem limitação, aqueles que operam interagindo com seu navegador ou fazendo uso dele de outra forma, como assistentes com tecnologia de IA) para qualquer finalidade sem a permissão prévia e expressa por escrito da Booking.com. Para evitar dúvidas, a Booking.com não autoriza o uso de meios automatizados ou assistentes automatizados (incluindo, sem limitação, aqueles que operam interagindo com seu navegador ou fazendo uso dele de outra forma, como assistentes com tecnologia de IA) para fazer reservas usando qualquer coisa em nossa Plataforma sem a permissão prévia e expressa por escrito da Booking.com. Você também não pode usar nenhum recurso movido por IA disponibilizado em nossa Plataforma para infringir direitos de Propriedade Intelectual de terceiros, como direitos autorais ou marcas.
 
 3. Estamos atentos a cada visita à nossa Plataforma e bloquearemos qualquer pessoa (e qualquer sistema automatizado) suspeito de:
 
@@ -332,18 +340,13 @@ Para alguns produtos/serviços, o Prestador de Serviço exigirá um Pagamento Ad
 - um resumo do problema, incluindo como você gostaria que ajudássemos
 - quaisquer documentos comprobatórios (extrato bancário, imagens, recibos etc.).
 
-2. Todas as consultas e reclamações são registradas de forma identificável, permitindo que você acompanhe facilmente seu status. As mais urgentes são tratadas com a mais alta prioridade.
+2. Todas as consultas e reclamações são registradas de forma identificável, permitindo que você acompanhe facilmente o status delas. As mais urgentes são tratadas com prioridade máxima. No entanto, se você estiver buscando uma resposta imediata, recomendamos que entre em contato com o nosso Serviço de Apoio ao Cliente por telefone.
 
-3. Se você for residente do Espaço Econômico Europeu (EEE) e não estiver satisfeito com a forma como lidamos com a sua reclamação, você poderá enviar uma reclamação por meio da plataforma de ODR da Comissão Europeia (resolução de disputas on-line) (ec.europa.eu/odr). Dependendo do assunto da sua reclamação:
+3. Se você for residente da República Tcheca e a forma como lidamos com a sua reclamação não for do seu agrado, você poderá enviar uma reclamação para a Autoridade Tcheca de Inspeção do Comércio – Inspetoria Central, Departamento de ADR, sede Štěpánská 15, Praga 2, código postal: 120 00, e-mail: adr@coi.cz, https://www.coi.cz/informace-o-adr/.
 
-- se for sobre uma acomodação, voo ou atração, você pode usar a plataforma de ODR
-- se for sobre transporte terrestre, você não pode (pois transportes terrestres são reservados com a Booking.com Transport Limited, e o Reino Unido deixou a UE).
+4. Se você for residente no Brasil e não estiver satisfeito com a forma como lidamos com a sua reclamação, você pode enviar uma reclamação por meio da Plataforma Federal Brasileira de Resolução de Disputas de Consumidores (consumidor.gov.br/).
 
-Observe que você não poderá enviar novas reclamações por meio do ODR a partir de 20 de março de 2025, dia em que o ODR será descontinuado. Para obter mais informações sobre a descontinuação do ODR, consulte o Site da Comissão Europeia.
-
-4. Se você for residente da República Tcheca e a forma como lidamos com a sua reclamação não for do seu agrado, você poderá enviar uma reclamação para a Autoridade Tcheca de Inspeção do Comércio – Inspetoria Central, Departamento ADR, sede Štěpánská 15, Praga 2, código postal: 120 00, e-mail: adr@coi.cz, https://www.coi.cz/informace-o-adr/.
-
-5. Se você for residente do Brasil e não estiver satisfeito com a forma como lidamos com a sua reclamação, você pode enviar uma reclamação por meio da Plataforma Federal Brasileira de Resolução de Disputas de Consumidores (consumidor.gov.br/).
+5. Se você é consumidor na Espanha, pode enviar perguntas, reclamações, reivindicações e incidentes pelo mesmo canal que usou para fazer sua reserva (ou seja, via aplicativo ou site), assim como pelo correio, telefone e outros meios eletrônicos, incluindo nossa Central de Ajuda. Nosso serviço de apoio ao cliente em espanhol está disponível vinte e quatro horas por dia. Mais informações sobre os canais disponíveis podem ser encontradas aqui. As ferramentas automatizadas podem ajudar você, mas também é possível solicitar atendimento personalizado de um operador humano a qualquer momento. Nossos serviços são acessíveis a clientes com deficiência, incluindo deficiência auditiva, e a clientes idosos.
 
 6. Tentamos resolver disputas diretamente com você. Além disso, se você estiver na União Europeia e tivermos aplicado “ações de conteúdo” ao seu conteúdo ou conta, conforme descrito nas nossas Normas e Diretrizes de Conteúdo, você poderá contestar por meio de um prestador de soluções de disputas extrajudiciais. Se desejar fazê-lo, consulte uma lista de tais provedores e visite o site de cada provedor para obter mais informações sobre como o processo deles funciona. As decisões deles não são vinculativas para nós. De outra forma, não somos obrigados a nos submeter a quaisquer procedimentos alternativos de resolução de disputas administrados por prestadores de serviço independentes.
 
@@ -357,7 +360,7 @@ Observe que você não poderá enviar novas reclamações por meio do ODR a part
 
 1. Se você violar estes Termos (incluindo nossos valores e nossas Normas e diretrizes de conteúdo) ou não cumprir as leis ou regulamentos aplicáveis, teremos o direito de:
 
-- impedir você de fazer reservas,
+- impedir que você faça qualquer reserva,
 - cancelar qualquer reserva que você já tenha feito,
 - impedir que você use:
 
@@ -379,7 +382,7 @@ Observe que você não poderá enviar novas reclamações por meio do ODR a part
 
 - eventuais perdas ou danos que não eram razoavelmente previsíveis quando você fez sua reserva ou de outra forma aceitou estes Termos; ou
 - qualquer evento que esteja fora do nosso controle,
-- erro em um e-mail, número de telefone ou número de cartão de crédito (a menos que seja nossa culpa).
+- erros em um endereço de e-mail, número de telefone ou número de cartão de crédito (a menos que seja culpa nossa). O fornecimento de detalhes incorretos, incompletos ou imprecisos não invalida a sua Reserva; sua vinculação contratual à sua Reserva continua e você é responsável por todos os custos e obrigações associados, independentemente de quaisquer erros que tenha cometido em suas informações de contato.
 
 4. Não fazemos promessas acerca dos produtos e serviços de Prestadores de Serviço que não estejam expressamente afirmados por nós nestes Termos, por exemplo, na Seção A4.
 
@@ -430,7 +433,7 @@ tel. +44 207 530 0600, e-mail: helpline@uk.sedgwick.com
 
 Somente caso os serviços sejam negados devido à insolvência da Booking.com.
 
-5. A Booking.com contratou proteção contra insolvência por meio de apólices de seguro com a Arcus Solutions, subscrita pela Accelerant Insurance Europe SA e com a Travel & General Insurance Services Limited, subscrita pela Accelerant Insurance Europe SA para quaisquer valores pagos diretamente à Booking.com pelos viajantes sob os Regulamentos de Pacotes de Viagens e Serviço de Viagem Relacionada do Reino Unido de 2018.
+5. A Booking.com contratou proteção contra insolvência por meio de apólices de seguro com a Arcus Solutions, subscritas pela Accelerant Insurance Europe SA UK Branch, e com a Travel & General Insurance Services Limited, subscritas pela Accelerant Insurance Europe SA, para quaisquer valores pagos diretamente à Booking.com por viajantes nos termos dos Regulamentos de Pacotes de Viagem e Serviços de Viagens Relacionadas do Reino Unido de 2018.
 
 6. Serviço de Viagem Relacionada (LTA, na sigla em inglês) no Reino Unido sob os Regulamentos de Pacotes de Viagens e Acordos de Viagem Vinculados do Reino Unido de 2018 podem entrar em contato com:
 
@@ -457,8 +460,6 @@ Somente caso os serviços sejam negados devido à insolvência da Booking.com.
 7. Observação: esta proteção contra insolvência não cobre contratos com partes diferentes da Booking.com, os quais podem ser cumpridos apesar da insolvência da Booking.com.
 
 8. Consulte a Diretiva (UE) 2015/2302 conforme transposta para a legislação nacional na União Europeia ou no Reino Unido.
-
-9. Se você reservar um serviço de viagem e estiver em território francês no momento da reserva, a Booking.com terá proteção para reembolsar seus pagamentos à Booking.com por serviços não realizados devido à nossa insolvência.
 
 ### A22. Cláusula de modificação
 
@@ -524,7 +525,7 @@ Somente caso os serviços sejam negados devido à insolvência da Booking.com.
 
 #### Cobrimos o Menor Preço
 
-1. Queremos que você obtenha o melhor preço possível, sempre. Se, após você ter reservado a sua Acomodação conosco, você encontrar a mesma Acomodação (com as mesmas condições) por um valor inferior em outro site, prometemos reembolsar a diferença. Lembre-se de entrar em contato conosco após fazer a reserva. Se você registrar sua solicitação do Cobrimos o Menor Preço por e-mail, será necessário nos fornecer uma captura de tela e um link para a outra oferta. Você também pode registrar uma solicitação do Cobrimos o Menor Preço diretamente por telefone entrando em contato com o nosso Serviço de Apoio ao Cliente. Em qualquer caso, a outra oferta deve estar on-line e disponível quando verificarmos.
+1. Queremos que você obtenha o melhor preço possível, sempre. Se, depois de reservar a sua Acomodação conosco, você encontrar a mesma Acomodação (com as mesmas condições) por um valor inferior em outro site, prometemos a você Créditos da Wallet referentes à diferença. Lembre-se de entrar em contato conosco após fazer a reserva. Se você registrar sua solicitação do Cobrimos o Menor Preço por e-mail, será necessário nos fornecer uma captura de tela e um link para a outra oferta. Você também pode registrar uma solicitação do Cobrimos o Menor Preço diretamente por telefone entrando em contato com o nosso Serviço de Apoio ao Cliente. Em qualquer caso, a outra oferta deve estar on-line e disponível quando verificarmos.
 
 Lista de verificação do Cobrimos o Menor Preço
 
@@ -552,7 +553,7 @@ Encontrou sua reserva mais barata em outro lugar?
 3. Salve o link para a oferta mais barata (Exemplo: www.hotel.com/93203920).
 4. Faça uma captura de tela (ou várias) para garantir que todos os dados relevantes sejam capturados (revise a lista de verificação).
 5. Entre em contato com o Serviço de Apoio ao Cliente.
-6. Após a validação da solicitação, alteraremos o preço da reserva (se possível) ou forneceremos mais instruções para que você solicite um reembolso da diferença de preço após a estadia.
+6. Após a validação da solicitação, alteraremos o preço da reserva (se possível) ou forneceremos instruções adicionais para que você solicite, após a estadia, Créditos da Wallet referentes à diferença de preço.
 7. A Booking.com se reserva o direito de determinar em caráter exclusivo a elegibilidade de um cliente à cobertura de preço.
 
 #### Tarifa de empresa parceira
@@ -561,10 +562,9 @@ Encontrou sua reserva mais barata em outro lugar?
 
 - Deve ser paga no momento da reserva
 - Não pode ser modificada. No entanto, se a oferta incluir cancelamento grátis, você será capaz de cancelá-la gratuitamente, contanto que você o faça a tempo.
-- Não pode ser combinada com quaisquer outras ofertas (promoções, incentivos ou recompensas)
 - Não pode ser pontuada ou avaliada na nossa Plataforma.
 
-Observe que, se você reservar uma Tarifa de empresa parceira, a fatura será emitida pela empresa parceira ou pela propriedade, não diretamente pela Booking.com.
+Observe que, se você reservar uma Tarifa de Empresa Parceira, a fatura será emitida pela empresa parceira ou pela propriedade, não diretamente pela Booking.com. Nosso serviço de apoio ao cliente é limitado se você reservar uma Tarifa de Empresa Parceira.
 
 #### Incentivos de preço pela Booking.com
 
@@ -574,9 +574,11 @@ Observe que, se você reservar uma Tarifa de empresa parceira, a fatura será em
 
 4. Em alguns casos, você encontrará um botão marcado como “Pedir para reservar” na página da acomodação. Se você selecionar essa opção, explicaremos como ela funciona (na tela e/ou por e-mail).
 
+5. Verificação do hóspede: Ao reservar uma Acomodação, podemos solicitar que você verifique sua identidade durante ou após a conclusão da sua Reserva, conforme exigido pelo Prestador de Serviço. Sua identidade pode ser verificada por um dos métodos prescritos, incluindo, sem limitação, por meio do seu histórico de reservas e/ou de uma verificação por “selfie”. Nesse caso, a confirmação da sua Reserva pode estar sujeita à conclusão bem-sucedida da verificação de identidade.
+
 #### Política de danos
 
-5. Quando você estiver fazendo a reserva, poderá observar que alguns Prestadores de Serviço se referem a uma “política de danos”. Isso significa que, se qualquer pessoa do seu grupo perder ou danificar algo:
+6. Quando você estiver fazendo a reserva, poderá observar que alguns Prestadores de Serviço se referem a uma “política de danos”. Isso significa que, se qualquer pessoa do seu grupo perder ou danificar algo:
 
 - você deve informar o Prestador de Serviço
 - em vez de cobrar diretamente de você, o Prestador de Serviço terá 14 dias para apresentar uma solicitação de pagamento contra danos por meio da nossa Plataforma sob o seu número da reserva
@@ -585,17 +587,17 @@ Observe que, se você reservar uma Tarifa de empresa parceira, a fatura será em
  - se você concordar, nós cobraremos você no nome dele
  - se você discordar, nós investigaremos e, se considerarmos que há motivos para uma investigação mais aprofundada, entraremos em contato para discutir os próximos passos.
 
-6. De acordo com a política de danos, há um limite de quanto um Prestador de Serviço pode cobrar de você por meio da nossa Plataforma (o limite é exibido durante a reserva). No entanto, o Prestador de Serviço pode iniciar uma ação judicial contra você independente da política de danos, caso em que o limite não se aplicará.
+7. De acordo com a política de danos, há um limite de quanto um Prestador de Serviço pode cobrar de você por meio da nossa Plataforma (o limite é exibido durante a reserva). No entanto, o Prestador de Serviço pode iniciar uma ação judicial contra você fora do âmbito da política de danos, caso em que o limite não se aplicará.
 
-7. Qualquer pagamento que você fizer se dará entre o Prestador de Serviço e você – nós apenas organizaremos o pagamento no nome do Prestador de Serviço.
+8. Qualquer pagamento que você fizer se dará entre o Prestador de Serviço e você – nós apenas organizaremos o pagamento em nome do Prestador de Serviço.
 
-8. A política de danos não se refere a limpeza geral, desgaste normal, quaisquer crimes (tais como roubo) ou quaisquer “danos” não físicos (por exemplo, multas por fumar ou trazer animais de estimação).
+9. A política de danos não se refere à limpeza geral, ao desgaste natural, a quaisquer crimes (tais como roubo) ou a quaisquer “danos” não físicos (por exemplo, multas por fumar ou trazer animais de estimação).
 
-9. O Prestador de Serviço pode exigir um “depósito caução” no check-in ou antes dele. Caso isso aconteça, nós informaremos você durante o processo de reserva – no entanto, isso não tem relação com a “política de danos”. Não nos envolveremos em qualquer liquidação financeira relacionada a depósitos caução.
+10. O Prestador de Serviço pode exigir um “depósito contra danos” no check-in ou antes dele. Caso isso aconteça, nós informaremos você durante o processo de reserva – no entanto, isso não tem relação com a “política de danos”. Não nos envolveremos em nenhuma liquidação financeira relacionada a depósitos contra danos.
 
 #### Como trabalhamos
 
-10. Para obter informações sobre avaliações, ranking, como ganhamos dinheiro (e muito mais), consulte Como trabalhamos, que também faz parte dos nossos Termos.
+11. Para obter informações sobre avaliações, ranking, como ganhamos dinheiro (e muito mais), consulte Como trabalhamos, que também faz parte dos nossos Termos.
 
 ## C. Atrações
 
@@ -670,7 +672,7 @@ Observe que, se você reservar uma Tarifa de empresa parceira, a fatura será em
 
 Ao longo da Seção D, “Prestador de Serviço” significa a locadora que fornece o carro.
 
-3. Na maior parte dos casos, você obterá a sua confirmação de reserva assim que você finalizar a sua reserva – mas, se o Prestador de Serviço não confirmar o seu aluguel imediatamente, nós não aceitaremos pagamento nem lhe enviaremos a sua Confirmação de reserva até que ele assim o faça.
+3. Na maior parte dos casos, você obterá a sua confirmação de Reserva assim que você finalizar a sua Reserva – mas, se o Prestador de Serviço não confirmar o seu aluguel imediatamente, nós não cobraremos o pagamento nem lhe enviaremos a sua Confirmação de Reserva até que ele o faça.
 
 4. Se houver qualquer incompatibilidade entre estes Termos e o Acordo de Locação, o Acordo de Locação se aplicará.
 
@@ -845,6 +847,8 @@ Se lhe recusarem o carro, ligue para nós imediatamente do balcão de atendiment
 
 2. Você precisa ler e concordar em cumprir com nossos Termos e com os Termos do Terceiro (que serão exibidos quando estiver finalizando a compra) – e reconhecer que violá-los pode resultar em cobranças adicionais e/ou no cancelamento da sua Reserva.
 
+3. Além de verificar as comunicações da Booking.com, você é responsável por verificar seu e-mail e o(s) site(s) da(s) companhia(s) aérea(s) para se manter a par de quaisquer alterações de horário ou cancelamentos da sua reserva.
+
 ### E5. Preço e pagamento
 
 1. Quando você reservar um Voo, o seu pagamento será organizado por nós, pelo Intermediário Externo (ou por uma parte especificada por ele) ou por um terceiro, tal como uma companhia aérea. Para detalhes sobre como organizamos pagamentos (inclusive os direitos e obrigações relacionados), consulte o item “Pagamento” (A8).
@@ -859,7 +863,7 @@ Se lhe recusarem o carro, ligue para nós imediatamente do balcão de atendiment
 
 4. Passagens diferentes da mesma companhia aérea podem apresentar diferentes restrições ou incluir diferentes serviços. Por favor, certifique-se de ler todos os detalhes fornecidos durante o processo de reserva.
 
-5. Caso você tenha dúvidas sobre alterações, cancelamentos ou reembolsos, entre em contato com a nossa equipe de Serviço de Apoio ao Cliente.
+5. Se você tiver dúvidas sobre alterações, cancelamentos ou reembolsos, por favor, entre em contato com a nossa Equipe do Serviço de Apoio ao Cliente, que é fornecida por um de nossos intermediários externos em nome da Booking.com.
 
 ### E7. O que mais você precisa saber?
 
@@ -1027,7 +1031,7 @@ Se lhe recusarem o carro, ligue para nós imediatamente do balcão de atendiment
 
 1. A Booking.com Transport Limited vai gerenciar o pagamento da sua reserva. Para obter detalhes sobre o nosso processo de pagamento, consulte o item “Pagamento” (A8).
 
-2. Transporte Privativo Pré-Reservado. O preço inclui pedágios, taxas de congestionamento, impostos e sobretaxas de pico. O pagamento é cobrado no momento da reserva. O preço dos Transportes Privativos Pré-Reservados Compartilhados será por assento.
+2. Transporte Privativo Pré-Reservado. O preço inclui pedágios, taxas de congestionamento, impostos e sobretaxas de pico. O pagamento é cobrado no momento da reserva.
 
 3. Transporte Público. O pagamento é cobrado quando a sua reserva é confirmada. Antes da saída, o Prestador de Serviço pode precisar verificar a(s) sua(s) passagem(ns)/passagem(ns) eletrônica(s). Mantenha-os sempre com você ou você poderá ter que pagar por eles novamente.
 
@@ -1048,8 +1052,6 @@ Se lhe recusarem o carro, ligue para nós imediatamente do balcão de atendiment
 
 - o Prestador de Serviço se tornar insolvente ou for genuinamente incapaz de cumprir sua reserva – caso no qual faremos o possível para providenciar transporte alternativo (e reembolsaremos você integralmente se não conseguirmos)
 - você violar estes Termos e/ou os termos do Prestador de Serviço – caso em que você poderá não ter direito a reembolso.
-
-4. Caso várias passagens tenham sido compradas para um Transporte Privativo Pré-Reservado Compartilhado, se você cancelar, todas as passagens serão canceladas.
 
 #### Alterações (mudanças) antes do início da sua Corrida
 
@@ -1160,8 +1162,6 @@ De qualquer forma, nós não seremos responsáveis e nem o Prestador de Serviço
 
 “Aluguel” (ou “Aluguel de Carro”) significa o fornecimento de um carro por um Prestador de Serviço (ao longo da Seção D, “Prestador de Serviço” significa a locadora que fornece o carro).
 
-“Transporte Privativo Pré-Reservado Compartilhado” se refere a veículos compartilhados com outros viajantes nos quais você compra um ou mais assentos individuais para a prestação dos Serviços.
-
 “Contrato de Locação” significa o contrato entre você e o Prestador de Serviço, que você assina na retirada. Será fornecido a você um resumo dos termos-chave durante o processo de reserva.
 
 “Recompensa” significa um benefício prometido a você. Na maior parte dos casos, Recompensas serão Créditos de Viagem, Créditos em Dinheiro, Cashback de Cartão de Crédito ou um voucher para um item.
@@ -1184,4 +1184,6 @@ De qualquer forma, nós não seremos responsáveis e nem o Prestador de Serviço
 
 “Wallet” significa um painel de controle na sua Conta que mostra as suas Recompensas, Créditos e outros incentivos.
 
-DATA: 15 de setembro de 2025
+“Créditos da Wallet” refere-se a Créditos de Viagem ou outros tipos de créditos (como créditos em dinheiro).
+
+DATA: 10 de dezembro de 2026
