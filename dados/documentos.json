@@ -413,7 +413,7 @@
    "arquivo": "termos/neon/politica-de-privacidade.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/neon/politica-de-privacidade.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/neon/politica-de-privacidade.md",
-   "palavras": 642,
+   "palavras": 645,
    "minutos_de_leitura": 3,
    "assuntos": [
     "LGPD",
@@ -482,6 +482,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/f0918c2e875bbfefbe89b2c1faddd2f6c8362b53/termos/neon/politica-de-privacidade.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/f0918c2e875bbfefbe89b2c1faddd2f6c8362b53",
      "palavras": 642
+    },
+    {
+     "data": "2026-12-13",
+     "commit": "db569ce741672d46ca271b5063197f05cdfb8a17",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/db569ce741672d46ca271b5063197f05cdfb8a17/termos/neon/politica-de-privacidade.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/db569ce741672d46ca271b5063197f05cdfb8a17",
+     "palavras": 645
     }
    ]
   },
@@ -1282,7 +1290,7 @@
     "Treinar modelos",
     "Publicidade personalizada"
    ],
-   "situacao": "falha",
+   "situacao": "ok",
    "versoes": [
     {
      "data": "2026-10-22",
@@ -1320,10 +1328,10 @@
    "arquivo": "termos/booking/termos-de-uso.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/booking/termos-de-uso.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/booking/termos-de-uso.md",
-   "palavras": 15506,
-   "minutos_de_leitura": 65,
+   "palavras": 16135,
+   "minutos_de_leitura": 68,
    "assuntos": [],
-   "situacao": "falha",
+   "situacao": "ok",
    "versoes": [
     {
      "data": "2026-10-22",
@@ -1332,6 +1340,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/7e68ed4b8538d7a6513f986b0e67456cc11f441e/termos/booking/termos-de-uso.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/7e68ed4b8538d7a6513f986b0e67456cc11f441e",
      "palavras": 15506
+    },
+    {
+     "data": "2026-12-11",
+     "commit": "b46d456acef9a41deb3a44a032b8bae1955ec829",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/b46d456acef9a41deb3a44a032b8bae1955ec829/termos/booking/termos-de-uso.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/b46d456acef9a41deb3a44a032b8bae1955ec829",
+     "palavras": 16135
     }
    ]
   },

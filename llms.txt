@@ -21,7 +21,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 - [Caixa · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/caixa/politica-de-privacidade.md): 6.648 palavras, 28 min de leitura, 8 versões desde jul/2021
 - [Caixa · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/caixa/termos-de-uso.md): 832 palavras, 3 min de leitura, 16 versões desde jan/2015
 - [Inter · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/inter/politica-de-privacidade.md): 495 palavras, 2 min de leitura, 11 versões desde set/2023
-- [Neon · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/neon/politica-de-privacidade.md): 642 palavras, 3 min de leitura, 7 versões desde dez/2024
+- [Neon · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/neon/politica-de-privacidade.md): 645 palavras, 3 min de leitura, 8 versões desde dez/2024
 - [Neon · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/neon/termos-de-uso.md): 4.700 palavras, 20 min de leitura, 6 versões desde nov/2023
 - [Nubank · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/nubank/politica-de-privacidade.md): 6.046 palavras, 25 min de leitura, 6 versões desde dez/2024
 - [Nubank · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/nubank/termos-de-uso.md): 3.732 palavras, 16 min de leitura, 4 versões desde dez/2024
@@ -44,7 +44,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 
 - [Airbnb · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/airbnb/termos-de-uso.md): 14.557 palavras, 1h01 de leitura, 11 versões desde jun/2015
 - [Booking.com · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/booking/politica-de-privacidade.md): 12.783 palavras, 54 min de leitura, 3 versões desde out/2026
-- [Booking.com · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/booking/termos-de-uso.md): 15.506 palavras, 1h05 de leitura, 1 versão desde out/2026
+- [Booking.com · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/booking/termos-de-uso.md): 16.135 palavras, 1h08 de leitura, 2 versões desde out/2026
 - [QuintoAndar · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/quintoandar/politica-de-privacidade.md): 6.683 palavras, 28 min de leitura, 12 versões desde jun/2024
 - [Rappi · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/rappi/politica-de-privacidade.md): 4.557 palavras, 19 min de leitura, 11 versões desde jun/2019
 - [Rappi · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/rappi/termos-de-uso.md): 4.836 palavras, 20 min de leitura, 7 versões desde jun/2019

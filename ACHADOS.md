@@ -35,7 +35,7 @@ Tempo de leitura a 238 palavras por minuto, a média de leitura silenciosa de ad
 | [Microsoft · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/microsoft/termos-de-uso.md) | 20.070 | 1h24 |
 | [PayPal · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/paypal/politica-de-privacidade.md) | 19.633 | 1h22 |
 | [Roblox · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/roblox/politica-de-privacidade.md) | 16.304 | 1h09 |
-| [Booking.com · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/booking/termos-de-uso.md) | 15.506 | 1h05 |
+| [Booking.com · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/booking/termos-de-uso.md) | 16.135 | 1h08 |
 | [Epic Games (Fortnite) · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/epic-games/termos-de-uso.md) | 14.732 | 1h02 |
 | [Americanas · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/americanas/politica-de-privacidade.md) | 14.705 | 1h02 |
 | [Airbnb · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/airbnb/termos-de-uso.md) | 14.557 | 1h01 |
