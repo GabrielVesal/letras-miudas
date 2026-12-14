@@ -10,6 +10,14 @@ O acompanhamento diário começou em 22/10/2026. As versões anteriores a isso v
 Wayback Machine e estão no histórico de cada arquivo em [termos/](termos/).
 
 <!-- MUDANCAS -->
+### 11/12/2026 · Booking.com · Termos de Uso
+
++63 −61 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/b46d456acef9a41deb3a44a032b8bae1955ec829)
+
+### 13/12/2026 · Neon · Política de Privacidade
+
++2 −0 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/db569ce741672d46ca271b5063197f05cdfb8a17)
+
 ### 11/12/2026 · Google · Política de Privacidade
 
 +12 −8 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/c39f16614a7fc44e599ba5d18f9323a6a1a5535a)
