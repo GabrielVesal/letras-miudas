@@ -3,7 +3,7 @@ empresa: "Neon"
 documento: "Política de Privacidade"
 categoria: "Bancos"
 fonte: "https://site.neon.com.br/portal-privacidade"
-capturado_em: 2026-12-02
+capturado_em: 2026-12-13
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/neon/politica-de-privacidade.md"
 ---
 
@@ -16,6 +16,8 @@ Politica de privacidade
 Meus direitos
 
 Transferência internacional
+
+Nota de Esclarecimento
 
 ## Na Neon tratamos seus dados com seriedade e transparência
 
