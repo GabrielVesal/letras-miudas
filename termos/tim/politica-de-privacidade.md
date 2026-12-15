@@ -3,7 +3,7 @@ empresa: "TIM"
 documento: "Política de Privacidade"
 categoria: "Telefonia"
 fonte: "https://www.tim.com.br/sobre-a-tim/institucional/seguranca/central-de-privacidade"
-capturado_em: 2026-12-10
+capturado_em: 2026-12-14
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/tim/politica-de-privacidade.md"
 ---
 
@@ -354,7 +354,7 @@ Caso sua dúvida seja sobre privacidade de dados pessoais e você não encontrou
 
 Esta informação foi útil para você?
 
-14 pessoas acharam esta informação útil.
+15 pessoas acharam esta informação útil.
 
 Agradecemos sua participação!
 
