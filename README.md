@@ -4,7 +4,7 @@ Os termos de uso e as políticas de privacidade das empresas que o brasileiro ma
 Markdown, com cabeçalho estruturado e o histórico de cada mudança. Um robô confere tudo todo dia.
 
 <!-- RESUMO -->
-**67 documentos de 43 empresas**, com **507 versões** arquivadas desde 2014. Ler tudo o que vale hoje, sem parar, leva **cerca de 36 horas**.
+**67 documentos de 43 empresas**, com **510 versões** arquivadas desde 2014. Ler tudo o que vale hoje, sem parar, leva **cerca de 36 horas**.
 <!-- /RESUMO -->
 
 O histórico do git é a própria linha do tempo: cada versão de cada documento é um commit, com a
@@ -31,15 +31,15 @@ data em que aquela versão foi vista pela primeira vez. Abra qualquer arquivo em
 | Bancos | 8 | 11 | 70 | 3h30 |
 | Compras | 5 | 8 | 17 | 4h27 |
 | Apps | 6 | 9 | 64 | 5h39 |
-| Redes sociais | 5 | 8 | 75 | 3h51 |
-| Tecnologia | 4 | 8 | 98 | 6h56 |
+| Redes sociais | 5 | 8 | 76 | 3h45 |
+| Tecnologia | 4 | 8 | 100 | 6h56 |
 | IA | 1 | 2 | 12 | 34 min |
 | Streaming | 3 | 5 | 21 | 2h21 |
 | Jogos | 3 | 6 | 80 | 5h17 |
 | Telefonia | 4 | 4 | 20 | 1h10 |
 | Serviços | 3 | 5 | 49 | 2h11 |
 | Governo | 1 | 1 | 1 | 22 min |
-| **Total** | **43** | **67** | **507** | **36h18** |
+| **Total** | **43** | **67** | **510** | **36h13** |
 <!-- /NUMEROS -->
 
 Para ver em gráficos o que mais mudou, o que mais cresceu, quanto tempo leva para ler cada
@@ -124,12 +124,12 @@ de todas as versões, com o link do texto de cada uma, em
 | Discord | [Política de Privacidade](termos/discord/politica-de-privacidade.md) · [Termos de Uso](termos/discord/termos-de-uso.md) | out/2026 | 5 |
 | Instagram | [Política de Privacidade](termos/instagram/politica-de-privacidade.md) | out/2026 | 1 |
 | Pinterest | [Política de Privacidade](termos/pinterest/politica-de-privacidade.md) · [Termos de Uso](termos/pinterest/termos-de-uso.md) | set/2017 | 39 |
-| TikTok | [Termos de Uso](termos/tiktok/termos-de-uso.md) | jun/2023 | 1 |
+| TikTok | [Termos de Uso](termos/tiktok/termos-de-uso.md) | jun/2023 | 2 |
 | WhatsApp | [Política de Privacidade](termos/whatsapp/politica-de-privacidade.md) · [Termos de Uso](termos/whatsapp/termos-de-uso.md) | dez/2020 | 29 |
 | **Tecnologia** | | | |
 | Apple | [Política de Privacidade](termos/apple/politica-de-privacidade.md) · [Termos de Uso](termos/apple/termos-de-uso.md) | jul/2018 | 28 |
 | GitHub | [Política de Privacidade](termos/github/politica-de-privacidade.md) · [Termos de Uso](termos/github/termos-de-uso.md) | mar/2022 | 23 |
-| Google | [Política de Privacidade](termos/google/politica-de-privacidade.md) · [Termos de Uso](termos/google/termos-de-uso.md) | jun/2019 | 31 |
+| Google | [Política de Privacidade](termos/google/politica-de-privacidade.md) · [Termos de Uso](termos/google/termos-de-uso.md) | jun/2019 | 33 |
 | Microsoft | [Política de Privacidade](termos/microsoft/politica-de-privacidade.md) · [Termos de Uso](termos/microsoft/termos-de-uso.md) | out/2024 | 16 |
 | **IA** | | | |
 | ChatGPT (OpenAI) | [Política de Privacidade](termos/openai/politica-de-privacidade.md) · [Termos de Uso](termos/openai/termos-de-uso.md) | mai/2024 | 12 |

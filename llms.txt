@@ -59,7 +59,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 - [Instagram · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/instagram/politica-de-privacidade.md): 8.279 palavras, 35 min de leitura, 1 versão desde out/2026
 - [Pinterest · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/pinterest/politica-de-privacidade.md): 8.210 palavras, 34 min de leitura, 29 versões desde set/2017
 - [Pinterest · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/pinterest/termos-de-uso.md): 5.408 palavras, 23 min de leitura, 10 versões desde mar/2019
-- [TikTok · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/tiktok/termos-de-uso.md): 6.723 palavras, 28 min de leitura, 1 versão desde jun/2023
+- [TikTok · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/tiktok/termos-de-uso.md): 5.339 palavras, 22 min de leitura, 2 versões desde jun/2023
 - [WhatsApp · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/whatsapp/politica-de-privacidade.md): 4.340 palavras, 18 min de leitura, 20 versões desde dez/2020
 - [WhatsApp · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/whatsapp/termos-de-uso.md): 5.408 palavras, 23 min de leitura, 9 versões desde dez/2020
 
@@ -69,8 +69,8 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 - [Apple · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/apple/termos-de-uso.md): 9.533 palavras, 40 min de leitura, 13 versões desde jul/2018
 - [GitHub · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/github/politica-de-privacidade.md): 6.463 palavras, 27 min de leitura, 10 versões desde fev/2024
 - [GitHub · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/github/termos-de-uso.md): 7.699 palavras, 32 min de leitura, 13 versões desde mar/2022
-- [Google · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/google/politica-de-privacidade.md): 9.750 palavras, 41 min de leitura, 23 versões desde jun/2019
-- [Google · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/google/termos-de-uso.md): 4.973 palavras, 21 min de leitura, 8 versões desde jun/2019
+- [Google · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/google/politica-de-privacidade.md): 9.753 palavras, 41 min de leitura, 24 versões desde jun/2019
+- [Google · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/google/termos-de-uso.md): 4.976 palavras, 21 min de leitura, 9 versões desde jun/2019
 - [Microsoft · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/microsoft/politica-de-privacidade.md): 35.859 palavras, 2h31 de leitura, 15 versões desde out/2024
 - [Microsoft · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/microsoft/termos-de-uso.md): 20.070 palavras, 1h24 de leitura, 1 versão desde out/2026
 

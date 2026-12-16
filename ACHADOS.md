@@ -9,7 +9,7 @@ na [página de estatísticas](https://gabrielvesal.github.io/letras-miudas/).
 | Documento | Versões | Desde |
 | --- | ---: | --- |
 | [Pinterest · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/pinterest/politica-de-privacidade.md) | 29 | set/2017 |
-| [Google · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/politica-de-privacidade.md) | 23 | jun/2019 |
+| [Google · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/politica-de-privacidade.md) | 24 | jun/2019 |
 | [Roblox · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/roblox/politica-de-privacidade.md) | 21 | mar/2019 |
 | [WhatsApp · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/whatsapp/politica-de-privacidade.md) | 20 | dez/2020 |
 | [Roblox · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/roblox/termos-de-uso.md) | 19 | nov/2018 |
@@ -58,7 +58,7 @@ Só documentos com pelo menos dois anos de histórico.
 | [Pinterest · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/pinterest/politica-de-privacidade.md) | 2.373 palavras (set/2017) | 8.210 palavras | 3,5× |
 | [Steam · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/steam/politica-de-privacidade.md) | 1.718 palavras (jan/2014) | 4.980 palavras | 2,9× |
 | [Caixa · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/caixa/termos-de-uso.md) | 327 palavras (jan/2015) | 832 palavras | 2,5× |
-| [Google · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/termos-de-uso.md) | 2.116 palavras (jun/2019) | 4.973 palavras | 2,4× |
+| [Google · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/termos-de-uso.md) | 2.116 palavras (jun/2019) | 4.976 palavras | 2,4× |
 | [Rappi · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/rappi/politica-de-privacidade.md) | 1.996 palavras (jun/2019) | 4.557 palavras | 2,3× |
 | [Roblox · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/roblox/termos-de-uso.md) | 11.147 palavras (nov/2018) | 23.651 palavras | 2,1× |
 | [Roblox · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/roblox/politica-de-privacidade.md) | 7.882 palavras (mar/2019) | 16.304 palavras | 2,1× |
@@ -99,7 +99,7 @@ Aparece hoje em 32 de 67 documentos.
 
 ### Inteligência artificial
 
-Aparece hoje em 28 de 67 documentos.
+Aparece hoje em 29 de 67 documentos.
 
 - ago/2020: [Google · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/termos-de-uso.md)
 - set/2023: [Pinterest · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/pinterest/politica-de-privacidade.md)
@@ -118,6 +118,7 @@ Aparece hoje em 28 de 67 documentos.
 - out/2026: [Serasa · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/serasa/termos-de-uso.md)
 - nov/2026: [Pinterest · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/pinterest/termos-de-uso.md)
 - nov/2026: [Discord · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/discord/politica-de-privacidade.md)
+- dez/2026: [TikTok · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/tiktok/termos-de-uso.md)
 
 ### Treinar modelos
 
