@@ -3,8 +3,7 @@ empresa: "Google"
 documento: "Termos de Uso"
 categoria: "Tecnologia"
 fonte: "https://policies.google.com/terms?hl=pt-BR&gl=BR"
-capturado_em: 2026-10-14
-wayback: "https://web.archive.org/web/20261014194924/https://policies.google.com/terms?hl=pt-BR&gl=BR"
+capturado_em: 2026-12-15
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/termos-de-uso.md"
 ---
 
@@ -430,3 +429,5 @@ Se você tem uma Conta do Google, ela é associada a um país (ou território) p
 - a versão dos termos que regem nossa relação.
 
 Quando a conta não está conectada, a versão específica é determinada pelo local em que você está usando os Serviços do Google. Se você tem uma conta, faça login e abra estes termos para ver o país associado a ela.
+
+*keyboard\_arrow\_up*
