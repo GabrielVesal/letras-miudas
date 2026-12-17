@@ -3,7 +3,7 @@ empresa: "Shein"
 documento: "Política de Privacidade"
 categoria: "Compras"
 fonte: "https://br.shein.com/Consumer-Privacy-Notice-s-101.html"
-capturado_em: 2026-11-17
+capturado_em: 2026-12-16
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/shein/politica-de-privacidade.md"
 ---
 
@@ -83,7 +83,7 @@ A tabela abaixo detalha as informações pessoais que coletamos de você e expli
 | Localização do seu endereço IP. | Para personalizar sua experiência, direcionando você para o site local correto, o idioma e a experiência do usuário. Para personalizar sua experiência inserindo automaticamente seu endereço, como recurso opcional. Para estimar o tempo de entrega | Para o legítimo interesse de proporcionar uma experiência de usuário otimizada para o site e o aplicativo. | Durante a sua sessão conectada no aplicativo ou site. |
 | Suas comunicações conosco por meio de vários canais, como e-mail, telefone, redes sociais, correio, chat instantâneo e nossa plataforma de atendimento ao cliente. | Para responder aos seus pedidos de atendimento ao cliente, resolver suas dúvidas e administrar sua conta. | O legítimo interesse de fornecer atendimento ao cliente e administração de contas. | Enquanto sua conta permanecer ativa, além de um tempo posterior para que seja possível resolver quaisquer pendências. Você pode fechar sua conta a qualquer momento. |
 | Para lidar e resolver disputas legais, para fins de investigações regulatórias, bem como para atender a solicitações legais de agências ou tribunais. | O legítimo interesse de interagir com agências regulatórias e defender nossos interesses legais. | A retenção está sujeita até a conclusão da disputa legal ou regulatória e quaisquer recursos ou revisões subsequentes. |
-| As informações do seu dispositivo: - tipo de navegador, sistema operacional, informações de configuração da conta e dados de login; - identificadores do dispositivo. - características do dispositivo, incluindo modelo, marca, versão do sistema operacional e resolução da tela. - informações de rede, incluindo o endereço IP. - informações técnicas geradas durante avaliações de segurança e detecção de fraudes. - configurações específicas de segurança do dispositivo, podendo incluir informações sobre se a autenticação biométrica (como reconhecimento de impressão digital ou reconhecimento facial) foi habilitada no seu dispositivo. Não coletamos nem tratamos seus identificadores biométricos subjacentes. ~~Confirmação do seu número de telefone e código de área.~~ | Segurança do site e do aplicativo, análise de falhas, solução de problemas, prevenção de fraudes e controle de riscos. Podemos coletar e analisar determinadas informações relacionadas ao dispositivo, incluindo identificadores e características do dispositivo, informações de rede e sinais relacionados à segurança, para avaliar se um dispositivo ou uma atividade representa um risco de fraude ou de segurança. Essas medidas nos ajudam a manter a segurança, a integridade e a confiabilidade dos nosso serviços e a prevenir o uso indevido da nossa plataforma. | Para o legítimo interesse de proteger sua conta e nosso site e aplicativo, e proporcionar uma experiência de usuário otimizada. | Enquanto sua conta permanecer ativa, além de um tempo posterior para que seja possível resolver quaisquer pendências. Você pode fechar sua conta a qualquer momento. |
+| As informações do seu dispositivo: - tipo de navegador, sistema operacional, informações de configuração da conta e dados de login; - identificadores do dispositivo. - características do dispositivo, incluindo modelo, marca, versão do sistema operacional e resolução da tela. - informações de rede, incluindo o endereço IP. - informações técnicas geradas durante avaliações de segurança e detecção de fraudes. - configurações específicas de segurança do dispositivo, podendo incluir informações sobre se a autenticação biométrica (como reconhecimento de impressão digital ou reconhecimento facial) foi habilitada no seu dispositivo. Não coletamos nem tratamos seus identificadores biométricos subjacentes. Confirmação do seu número de telefone e código de área. | Segurança do site e do aplicativo, análise de falhas, solução de problemas, prevenção de fraudes e controle de riscos. Podemos coletar e analisar determinadas informações relacionadas ao dispositivo, incluindo identificadores e características do dispositivo, informações de rede e sinais relacionados à segurança, para avaliar se um dispositivo ou uma atividade representa um risco de fraude ou de segurança. Essas medidas nos ajudam a manter a segurança, a integridade e a confiabilidade dos nosso serviços e a prevenir o uso indevido da nossa plataforma. | Para o legítimo interesse de proteger sua conta e nosso site e aplicativo, e proporcionar uma experiência de usuário otimizada. | Enquanto sua conta permanecer ativa, além de um tempo posterior para que seja possível resolver quaisquer pendências. Você pode fechar sua conta a qualquer momento. |
 | Dados que você incluir para personalizar produtos: textos, nomes, imagens, números, etc. | Para fornecer produtos personalizados (i.e. camisetas, bolsas, retratos etc). | Consentimento | Enquanto você consentir. |
 | Suas avaliações de produtos, que podem incluir fotos suas. | Para ajudar os clientes que estão considerando comprar o mesmo produto. Mais detalhes sobre este processamento estão disponíveis em nossas Diretrizes de Resenha. | Consentimento. | Enquanto você consentir. Você pode remover uma avaliação a qualquer momento. |
 | Conteúdo de chat de atendimento ao cliente (desidentificado antes da revisão da IA) | Avaliação da qualidade das interações com o atendimento ao cliente; treinar modelos de qualidade de IA; melhoria da precisão das avaliações de qualidade do serviço. Usamos provedores internos ou terceiros de IA, incluindo o Google Gemini, para auxiliar na análise automatizada dos textos das avaliações enviadas pelos usuários. Faremos uma triagem prévia e removeremos avaliações de usuários que contenham dados pessoais. Seus dados pessoais não serão utilizados para o treinamento de IA. | Para o legítimo interesse de melhorar a qualidade do serviço de atendimento ao cliente. | Armazenado apenas pelo tempo necessário para ciclos de avaliação de qualidade. |
@@ -118,7 +118,7 @@ Outros provedores de serviços selecionados por você
 | Provedor de serviços de atendimento de pedidos | Fornecimento de serviços de logística, armazenamento e distribuição, serviços de devolução e troca e serviços de notificação de status de pedidos para seus itens comprados. Fornecedores externos que fabricam produtos personalizados ou personalizáveis com base nas informações que nos fornece. |
 | Prestador de serviços ao cliente | Auxílio no atendimento e suporte ao cliente. |
 | Prestador de serviços de prevenção a fraudes e segurança da informação | Verificação de identidade, prevenção de fraude ou serviços de redução de risco de crédito para proteger nosso site/aplicativo e nossos negócios. |
-| Outros terceiros, como fornecedores de recomendações de tamanho e provedores de serviços de previsão de ajuste, caso você tenha optado por nos ajudar a fornecer recomendações de produtos. | |
+| Outros provedores de serviços selecionados por você | Outros terceiros, como fornecedores de recomendações de tamanho e provedores de serviços de previsão de ajuste, se você optou por nos ajudar a fornecer recomendações de produtos. |
 
 Todas as categorias acima excluem dados de opt-in de origem de mensagens de texto e consentimento; Essas informações não serão compartilhadas com terceiros, exceto com agregadores e provedores de serviços de mensagens de texto.
 
@@ -340,7 +340,7 @@ Além dos direitos estabelecidos nesta Política, garantimos seu direito à anon
 
 A Lei Geral de Proteção de Dados Pessoais ("LGPD" - Lei 13.709/2018) também garante seu direito de apresentar uma petição em relação aos seus dados à Autoridade Nacional de Proteção de Dados Pessoais "ANPD" aquí.
 
-Se você tiver dúvidas sobre o tratamento dos seus dados ou sobre o exercício de seus direitos como titular de dados, conforme estabelecido nesta Política de Privacidade, por favor, entre em contato por e-mail com a nossa Encarregada pelo Tratamento de Dados Pessoais, Juliana Peixinho, pelo e-maildpo@sheingroup.com.
+Se você tiver dúvidas sobre o tratamento dos seus dados ou sobre o exercício de seus direitos como titular de dados, conforme estabelecido nesta Política de Privacidade, por favor, entre em contato por e-mail com a nossa Encarregada pelo Tratamento de Dados Pessoais, Juliana Peixinho, pelo e-mail dpo@sheingroup.com.
 
 *10.3. Colombia*
 
@@ -354,11 +354,11 @@ Além disso, você pode apresentar reclamações à Superintendência de Indúst
 
 Além dos direitos estabelecidos nesta Política, você pode se opor ao tratamento quando não tiver dado seu consentimento e houver motivos legítimos e fundamentados relacionados a uma situação pessoal específica.
 
-Adicionalmente, você pode apresentar reclamações por infrações à lei perante a Autoridade Nacional de Proteção de Dadosaquí.
+Adicionalmente, você pode apresentar reclamações por infrações à lei perante a Autoridade Nacional de Proteção de Dados aquí.
 
 *10.6. Equador*
 
-Você pode apresentar reclamações perante a Superintendência de Proteção de Dadosaquí.
+Você pode apresentar reclamações perante a Superintendência de Proteção de Dados aquí.
 
 ## **11. Entre em contato conosco**
 
