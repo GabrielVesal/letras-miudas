@@ -10,6 +10,18 @@ O acompanhamento diário começou em 22/10/2026. As versões anteriores a isso v
 Wayback Machine e estão no histórico de cada arquivo em [termos/](termos/).
 
 <!-- MUDANCAS -->
+### 16/12/2026 · Neon · Política de Privacidade
+
++0 −2 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/f3df7a5141cb5ededee373fc273af632976cee33)
+
+### 16/12/2026 · Shein · Política de Privacidade
+
++5 −5 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/84a361460fe632f670ced09fd6014cd06001257c)
+
+### 16/12/2026 · Uber · Termos de Uso
+
++80 −205 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/b5bffabe4e40871758500eaac87bdd41fefe7db1)
+
 ### 15/12/2026 · Google · Política de Privacidade
 
 +2 −0 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/c2b90ca802730319f227e6586034fd73f1d7ab06)
