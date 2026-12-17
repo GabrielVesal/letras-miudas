@@ -413,7 +413,7 @@
    "arquivo": "termos/neon/politica-de-privacidade.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/neon/politica-de-privacidade.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/neon/politica-de-privacidade.md",
-   "palavras": 645,
+   "palavras": 642,
    "minutos_de_leitura": 3,
    "assuntos": [
     "LGPD",
@@ -490,6 +490,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/db569ce741672d46ca271b5063197f05cdfb8a17/termos/neon/politica-de-privacidade.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/db569ce741672d46ca271b5063197f05cdfb8a17",
      "palavras": 645
+    },
+    {
+     "data": "2026-12-16",
+     "commit": "f3df7a5141cb5ededee373fc273af632976cee33",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/f3df7a5141cb5ededee373fc273af632976cee33/termos/neon/politica-de-privacidade.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/f3df7a5141cb5ededee373fc273af632976cee33",
+     "palavras": 642
     }
    ]
   },
@@ -1006,7 +1014,7 @@
    "arquivo": "termos/shein/politica-de-privacidade.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/shein/politica-de-privacidade.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/shein/politica-de-privacidade.md",
-   "palavras": 7662,
+   "palavras": 7671,
    "minutos_de_leitura": 32,
    "assuntos": [
     "LGPD",
@@ -1041,6 +1049,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/634c1450e1ec7bbaee37be42a0359146ee9ed0d6/termos/shein/politica-de-privacidade.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/634c1450e1ec7bbaee37be42a0359146ee9ed0d6",
      "palavras": 7662
+    },
+    {
+     "data": "2026-12-16",
+     "commit": "84a361460fe632f670ced09fd6014cd06001257c",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/84a361460fe632f670ced09fd6014cd06001257c/termos/shein/politica-de-privacidade.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/84a361460fe632f670ced09fd6014cd06001257c",
+     "palavras": 7671
     }
    ]
   },
@@ -1290,7 +1306,7 @@
     "Treinar modelos",
     "Publicidade personalizada"
    ],
-   "situacao": "ok",
+   "situacao": "falha",
    "versoes": [
     {
      "data": "2026-10-22",
@@ -1331,7 +1347,7 @@
    "palavras": 16135,
    "minutos_de_leitura": 68,
    "assuntos": [],
-   "situacao": "ok",
+   "situacao": "falha",
    "versoes": [
     {
      "data": "2026-10-22",
@@ -1849,8 +1865,8 @@
    "arquivo": "termos/uber/termos-de-uso.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/uber/termos-de-uso.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/termos-de-uso.md",
-   "palavras": 2396,
-   "minutos_de_leitura": 10,
+   "palavras": 4716,
+   "minutos_de_leitura": 20,
    "assuntos": [],
    "situacao": "ok",
    "versoes": [
@@ -1862,6 +1878,14 @@
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/8e258287c61f52c6e1bc26ff5cc6d101612a4c2c",
      "wayback": "https://web.archive.org/web/20260901085304/https://www.uber.com/br/pt-br/legal/general-terms-of-use/",
      "palavras": 2396
+    },
+    {
+     "data": "2026-12-16",
+     "commit": "b5bffabe4e40871758500eaac87bdd41fefe7db1",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/b5bffabe4e40871758500eaac87bdd41fefe7db1/termos/uber/termos-de-uso.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/b5bffabe4e40871758500eaac87bdd41fefe7db1",
+     "palavras": 4716
     }
    ]
   },
@@ -4010,7 +4034,7 @@
     "Localização",
     "Publicidade personalizada"
    ],
-   "situacao": "ok",
+   "situacao": "falha",
    "versoes": [
     {
      "data": "2023-03-24",

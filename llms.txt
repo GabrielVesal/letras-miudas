@@ -21,7 +21,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 - [Caixa · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/caixa/politica-de-privacidade.md): 6.648 palavras, 28 min de leitura, 8 versões desde jul/2021
 - [Caixa · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/caixa/termos-de-uso.md): 832 palavras, 3 min de leitura, 16 versões desde jan/2015
 - [Inter · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/inter/politica-de-privacidade.md): 495 palavras, 2 min de leitura, 11 versões desde set/2023
-- [Neon · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/neon/politica-de-privacidade.md): 645 palavras, 3 min de leitura, 8 versões desde dez/2024
+- [Neon · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/neon/politica-de-privacidade.md): 642 palavras, 3 min de leitura, 9 versões desde dez/2024
 - [Neon · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/neon/termos-de-uso.md): 4.700 palavras, 20 min de leitura, 6 versões desde nov/2023
 - [Nubank · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/nubank/politica-de-privacidade.md): 6.046 palavras, 25 min de leitura, 6 versões desde dez/2024
 - [Nubank · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/nubank/termos-de-uso.md): 3.732 palavras, 16 min de leitura, 4 versões desde dez/2024
@@ -34,7 +34,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 - [Amazon · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/amazon/politica-de-privacidade.md): 3.926 palavras, 16 min de leitura, 4 versões desde out/2020
 - [Amazon · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/amazon/termos-de-uso.md): 3.928 palavras, 17 min de leitura, 3 versões desde nov/2020
 - [Americanas · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/americanas/politica-de-privacidade.md): 14.705 palavras, 1h02 de leitura, 2 versões desde out/2026
-- [Shein · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/shein/politica-de-privacidade.md): 7.662 palavras, 32 min de leitura, 3 versões desde out/2026
+- [Shein · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/shein/politica-de-privacidade.md): 7.671 palavras, 32 min de leitura, 4 versões desde out/2026
 - [Shein · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/shein/termos-de-uso.md): 10.642 palavras, 45 min de leitura, 2 versões desde set/2018
 - [Shopee · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/shopee/politica-de-privacidade.md): 5.654 palavras, 24 min de leitura, 1 versão desde out/2026
 - [Temu · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/temu/politica-de-privacidade.md): 4.852 palavras, 20 min de leitura, 1 versão desde out/2026
@@ -49,7 +49,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 - [Rappi · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/rappi/politica-de-privacidade.md): 4.557 palavras, 19 min de leitura, 11 versões desde jun/2019
 - [Rappi · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/rappi/termos-de-uso.md): 4.836 palavras, 20 min de leitura, 7 versões desde jun/2019
 - [Uber · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/uber/politica-de-privacidade.md): 11.464 palavras, 48 min de leitura, 15 versões desde abr/2025
-- [Uber · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/uber/termos-de-uso.md): 2.396 palavras, 10 min de leitura, 1 versão desde set/2026
+- [Uber · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/uber/termos-de-uso.md): 4.716 palavras, 20 min de leitura, 2 versões desde set/2026
 - [Waze · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/waze/politica-de-privacidade.md): 7.169 palavras, 30 min de leitura, 2 versões desde jun/2025
 
 ## Redes sociais

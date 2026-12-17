@@ -4,7 +4,7 @@ Os termos de uso e as políticas de privacidade das empresas que o brasileiro ma
 Markdown, com cabeçalho estruturado e o histórico de cada mudança. Um robô confere tudo todo dia.
 
 <!-- RESUMO -->
-**67 documentos de 43 empresas**, com **510 versões** arquivadas desde 2014. Ler tudo o que vale hoje, sem parar, leva **cerca de 36 horas**.
+**67 documentos de 43 empresas**, com **513 versões** arquivadas desde 2014. Ler tudo o que vale hoje, sem parar, leva **cerca de 36 horas**.
 <!-- /RESUMO -->
 
 O histórico do git é a própria linha do tempo: cada versão de cada documento é um commit, com a
@@ -28,9 +28,9 @@ data em que aquela versão foi vista pela primeira vez. Abra qualquer arquivo em
 <!-- NUMEROS -->
 | Categoria | Empresas | Documentos | Versões arquivadas | Tempo de leitura |
 | --- | ---: | ---: | ---: | ---: |
-| Bancos | 8 | 11 | 70 | 3h30 |
-| Compras | 5 | 8 | 17 | 4h27 |
-| Apps | 6 | 9 | 64 | 5h39 |
+| Bancos | 8 | 11 | 71 | 3h30 |
+| Compras | 5 | 8 | 18 | 4h27 |
+| Apps | 6 | 9 | 65 | 5h48 |
 | Redes sociais | 5 | 8 | 76 | 3h45 |
 | Tecnologia | 4 | 8 | 100 | 6h56 |
 | IA | 1 | 2 | 12 | 34 min |
@@ -39,7 +39,7 @@ data em que aquela versão foi vista pela primeira vez. Abra qualquer arquivo em
 | Telefonia | 4 | 4 | 20 | 1h10 |
 | Serviços | 3 | 5 | 49 | 2h11 |
 | Governo | 1 | 1 | 1 | 22 min |
-| **Total** | **43** | **67** | **510** | **36h13** |
+| **Total** | **43** | **67** | **513** | **36h22** |
 <!-- /NUMEROS -->
 
 Para ver em gráficos o que mais mudou, o que mais cresceu, quanto tempo leva para ler cada
@@ -102,7 +102,7 @@ de todas as versões, com o link do texto de cada uma, em
 | Bradesco | [Política de Privacidade](termos/bradesco/politica-de-privacidade.md) | out/2026 | 1 |
 | Caixa | [Política de Privacidade](termos/caixa/politica-de-privacidade.md) · [Termos de Uso](termos/caixa/termos-de-uso.md) | jan/2015 | 24 |
 | Inter | [Política de Privacidade](termos/inter/politica-de-privacidade.md) | set/2023 | 11 |
-| Neon | [Política de Privacidade](termos/neon/politica-de-privacidade.md) · [Termos de Uso](termos/neon/termos-de-uso.md) | nov/2023 | 14 |
+| Neon | [Política de Privacidade](termos/neon/politica-de-privacidade.md) · [Termos de Uso](termos/neon/termos-de-uso.md) | nov/2023 | 15 |
 | Nubank | [Política de Privacidade](termos/nubank/politica-de-privacidade.md) · [Termos de Uso](termos/nubank/termos-de-uso.md) | dez/2024 | 10 |
 | PagBank | [Política de Privacidade](termos/pagbank/politica-de-privacidade.md) | out/2026 | 2 |
 | PayPal | [Política de Privacidade](termos/paypal/politica-de-privacidade.md) | dez/2024 | 7 |
@@ -110,7 +110,7 @@ de todas as versões, com o link do texto de cada uma, em
 | **Compras** | | | |
 | Amazon | [Política de Privacidade](termos/amazon/politica-de-privacidade.md) · [Termos de Uso](termos/amazon/termos-de-uso.md) | out/2020 | 7 |
 | Americanas | [Política de Privacidade](termos/americanas/politica-de-privacidade.md) | out/2026 | 2 |
-| Shein | [Política de Privacidade](termos/shein/politica-de-privacidade.md) · [Termos de Uso](termos/shein/termos-de-uso.md) | set/2018 | 5 |
+| Shein | [Política de Privacidade](termos/shein/politica-de-privacidade.md) · [Termos de Uso](termos/shein/termos-de-uso.md) | set/2018 | 6 |
 | Shopee | [Política de Privacidade](termos/shopee/politica-de-privacidade.md) | out/2026 | 1 |
 | Temu | [Política de Privacidade](termos/temu/politica-de-privacidade.md) · [Termos de Uso](termos/temu/termos-de-uso.md) | out/2026 | 2 |
 | **Apps** | | | |
@@ -118,7 +118,7 @@ de todas as versões, com o link do texto de cada uma, em
 | Booking.com | [Política de Privacidade](termos/booking/politica-de-privacidade.md) · [Termos de Uso](termos/booking/termos-de-uso.md) | out/2026 | 5 |
 | QuintoAndar | [Política de Privacidade](termos/quintoandar/politica-de-privacidade.md) | jun/2024 | 12 |
 | Rappi | [Política de Privacidade](termos/rappi/politica-de-privacidade.md) · [Termos de Uso](termos/rappi/termos-de-uso.md) | jun/2019 | 18 |
-| Uber | [Política de Privacidade](termos/uber/politica-de-privacidade.md) · [Termos de Uso](termos/uber/termos-de-uso.md) | abr/2025 | 16 |
+| Uber | [Política de Privacidade](termos/uber/politica-de-privacidade.md) · [Termos de Uso](termos/uber/termos-de-uso.md) | abr/2025 | 17 |
 | Waze | [Política de Privacidade](termos/waze/politica-de-privacidade.md) | jun/2025 | 2 |
 | **Redes sociais** | | | |
 | Discord | [Política de Privacidade](termos/discord/politica-de-privacidade.md) · [Termos de Uso](termos/discord/termos-de-uso.md) | out/2026 | 5 |
