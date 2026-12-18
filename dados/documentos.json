@@ -984,7 +984,7 @@
     "Publicidade personalizada",
     "Transferência internacional"
    ],
-   "situacao": "ok",
+   "situacao": "falha",
    "versoes": [
     {
      "data": "2026-10-22",
@@ -1709,7 +1709,7 @@
    "arquivo": "termos/uber/politica-de-privacidade.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/uber/politica-de-privacidade.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md",
-   "palavras": 11464,
+   "palavras": 11473,
    "minutos_de_leitura": 48,
    "assuntos": [
     "LGPD",
@@ -1852,6 +1852,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/27f2961cd9c27da42a4344cf9884ceb384bbf66b/termos/uber/politica-de-privacidade.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/27f2961cd9c27da42a4344cf9884ceb384bbf66b",
      "palavras": 11464
+    },
+    {
+     "data": "2026-12-17",
+     "commit": "abdb747b1518c69f70ba49ddfcee013714eb67e3",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/abdb747b1518c69f70ba49ddfcee013714eb67e3/termos/uber/politica-de-privacidade.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/abdb747b1518c69f70ba49ddfcee013714eb67e3",
+     "palavras": 11473
     }
    ]
   },
@@ -4034,7 +4042,7 @@
     "Localização",
     "Publicidade personalizada"
    ],
-   "situacao": "falha",
+   "situacao": "ok",
    "versoes": [
     {
      "data": "2023-03-24",
