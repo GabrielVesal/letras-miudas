@@ -46,7 +46,7 @@ Os textos são informativos e não são orientação jurídica. Vale o que está
 - [Booking.com · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/booking/politica-de-privacidade.md): 12.783 palavras, 54 min de leitura, 3 versões desde out/2026
 - [Booking.com · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/booking/termos-de-uso.md): 16.135 palavras, 1h08 de leitura, 2 versões desde out/2026
 - [QuintoAndar · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/quintoandar/politica-de-privacidade.md): 6.683 palavras, 28 min de leitura, 12 versões desde jun/2024
-- [Rappi · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/rappi/politica-de-privacidade.md): 4.557 palavras, 19 min de leitura, 11 versões desde jun/2019
+- [Rappi · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/rappi/politica-de-privacidade.md): 4.545 palavras, 19 min de leitura, 12 versões desde jun/2019
 - [Rappi · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/rappi/termos-de-uso.md): 4.836 palavras, 20 min de leitura, 7 versões desde jun/2019
 - [Uber · Política de Privacidade](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/uber/politica-de-privacidade.md): 11.473 palavras, 48 min de leitura, 16 versões desde abr/2025
 - [Uber · Termos de Uso](https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/uber/termos-de-uso.md): 4.716 palavras, 20 min de leitura, 2 versões desde set/2026

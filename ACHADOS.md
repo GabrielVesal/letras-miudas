@@ -59,7 +59,7 @@ Só documentos com pelo menos dois anos de histórico.
 | [Steam · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/steam/politica-de-privacidade.md) | 1.718 palavras (jan/2014) | 4.980 palavras | 2,9× |
 | [Caixa · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/caixa/termos-de-uso.md) | 327 palavras (jan/2015) | 832 palavras | 2,5× |
 | [Google · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/google/termos-de-uso.md) | 2.116 palavras (jun/2019) | 4.976 palavras | 2,4× |
-| [Rappi · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/rappi/politica-de-privacidade.md) | 1.996 palavras (jun/2019) | 4.557 palavras | 2,3× |
+| [Rappi · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/rappi/politica-de-privacidade.md) | 1.996 palavras (jun/2019) | 4.545 palavras | 2,3× |
 | [Roblox · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/roblox/termos-de-uso.md) | 11.147 palavras (nov/2018) | 23.651 palavras | 2,1× |
 | [Roblox · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/roblox/politica-de-privacidade.md) | 7.882 palavras (mar/2019) | 16.304 palavras | 2,1× |
 | [TIM · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/tim/politica-de-privacidade.md) | 1.845 palavras (out/2022) | 3.789 palavras | 2,1× |
