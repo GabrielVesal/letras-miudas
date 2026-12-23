@@ -1306,7 +1306,7 @@
     "Treinar modelos",
     "Publicidade personalizada"
    ],
-   "situacao": "falha",
+   "situacao": "ok",
    "versoes": [
     {
      "data": "2026-10-22",
@@ -1347,7 +1347,7 @@
    "palavras": 16135,
    "minutos_de_leitura": 68,
    "assuntos": [],
-   "situacao": "ok",
+   "situacao": "falha",
    "versoes": [
     {
      "data": "2026-10-22",
@@ -1717,13 +1717,12 @@
    "arquivo": "termos/uber/politica-de-privacidade.md",
    "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/main/termos/uber/politica-de-privacidade.md",
    "historico": "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md",
-   "palavras": 11473,
-   "minutos_de_leitura": 48,
+   "palavras": 12160,
+   "minutos_de_leitura": 51,
    "assuntos": [
     "LGPD",
     "Encarregado/DPO",
     "Inteligência artificial",
-    "Treinar modelos",
     "Biometria",
     "Publicidade personalizada"
    ],
@@ -1868,6 +1867,14 @@
      "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/abdb747b1518c69f70ba49ddfcee013714eb67e3/termos/uber/politica-de-privacidade.md",
      "diff": "https://github.com/GabrielVesal/letras-miudas/commit/abdb747b1518c69f70ba49ddfcee013714eb67e3",
      "palavras": 11473
+    },
+    {
+     "data": "2026-12-22",
+     "commit": "e1ce88c89ceb7bd93bd82f9fe16d0c495a6fbea1",
+     "origem": "robô do letras-miudas",
+     "texto": "https://raw.githubusercontent.com/GabrielVesal/letras-miudas/e1ce88c89ceb7bd93bd82f9fe16d0c495a6fbea1/termos/uber/politica-de-privacidade.md",
+     "diff": "https://github.com/GabrielVesal/letras-miudas/commit/e1ce88c89ceb7bd93bd82f9fe16d0c495a6fbea1",
+     "palavras": 12160
     }
    ]
   },

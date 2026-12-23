@@ -16,9 +16,9 @@ na [página de estatísticas](https://gabrielvesal.github.io/letras-miudas/).
 | [Steam · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/steam/politica-de-privacidade.md) | 19 | jan/2014 |
 | [Serasa · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/serasa/politica-de-privacidade.md) | 18 | jun/2021 |
 | [Steam · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/steam/termos-de-uso.md) | 17 | jan/2014 |
+| [Uber · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md) | 17 | abr/2025 |
 | [Caixa · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/caixa/termos-de-uso.md) | 16 | jan/2015 |
 | [TIM · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/tim/politica-de-privacidade.md) | 16 | out/2022 |
-| [Uber · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md) | 16 | abr/2025 |
 | [Apple · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/apple/politica-de-privacidade.md) | 15 | jun/2019 |
 | [Microsoft · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/microsoft/politica-de-privacidade.md) | 15 | out/2024 |
 | [Apple · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/apple/termos-de-uso.md) | 13 | jul/2018 |
@@ -41,8 +41,8 @@ Tempo de leitura a 238 palavras por minuto, a média de leitura silenciosa de ad
 | [Airbnb · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/airbnb/termos-de-uso.md) | 14.557 | 1h01 |
 | [Hotmart · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/hotmart/termos-de-uso.md) | 13.140 | 55 min |
 | [Booking.com · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/booking/politica-de-privacidade.md) | 12.783 | 54 min |
+| [Uber · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md) | 12.160 | 51 min |
 | [Temu · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/temu/termos-de-uso.md) | 12.152 | 51 min |
-| [Uber · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md) | 11.473 | 48 min |
 | [Shein · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/shein/termos-de-uso.md) | 10.642 | 45 min |
 | [Discord · Termos de Uso](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/discord/termos-de-uso.md) | 10.092 | 42 min |
 
@@ -122,7 +122,7 @@ Aparece hoje em 29 de 67 documentos.
 
 ### Treinar modelos
 
-Aparece hoje em 11 de 67 documentos.
+Aparece hoje em 10 de 67 documentos.
 
 - fev/2025: [Apple · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/apple/politica-de-privacidade.md)
 - abr/2025: [Spotify · Política de Privacidade](https://github.com/GabrielVesal/letras-miudas/commits/main/termos/spotify/politica-de-privacidade.md)
