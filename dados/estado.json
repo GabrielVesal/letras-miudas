@@ -2,38 +2,38 @@
  "airbnb/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-10-23"
  },
  "amazon/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "amazon/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "americanas/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-11"
  },
  "apple/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "apple/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "booking/politica-de-privacidade": {
-  "motivo": "",
-  "status": "ok",
+  "motivo": "HTTP 202",
+  "status": "falha",
   "ultima_leitura_ok": "2026-12-23",
   "ultima_mudanca": "2026-11-19"
  },
@@ -46,7 +46,7 @@
  "bradesco/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "caixa/politica-de-privacidade": {
   "motivo": "HTTP 403",
@@ -62,142 +62,142 @@
  "claro/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "correios/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "discord/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-23"
  },
  "discord/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-26"
  },
  "epic-games/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "epic-games/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "github/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "github/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "globo/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-10-26"
  },
  "google/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-15"
  },
  "google/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-15"
  },
  "govbr/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "hotmart/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "hotmart/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "instagram/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "inter/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "microsoft/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-09"
  },
  "microsoft/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "neon/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-16"
  },
  "neon/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "nubank/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-26"
  },
  "nubank/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-13"
  },
  "oi/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "openai/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-03"
  },
  "openai/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "pagbank/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-10-27"
  },
  "paypal/politica-de-privacidade": {
@@ -209,35 +209,35 @@
  "picpay/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "pinterest/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-12"
  },
  "pinterest/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-12"
  },
  "quintoandar/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "rappi/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-18"
  },
  "rappi/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-12"
  },
  "roblox/politica-de-privacidade": {
@@ -255,93 +255,93 @@
  "serasa/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-11-19"
  },
  "serasa/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-10"
  },
  "shein/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-16"
  },
  "shein/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "shopee/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "spotify/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "spotify/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "steam/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "steam/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "temu/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "temu/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "tiktok/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-15"
  },
  "tim/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-14"
  },
  "twitch/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "twitch/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "uber/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-22"
  },
  "uber/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-16"
  },
  "vivo/politica-de-privacidade": {
@@ -352,17 +352,17 @@
  "waze/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "whatsapp/politica-de-privacidade": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23"
+  "ultima_leitura_ok": "2026-12-24"
  },
  "whatsapp/termos-de-uso": {
   "motivo": "",
   "status": "ok",
-  "ultima_leitura_ok": "2026-12-23",
+  "ultima_leitura_ok": "2026-12-24",
   "ultima_mudanca": "2026-12-07"
  }
 }
