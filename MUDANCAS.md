@@ -10,6 +10,10 @@ O acompanhamento diário começou em 22/10/2026. As versões anteriores a isso v
 Wayback Machine e estão no histórico de cada arquivo em [termos/](termos/).
 
 <!-- MUDANCAS -->
+### 29/12/2026 · TIM · Política de Privacidade
+
++6 −6 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/6078bf69b14f0ce6589ef106372d0dc71fc06df2)
+
 ### 22/12/2026 · Uber · Política de Privacidade
 
 +185 −178 linhas · [ver o que mudou](https://github.com/GabrielVesal/letras-miudas/commit/e1ce88c89ceb7bd93bd82f9fe16d0c495a6fbea1)
