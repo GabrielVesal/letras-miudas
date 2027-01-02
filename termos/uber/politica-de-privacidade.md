@@ -3,7 +3,7 @@ empresa: "Uber"
 documento: "Política de Privacidade"
 categoria: "Apps"
 fonte: "https://www.uber.com/global/pt-br/privacy-notice-riders-order-recipients/"
-capturado_em: 2026-12-22
+capturado_em: 2027-01-01
 historico: "https://github.com/GabrielVesal/letras-miudas/commits/main/termos/uber/politica-de-privacidade.md"
 ---
 
@@ -61,7 +61,7 @@ Este aviso se aplica especificamente se você:
 
 - Solicitar, receber ou alugar serviços de mobilidade, incluindo viagens, por meio da sua conta da Uber ("Usuário")
 - Solicitar ou receber comida, pacotes ou outros produtos e serviços para entrega, retirada ou devolução, inclusive pelo Uber Envios, pela sua conta do Uber Eats ou do Postmates, ou por meio dos recursos de finalização de pedidos como visitante, que permitem acessar serviços de entrega ou retirada sem criar uma conta e/ou entrar na sua conta (um "Destinatário do Pedido")
-- Receber serviços solicitados por outras pessoas pelos apps ou sites da Uber ("Usuário Convidado"). Isso inclui quem recebe serviços de viagem ou entrega solicitados por empresas que usam Uber Health, Central, Uber Direct ou Uber para Empresas (em conjunto, "Empresas Contratantes"), ou por amigos, familiares ou outras pessoas titulares de contas, inclusive pelo Uber Courier. Isso também inclui quem recebe gift cards da Uber.
+- Receber serviços solicitados por outras pessoas pelos apps ou sites da Uber ("Usuário Convidado"). Isso inclui quem recebe serviços de viagem ou entrega solicitados por empresas que usam Uber Health, Central, Uber Direct ou Uber para Empresas (em conjunto, "Empresas Contratantes"), ou por amigos, familiares ou outras pessoas titulares de contas, inclusive pelo Uber Envios. Isso também inclui quem recebe gift cards da Uber.
 
 Este aviso **não** descreve a coleta e o uso que a Uber faz dos seus dados se você utilizar os apps da Uber para fornecer (em vez de solicitar ou obter) serviços por meio dos apps ou sites da Uber, inclusive como motorista/entregador parceiro. O aviso da Uber que descreve nossa coleta e nosso uso desses dados está disponível aqui. Aqueles que usam os apps da Uber para solicitar, obter ou fornecer serviços são chamados de "usuários" neste aviso.
 
